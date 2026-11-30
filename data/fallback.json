@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Friday · Nov 27, 2026",
-    "as_of": "Auto-compiled from public sources · Nov 27, 2026",
-    "compiled": "Compiled Nov 27, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-11-28T02:49:14Z"
+    "date_line": "Monday · Nov 30, 2026",
+    "as_of": "Auto-compiled from public sources · Nov 30, 2026",
+    "compiled": "Compiled Nov 30, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-11-30T14:50:44Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,297.49",
-      "ch": "+1.60%",
+      "vl": "7,340.02",
+      "ch": "+0.58%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,130",
-      "ch": "+2.31%",
+      "vl": "24,359",
+      "ch": "+0.95%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,775",
-      "ch": "+1.18%",
+      "vl": "50,978",
+      "ch": "+0.40%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "23.81",
-      "ch": "-11.16%",
+      "vl": "23.41",
+      "ch": "-1.68%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "3.95%",
+      "vl": "3.98%",
       "ch": "",
       "dir": 0
     },
@@ -110,19 +110,19 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 climbed 1.60%",
-    "standfirst": "At the last close: S&P 500 7,297.49 (+1.60%); Nasdaq 24,130 (+2.31%); Dow 50,775 (+1.18%). VIX 23.81 (-11.16%).",
+    "headline": "The S&P 500 rose 0.58%",
+    "standfirst": "At the last close: S&P 500 7,340.02 (+0.58%); Nasdaq 24,359 (+0.95%); Dow 50,978 (+0.40%). VIX 23.41 (-1.68%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "KRE led at +0.74%; PLD lagged at -0.06%."
+      "0 of 6 names on the watchlist closed higher.",
+      "PLD led at -0.03%; VMRK lagged at -1.16%."
     ],
     "card2_title": "Coming up",
-    "card2_sub": "Next scheduled economic releases (ET)",
+    "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
       {
-        "when": "Tue · Dec 1",
+        "when": "Tomorrow",
         "title": "JOLTS job openings",
         "body": "October openings, hires and quits."
       },
@@ -137,62 +137,62 @@
         "body": "Final meeting of 2026, with the Summary of Economic Projections and dot plot including the first full look at 2027."
       },
       {
+        "when": "Wed · Dec 9",
+        "title": "AVGO earnings",
+        "body": "Scheduled to report after close."
+      },
+      {
         "when": "Thu · Dec 10",
         "title": "Consumer Price Index",
         "body": "November CPI, headline and core."
-      },
-      {
-        "when": "Tue · Dec 15",
-        "title": "Producer Price Index",
-        "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 2:15 PM ET, Nov 27"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Nov 30"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,297.49",
+      "val": "7,340.02",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.60%",
+        "txt": "0.58%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,262.61</span> · <span class=\"up mono\">+6.5%</span> YoY"
+      "note": "Open <span class=\"mono\">7,328.27</span> · <span class=\"up mono\">+7.7%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,130",
+      "val": "24,359",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.31%",
+        "txt": "0.95%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,958</span>"
+      "note": "Open <span class=\"mono\">24,263</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,775",
+      "val": "50,978",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.18%",
+        "txt": "0.40%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,459</span>"
+      "note": "Open <span class=\"mono\">51,013</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "23.81",
+      "val": "23.41",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "11.16%",
+        "txt": "1.68%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24.89</span>"
+      "note": "Open <span class=\"mono\">23.26</span>"
     }
   ],
   "economy": {
@@ -336,12 +336,36 @@
   },
   "headlines": [
     {
-      "when": "Nov 27",
-      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+      "when": "Nov 30",
+      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
+    },
+    {
+      "when": "Nov 30",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html"
+      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+    },
+    {
+      "when": "Nov 30",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+    },
+    {
+      "when": "Nov 28",
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
     },
     {
       "when": "Nov 27",
@@ -358,34 +382,10 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html"
-    },
-    {
-      "when": "Nov 27",
-      "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
-    },
-    {
-      "when": "Nov 26",
-      "title": "Semiconductor chips are the new oil. Here's why",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html"
-    },
-    {
-      "when": "Nov 26",
-      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.94%, overnight SOFR at 3.95%",
+    "headline": "The 10-year at 4.94%, overnight SOFR at 3.98%",
     "standfirst": "An illustrative agency coupon prices at 6.29–6.59%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Nov 27, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "3.95",
+      "val": "3.98",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "2026 Apartment Reappraisals Cut Values by a Third",
+      "when": "Nov 30",
+      "link": "https://commercialobserver.com/2026/11/2026-apartment-reappraisals/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Agentic AI Is Working Miracles in Commercial Real Estate. Will It Take Your Job?",
+      "when": "Nov 30",
+      "link": "https://commercialobserver.com/2026/11/agentic-ai-commercial-real-estate-jobs/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Sunday Summary: Before the Turkey Was Even Carved!",
+      "when": "Nov 29",
+      "link": "https://commercialobserver.com/2026/11/sunday-summary-before-the-turkey-was-even-carved/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "This Holiday Season, New York City Retail’s Split Recovery Reaches a Critical Point",
       "when": "Nov 27",
       "link": "https://commercialobserver.com/2026/11/new-york-city-retail-split-recovery-vacancies/"
@@ -448,24 +466,6 @@
       "title": "Mamdani Scores Critical Court Victory for Rent Freeze",
       "when": "Nov 25",
       "link": "https://commercialobserver.com/2026/11/mamdani-rent-freeze-court-decision/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Host Hotels Rounds Out $202M Brooklyn Hotel Buy With $29M Retail, Parking Acquisition",
-      "when": "Nov 25",
-      "link": "https://commercialobserver.com/2026/11/host-hotels-starwood-furman-street-retail-parking-sale/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Flight to Quality Deepens Divide Among Major U.S. Office Markets",
-      "when": "Nov 25",
-      "link": "https://commercialobserver.com/2026/11/us-office-investment-sales-rent/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "RXR Supplies $140M Construction Loan for Miami Rental Development",
-      "when": "Nov 25",
-      "link": "https://commercialobserver.com/2026/11/rxr-aventura-mall-spoke-group-p6/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "70.35",
-      "chg": "+0.74%",
-      "dir": 1
+      "price": "69.98",
+      "chg": "-0.52%",
+      "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.24",
-      "chg": "+0.61%",
-      "dir": 1
+      "price": "95.92",
+      "chg": "-0.33%",
+      "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "64.24",
-      "chg": "+0.34%",
-      "dir": 1
+      "price": "63.60",
+      "chg": "-0.99%",
+      "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "126.95",
-      "chg": "-0.06%",
+      "price": "126.91",
+      "chg": "-0.03%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.56",
-      "chg": "+0.35%",
-      "dir": 1
+      "price": "64.80",
+      "chg": "-1.16%",
+      "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "235.27",
-      "chg": "+0.55%",
-      "dir": 1
+      "price": "234.96",
+      "chg": "-0.13%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
