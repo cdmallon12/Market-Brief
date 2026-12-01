@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date_line": "Monday · Nov 30, 2026",
-    "as_of": "Auto-compiled from public sources · Nov 30, 2026",
-    "compiled": "Compiled Nov 30, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-01T04:15:12Z"
+    "date_line": "Tuesday · Dec 01, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 01, 2026",
+    "compiled": "Compiled Dec 01, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-01T11:57:29Z"
   },
   "ticker": [
     {
@@ -26,8 +26,8 @@
     },
     {
       "nm": "VIX",
-      "vl": "21.96",
-      "ch": "-7.77%",
+      "vl": "20.28",
+      "ch": "-7.65%",
       "dir": -1
     },
     {
@@ -111,18 +111,18 @@
   ],
   "markets": {
     "headline": "The S&P 500 rose 0.65%",
-    "standfirst": "At the last close: S&P 500 7,344.73 (+0.65%); Nasdaq 24,479 (+1.45%); Dow 50,824 (+0.10%). VIX 21.96 (-7.77%).",
+    "standfirst": "At the last close: S&P 500 7,344.73 (+0.65%); Nasdaq 24,479 (+1.45%); Dow 50,824 (+0.10%). VIX 20.28 (-7.65%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
       "PLD led at -0.21%; BXP lagged at -2.04%."
     ],
-    "card2_title": "Coming up",
+    "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
       {
-        "when": "Tomorrow",
+        "when": "10:00 ET · Today",
         "title": "JOLTS job openings",
         "body": "October openings, hires and quits."
       },
@@ -147,7 +147,7 @@
         "body": "November CPI, headline and core."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Nov 30"
+    "quote_note": "Quotes ~15-min delayed · as of 6:41 AM ET, Dec 1"
   },
   "markets_tiles": [
     {
@@ -159,7 +159,7 @@
         "txt": "0.65%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,328.27</span> · <span class=\"up mono\">+7.8%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,297.49</span> · <span class=\"up mono\">+7.8%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
@@ -170,7 +170,7 @@
         "txt": "1.45%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,263</span>"
+      "note": "Prior close <span class=\"mono\">24,130</span>"
     },
     {
       "lbl": "Dow Jones",
@@ -181,18 +181,18 @@
         "txt": "0.10%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">51,013</span>"
+      "note": "Prior close <span class=\"mono\">50,775</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "21.96",
+      "val": "20.28",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "7.77%",
+        "txt": "7.65%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23.26</span>"
+      "note": "Open <span class=\"mono\">21.37</span>"
     }
   ],
   "economy": {
@@ -336,20 +336,36 @@
   },
   "headlines": [
     {
+      "when": "Dec 01",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    },
+    {
+      "when": "Dec 01",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+    },
+    {
+      "when": "Dec 01",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+    },
+    {
       "when": "Nov 30",
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-    },
-    {
-      "when": "Nov 30",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
     },
     {
       "when": "Nov 30",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
-    },
-    {
-      "when": "Nov 30",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
-    },
-    {
-      "when": "Nov 28",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
     }
   ],
   "cre": {
