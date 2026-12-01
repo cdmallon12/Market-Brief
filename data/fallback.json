@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 01, 2026",
     "as_of": "Auto-compiled from public sources · Dec 01, 2026",
     "compiled": "Compiled Dec 01, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-01T11:57:29Z"
+    "generated_utc": "2026-12-01T14:51:02Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,344.73",
-      "ch": "+0.65%",
+      "vl": "7,388.77",
+      "ch": "+0.60%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,479",
-      "ch": "+1.45%",
+      "vl": "24,652",
+      "ch": "+0.71%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,824",
-      "ch": "+0.10%",
+      "vl": "50,908",
+      "ch": "+0.17%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "20.28",
-      "ch": "-7.65%",
+      "vl": "20.75",
+      "ch": "-5.51%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "3.98%",
+      "vl": "4.03%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 0.65%",
-    "standfirst": "At the last close: S&P 500 7,344.73 (+0.65%); Nasdaq 24,479 (+1.45%); Dow 50,824 (+0.10%). VIX 20.28 (-7.65%).",
+    "headline": "The S&P 500 rose 0.60%",
+    "standfirst": "At the last close: S&P 500 7,388.77 (+0.60%); Nasdaq 24,652 (+0.71%); Dow 50,908 (+0.17%). VIX 20.75 (-5.51%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "0 of 6 names on the watchlist closed higher.",
-      "PLD led at -0.21%; BXP lagged at -2.04%."
+      "1 of 6 names on the watchlist closed higher.",
+      "PLD led at +0.02%; VMRK lagged at -0.72%."
     ],
     "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "November CPI, headline and core."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 6:41 AM ET, Dec 1"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 1"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,344.73",
+      "val": "7,388.77",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.65%",
+        "txt": "0.60%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">7,297.49</span> · <span class=\"up mono\">+7.8%</span> YoY"
+      "note": "Open <span class=\"mono\">7,368.47</span> · <span class=\"up mono\">+8.5%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,479",
+      "val": "24,652",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.45%",
+        "txt": "0.71%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">24,130</span>"
+      "note": "Open <span class=\"mono\">24,566</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,824",
+      "val": "50,908",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.10%",
+        "txt": "0.17%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">50,775</span>"
+      "note": "Open <span class=\"mono\">50,771</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "20.28",
+      "val": "20.75",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "7.65%",
+        "txt": "5.51%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">21.37</span>"
@@ -337,6 +337,14 @@
   "headlines": [
     {
       "when": "Dec 01",
+      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
+    },
+    {
+      "when": "Dec 01",
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
       "blurb": "",
       "kind": "",
@@ -374,18 +382,10 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
-    },
-    {
-      "when": "Nov 30",
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.93%, overnight SOFR at 3.98%",
+    "headline": "The 10-year at 4.93%, overnight SOFR at 4.03%",
     "standfirst": "An illustrative agency coupon prices at 6.28–6.58%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Nov 30, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "3.98",
+      "val": "4.03",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -431,6 +431,18 @@
     }
   ],
   "cre_headlines": [
+    {
+      "source": "Commercial Observer",
+      "title": "Power Residential 2026",
+      "when": "Dec 01",
+      "link": "https://commercialobserver.com/2026/12/power-residential-2026/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "For Brett Gaillard, the Met’s Construction Projects Demand a Certain Creativity",
+      "when": "Dec 01",
+      "link": "https://commercialobserver.com/2026/12/metropolitan-museum-art-capital-projects-brett-gaillard/"
+    },
     {
       "source": "Commercial Observer",
       "title": "$3B Mixed-Use District Proposed Around Baltimore’s Camden Yards",
@@ -454,18 +466,6 @@
       "title": "Tishman Speyer Buys Second Multifamily Asset in South Florida",
       "when": "Nov 30",
       "link": "https://commercialobserver.com/2026/11/tishman-speyer-dania-point-kimco-realty-meyers-group/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Kyle Stevenson of Berkadia: 5 Questions",
-      "when": "Nov 30",
-      "link": "https://commercialobserver.com/2026/11/kyle-stevenson-berkadia-hotel-distress/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Blackstone Sells Amazon Warehouse in South Florida",
-      "when": "Nov 30",
-      "link": "https://commercialobserver.com/2026/11/blackstone-amazon-south-florida-wilton-manors-link-logistics-ip-capital-partners/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "69.42",
-      "chg": "-1.32%",
+      "price": "69.14",
+      "chg": "-0.40%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.15",
-      "chg": "-1.13%",
+      "price": "94.94",
+      "chg": "-0.22%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.93",
-      "chg": "-2.04%",
+      "price": "62.81",
+      "chg": "-0.18%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "126.68",
-      "chg": "-0.21%",
-      "dir": -1
+      "price": "126.71",
+      "chg": "+0.02%",
+      "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.13",
-      "chg": "-0.66%",
+      "price": "64.66",
+      "chg": "-0.72%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "233.24",
-      "chg": "-0.86%",
+      "price": "231.84",
+      "chg": "-0.60%",
       "dir": -1
     }
   ],
