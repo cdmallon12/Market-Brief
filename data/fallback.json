@@ -3,31 +3,31 @@
     "date_line": "Wednesday · Dec 02, 2026",
     "as_of": "Auto-compiled from public sources · Dec 02, 2026",
     "compiled": "Compiled Dec 02, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-02T12:32:22Z"
+    "generated_utc": "2026-12-02T14:50:24Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,404.20",
-      "ch": "+0.81%",
+      "vl": "7,418.37",
+      "ch": "+0.19%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,800",
-      "ch": "+1.31%",
-      "dir": 1
+      "vl": "24,725",
+      "ch": "-0.30%",
+      "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,935",
-      "ch": "+0.22%",
+      "vl": "51,329",
+      "ch": "+0.77%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "19.44",
-      "ch": "+0.93%",
+      "vl": "19.46",
+      "ch": "+1.04%",
       "dir": 1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.03%",
+      "vl": "4.02%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 0.81%",
-    "standfirst": "At the last close: S&P 500 7,404.20 (+0.81%); Nasdaq 24,800 (+1.31%); Dow 50,935 (+0.22%). VIX 19.44 (+0.93%).",
+    "headline": "The S&P 500 edged higher 0.19%",
+    "standfirst": "At the last close: S&P 500 7,418.37 (+0.19%); Nasdaq 24,725 (-0.30%); Dow 51,329 (+0.77%). VIX 19.46 (+1.04%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "PLD led at +1.12%; VMRK lagged at -1.41%."
+      "6 of 6 names on the watchlist closed higher.",
+      "VNQ led at +0.45%; PLD lagged at +0.02%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 7:17 AM ET, Dec 2"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 2"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,404.20",
+      "val": "7,418.37",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.81%",
+        "txt": "0.19%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">7,344.73</span> · <span class=\"up mono\">+8.4%</span> YoY"
+      "note": "Open <span class=\"mono\">7,390.68</span> · <span class=\"up mono\">+8.6%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,800",
-      "tone": "pos",
+      "val": "24,725",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "1.31%",
+        "dir": -1,
+        "txt": "0.30%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">24,479</span>"
+      "note": "Open <span class=\"mono\">24,681</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,935",
+      "val": "51,329",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.22%",
+        "txt": "0.77%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">50,824</span>"
+      "note": "Open <span class=\"mono\">50,952</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "19.44",
+      "val": "19.46",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.93%",
+        "txt": "1.04%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">19.86</span>"
@@ -337,6 +337,22 @@
   "headlines": [
     {
       "when": "Dec 02",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+      "when": "Dec 02",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+    },
+    {
+      "when": "Dec 02",
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
       "blurb": "",
       "kind": "",
@@ -350,14 +366,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
-    },
-    {
-      "when": "Dec 02",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
     },
     {
       "when": "Dec 01",
@@ -374,18 +382,10 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
-    },
-    {
-      "when": "Dec 01",
-      "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.93%, overnight SOFR at 4.03%",
+    "headline": "The 10-year at 4.93%, overnight SOFR at 4.02%",
     "standfirst": "An illustrative agency coupon prices at 6.28–6.58%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Nov 30, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.03",
+      "val": "4.02",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -431,6 +431,12 @@
     }
   ],
   "cre_headlines": [
+    {
+      "source": "Commercial Observer",
+      "title": "Hollywood’s Next Remake? Real Estate.",
+      "when": "Dec 02",
+      "link": "https://commercialobserver.com/2026/12/skydance-paramount-hollywood-la-studio/"
+    },
     {
       "source": "Commercial Observer",
       "title": "Peter Miscovich of JLL: 5 Questions",
@@ -460,12 +466,6 @@
       "title": "Unibail-Rodamco-Westfield Rebrands to Westfield Group",
       "when": "Dec 01",
       "link": "https://commercialobserver.com/2026/12/unibail-rodamco-westfield-group-rebrand/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower",
-      "when": "Dec 01",
-      "link": "https://commercialobserver.com/2026/12/lcor-construction-loan-107-morgan-street-jersey-city/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "68.89",
-      "chg": "-0.76%",
-      "dir": -1
+      "price": "69.16",
+      "chg": "+0.39%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "94.98",
-      "chg": "-0.18%",
-      "dir": -1
+      "price": "95.41",
+      "chg": "+0.45%",
+      "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.14",
-      "chg": "+0.33%",
+      "price": "63.28",
+      "chg": "+0.22%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.10",
-      "chg": "+1.12%",
+      "price": "128.13",
+      "chg": "+0.02%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "64.21",
-      "chg": "-1.41%",
-      "dir": -1
+      "price": "64.26",
+      "chg": "+0.08%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "232.45",
-      "chg": "-0.34%",
-      "dir": -1
+      "price": "233.36",
+      "chg": "+0.39%",
+      "dir": 1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
