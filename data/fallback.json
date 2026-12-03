@@ -3,31 +3,31 @@
     "date_line": "Thursday · Dec 03, 2026",
     "as_of": "Auto-compiled from public sources · Dec 03, 2026",
     "compiled": "Compiled Dec 03, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-03T14:50:26Z"
+    "generated_utc": "2026-12-03T16:04:51Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,358.31",
-      "ch": "-0.58%",
-      "dir": -1
+      "vl": "7,401.48",
+      "ch": "+0.00%",
+      "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,575",
-      "ch": "-0.46%",
-      "dir": -1
+      "vl": "24,819",
+      "ch": "+0.52%",
+      "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,860",
-      "ch": "-0.78%",
+      "vl": "51,045",
+      "ch": "-0.41%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "19.85",
-      "ch": "+8.00%",
+      "vl": "19.41",
+      "ch": "+5.60%",
       "dir": 1
     },
     {
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.20%",
+      "vl": "1.18%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.51%",
+      "vl": "3.48%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.58%",
-    "standfirst": "At the last close: S&P 500 7,358.31 (-0.58%); Nasdaq 24,575 (-0.46%); Dow 50,860 (-0.78%). VIX 19.85 (+8.00%).",
+    "headline": "The S&P 500 was little changed",
+    "standfirst": "At the last close: S&P 500 7,401.48 (+0.00%); Nasdaq 24,819 (+0.52%); Dow 51,045 (-0.41%). VIX 19.41 (+5.60%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "VNQ led at -0.20%; KRE lagged at -3.12%."
+      "VNQ led at -0.35%; KRE lagged at -2.69%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 3"
+    "quote_note": "Quotes ~15-min delayed · as of 11:04 AM ET, Dec 3"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,358.31",
-      "tone": "neg",
+      "val": "7,401.48",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "0.58%",
+        "dir": 1,
+        "txt": "0.00%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,356.76</span> · <span class=\"up mono\">+7.4%</span> YoY"
+      "note": "Open <span class=\"mono\">7,356.76</span> · <span class=\"up mono\">+8.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,575",
-      "tone": "neg",
+      "val": "24,819",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "0.46%",
+        "dir": 1,
+        "txt": "0.52%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,567</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,860",
+      "val": "51,045",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.78%",
+        "txt": "0.41%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,853</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "19.85",
+      "val": "19.41",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "8.00%",
+        "txt": "5.60%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">18.61</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.20%, high-yield at 3.51%",
-    "standfirst": "The high-yield premium over investment grade is 2.31 percentage points. The 2s10s Treasury spread is +19 bps.",
+    "headline": "Investment-grade OAS at 1.18%, high-yield at 3.48%",
+    "standfirst": "The high-yield premium over investment grade is 2.30 percentage points. The 2s10s Treasury spread is +19 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,39 +296,39 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.20",
+      "val": "1.18",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "-0.01pp",
+        "txt": "-0.02pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.51",
+      "val": "3.48",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "-0.09pp",
+        "txt": "-0.03pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.31",
+      "val": "2.30",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.2,
-    "hy": 3.51
+    "ig": 1.18,
+    "hy": 3.48
   },
   "news": {
     "headline": "Latest headlines",
@@ -342,6 +342,14 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+    },
+    {
+      "when": "Dec 03",
+      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
     },
     {
       "when": "Dec 03",
@@ -374,14 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-    },
-    {
-      "when": "Dec 02",
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
     }
   ],
   "cre": {
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Law Firm SSRGA Expands to 52K SF at 444 Madison Avenue",
+      "when": "Dec 03",
+      "link": "https://commercialobserver.com/2026/12/schwartz-sladkus-reich-greenberg-atlas-lease-expansion-444-madison-avenue/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Get to Know the Broker: Carrie Nicholson of Kohanaiki Realty",
       "when": "Dec 03",
       "link": "https://commercialobserver.com/2026/12/get-to-know-the-broker-carrie-nicholson-kohanaiki-realty/"
@@ -460,12 +466,6 @@
       "title": "Reforming Pilates to Open New Locations in Tribeca, Upper East Side",
       "when": "Dec 02",
       "link": "https://commercialobserver.com/2026/12/reforming-pilates-leases-tribeca-upper-east-side/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Affinius Capital Originates $38M Refi for San Bernardino Industrial Warehouse",
-      "when": "Dec 02",
-      "link": "https://commercialobserver.com/2026/12/affinius-capital-38m-san-bernardino-industrial-warehouse/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "66.31",
-      "chg": "-3.12%",
+      "price": "66.61",
+      "chg": "-2.69%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.23",
-      "chg": "-0.20%",
+      "price": "95.09",
+      "chg": "-0.35%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.52",
-      "chg": "-1.80%",
+      "price": "62.67",
+      "chg": "-1.57%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.40",
-      "chg": "-0.46%",
+      "price": "126.75",
+      "chg": "-0.96%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "64.92",
-      "chg": "-0.34%",
+      "price": "64.72",
+      "chg": "-0.64%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "229.07",
-      "chg": "-0.70%",
+      "price": "228.78",
+      "chg": "-0.82%",
       "dir": -1
     }
   ],
