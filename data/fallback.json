@@ -3,31 +3,31 @@
     "date_line": "Thursday · Dec 03, 2026",
     "as_of": "Auto-compiled from public sources · Dec 03, 2026",
     "compiled": "Compiled Dec 03, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-03T16:04:51Z"
+    "generated_utc": "2026-12-03T16:41:46Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,401.48",
-      "ch": "+0.00%",
+      "vl": "7,405.27",
+      "ch": "+0.05%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,819",
-      "ch": "+0.52%",
+      "vl": "24,802",
+      "ch": "+0.46%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "51,045",
-      "ch": "-0.41%",
+      "vl": "51,087",
+      "ch": "-0.33%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "19.41",
-      "ch": "+5.60%",
+      "vl": "18.71",
+      "ch": "+1.80%",
       "dir": 1
     },
     {
@@ -111,12 +111,12 @@
   ],
   "markets": {
     "headline": "The S&P 500 was little changed",
-    "standfirst": "At the last close: S&P 500 7,401.48 (+0.00%); Nasdaq 24,819 (+0.52%); Dow 51,045 (-0.41%). VIX 19.41 (+5.60%).",
+    "standfirst": "At the last close: S&P 500 7,405.27 (+0.05%); Nasdaq 24,802 (+0.46%); Dow 51,087 (-0.33%). VIX 18.71 (+1.80%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "VNQ led at -0.35%; KRE lagged at -2.69%."
+      "VNQ led at -0.34%; KRE lagged at -2.26%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 11:04 AM ET, Dec 3"
+    "quote_note": "Quotes ~15-min delayed · as of 11:41 AM ET, Dec 3"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,401.48",
+      "val": "7,405.27",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.00%",
+        "txt": "0.05%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">7,356.76</span> · <span class=\"up mono\">+8.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,819",
+      "val": "24,802",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.52%",
+        "txt": "0.46%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,567</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "51,045",
+      "val": "51,087",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.41%",
+        "txt": "0.33%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,853</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "19.41",
+      "val": "18.71",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "5.60%",
+        "txt": "1.80%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">18.61</span>"
@@ -337,19 +337,19 @@
   "headlines": [
     {
       "when": "Dec 03",
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+    },
+    {
+      "when": "Dec 03",
       "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
-    },
-    {
-      "when": "Dec 03",
-      "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
     },
     {
       "when": "Dec 03",
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Gary Barnett’s Extell Buys Lombardy Hotel Co-ops for Close to $150M",
+      "when": "Dec 03",
+      "link": "https://commercialobserver.com/2026/12/gary-barnett-extell-buys-lombardy-hotel-111-east-56th-street/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Law Firm SSRGA Expands to 52K SF at 444 Madison Avenue",
       "when": "Dec 03",
       "link": "https://commercialobserver.com/2026/12/schwartz-sladkus-reich-greenberg-atlas-lease-expansion-444-madison-avenue/"
@@ -460,12 +466,6 @@
       "title": "Marketing Tech Firm Applecart Inks 104K SF at Moinian Group’s 3 Columbus Circle",
       "when": "Dec 02",
       "link": "https://commercialobserver.com/2026/12/applecart-3-columbus-circle-lease-moinian-group/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Reforming Pilates to Open New Locations in Tribeca, Upper East Side",
-      "when": "Dec 02",
-      "link": "https://commercialobserver.com/2026/12/reforming-pilates-leases-tribeca-upper-east-side/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "66.61",
-      "chg": "-2.69%",
+      "price": "66.90",
+      "chg": "-2.26%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
       "price": "95.09",
-      "chg": "-0.35%",
+      "chg": "-0.34%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.67",
-      "chg": "-1.57%",
+      "price": "62.87",
+      "chg": "-1.26%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "126.75",
-      "chg": "-0.96%",
+      "price": "127.03",
+      "chg": "-0.75%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "64.72",
-      "chg": "-0.64%",
+      "price": "64.70",
+      "chg": "-0.67%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "228.78",
-      "chg": "-0.82%",
+      "price": "229.32",
+      "chg": "-0.59%",
       "dir": -1
     }
   ],
