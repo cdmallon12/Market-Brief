@@ -1,50 +1,50 @@
 {
   "meta": {
-    "date_line": "Thursday · Dec 03, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 03, 2026",
-    "compiled": "Compiled Dec 03, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-03T16:41:46Z"
+    "date_line": "Friday · Dec 04, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 04, 2026",
+    "compiled": "Compiled Dec 04, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-04T09:12:45Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,405.27",
-      "ch": "+0.05%",
+      "vl": "7,405.98",
+      "ch": "+0.06%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,802",
-      "ch": "+0.46%",
+      "vl": "24,773",
+      "ch": "+0.34%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "51,087",
-      "ch": "-0.33%",
+      "vl": "51,157",
+      "ch": "-0.20%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "18.71",
-      "ch": "+1.80%",
+      "vl": "21.31",
+      "ch": "+15.44%",
       "dir": 1
     },
     {
       "nm": "10Y UST",
-      "vl": "4.93%",
+      "vl": "5.08%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "2Y UST",
-      "vl": "4.74%",
+      "vl": "4.86%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "30Y UST",
-      "vl": "5.31%",
+      "vl": "5.42%",
       "ch": "",
       "dir": 0
     },
@@ -111,18 +111,18 @@
   ],
   "markets": {
     "headline": "The S&P 500 was little changed",
-    "standfirst": "At the last close: S&P 500 7,405.27 (+0.05%); Nasdaq 24,802 (+0.46%); Dow 51,087 (-0.33%). VIX 18.71 (+1.80%).",
+    "standfirst": "At the last close: S&P 500 7,405.98 (+0.06%); Nasdaq 24,773 (+0.34%); Dow 51,157 (-0.20%). VIX 21.31 (+15.44%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "0 of 6 names on the watchlist closed higher.",
-      "VNQ led at -0.34%; KRE lagged at -2.26%."
+      "2 of 6 names on the watchlist closed higher.",
+      "VMRK led at +0.46%; KRE lagged at -2.09%."
     ],
-    "card2_title": "Coming up",
+    "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
       {
-        "when": "Tomorrow",
+        "when": "08:30 ET · Today",
         "title": "Employment Situation",
         "body": "November payrolls. The last jobs report before the December FOMC."
       },
@@ -147,52 +147,52 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 11:41 AM ET, Dec 3"
+    "quote_note": "Quotes ~15-min delayed · as of 3:57 AM ET, Dec 4"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,405.27",
+      "val": "7,405.98",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.05%",
+        "txt": "0.06%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,356.76</span> · <span class=\"up mono\">+8.1%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,401.26</span> · <span class=\"up mono\">+8.0%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,802",
+      "val": "24,773",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.46%",
+        "txt": "0.34%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,567</span>"
+      "note": "Prior close <span class=\"mono\">24,689</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "51,087",
+      "val": "51,157",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.33%",
+        "txt": "0.20%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,853</span>"
+      "note": "Prior close <span class=\"mono\">51,257</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "18.71",
+      "val": "21.31",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.80%",
+        "txt": "15.44%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">18.61</span>"
+      "note": "Open <span class=\"mono\">21.49</span>"
     }
   ],
   "economy": {
@@ -286,11 +286,11 @@
   ],
   "credit": {
     "headline": "Investment-grade OAS at 1.18%, high-yield at 3.48%",
-    "standfirst": "The high-yield premium over investment grade is 2.30 percentage points. The 2s10s Treasury spread is +19 bps.",
+    "standfirst": "The high-yield premium over investment grade is 2.30 percentage points. The 2s10s Treasury spread is +22 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +19 bps; 3m10y +61 bps; 5s30s +55 bps; 10s30s +38 bps."
+      "Across the curve: 2s10s +22 bps; 3m10y +74 bps; 5s30s +50 bps; 10s30s +34 bps."
     ]
   },
   "credit_tiles": [
@@ -336,58 +336,58 @@
   },
   "headlines": [
     {
+      "when": "Dec 04",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    },
+    {
+      "when": "Dec 04",
+      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+    },
+    {
+      "when": "Dec 03",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+    },
+    {
+      "when": "Dec 03",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    },
+    {
+      "when": "Dec 03",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+    },
+    {
       "when": "Dec 03",
       "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
-    },
-    {
-      "when": "Dec 03",
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
-    },
-    {
-      "when": "Dec 03",
-      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
-    },
-    {
-      "when": "Dec 02",
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-    },
-    {
-      "when": "Dec 02",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
-    },
-    {
-      "when": "Dec 02",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.93%, overnight SOFR at 3.99%",
-    "standfirst": "An illustrative agency coupon prices at 6.28–6.58%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Nov 30, 2026",
+    "headline": "The 10-year at 5.08%, overnight SOFR at 3.99%",
+    "standfirst": "An illustrative agency coupon prices at 6.43–6.73%. The Freddie Mac 30-year survey rate is 7.21%.",
+    "curve_date": "Dec 03, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,14 +398,14 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "4.93",
+      "val": "5.08",
       "unit": "%",
       "tone": "",
-      "note": "2s10s curve spread: <span class=\"mono\">+19 bps</span>"
+      "note": "2s10s curve spread: <span class=\"mono\">+22 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.74",
+      "val": "4.86",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Gary Barnett’s Extell Buys Lombardy Hotel Co-ops for Close to $150M",
+      "title": "Entertainment Company the Team Expands to 91K SF at One Liberty Plaza",
       "when": "Dec 03",
-      "link": "https://commercialobserver.com/2026/12/gary-barnett-extell-buys-lombardy-hotel-111-east-56th-street/"
+      "link": "https://commercialobserver.com/2026/12/the-team-lease-expansion-one-liberty-plaza/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Law Firm SSRGA Expands to 52K SF at 444 Madison Avenue",
+      "title": "Tech Tenants Make Up 56% of This Manhattan Submarket’s Leasing Activity: Report",
       "when": "Dec 03",
-      "link": "https://commercialobserver.com/2026/12/schwartz-sladkus-reich-greenberg-atlas-lease-expansion-444-madison-avenue/"
+      "link": "https://commercialobserver.com/2026/12/tech-ai-tenants-midtown-south-office-leasing/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Get to Know the Broker: Carrie Nicholson of Kohanaiki Realty",
+      "title": "Fortune Nabs $50M Pre-Dev Loan for Casa Tua Tower in Miami",
       "when": "Dec 03",
-      "link": "https://commercialobserver.com/2026/12/get-to-know-the-broker-carrie-nicholson-kohanaiki-realty/"
+      "link": "https://commercialobserver.com/2026/12/fortune-international-ora-casa-tua-brickell-miami/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Solid Research Is the Foundation for New York Luxury Sales",
+      "title": "U.S. Lab Demand Surges Nearly 50% in 2026",
       "when": "Dec 03",
-      "link": "https://commercialobserver.com/2026/12/research-new-york-luxury-sales/"
+      "link": "https://commercialobserver.com/2026/12/us-lab-life-sciences-demand/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Medical Practice Well by Messer to Open at 665 Columbus Avenue",
-      "when": "Dec 02",
-      "link": "https://commercialobserver.com/2026/12/well-by-messer-lease-665-columbus-avenue/"
+      "title": "Commercial Observer’s Breakthrough Awards Mark Achievements Across the Industry",
+      "when": "Dec 03",
+      "link": "https://commercialobserver.com/2026/12/commercial-observer-breakthrough-awards-real-estate/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Marketing Tech Firm Applecart Inks 104K SF at Moinian Group’s 3 Columbus Circle",
-      "when": "Dec 02",
-      "link": "https://commercialobserver.com/2026/12/applecart-3-columbus-circle-lease-moinian-group/"
+      "title": "Barings Refis National Self-Storage Portfolio With $97M Loan",
+      "when": "Dec 03",
+      "link": "https://commercialobserver.com/2026/12/barings-self-storage-extra-space-storage/"
     }
   ],
   "cre_fund_tiles": [
@@ -505,23 +505,23 @@
       "note": "Freddie Mac Primary Mortgage Market Survey",
       "delta": {
         "dir": 0,
-        "txt": "-0.07pp",
+        "txt": "+0.00pp",
         "note": "wk/wk"
       }
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.28–6.58",
+      "val": "6.43–6.73",
       "unit": "%",
       "tone": "",
-      "note": "10Y (4.93%) + 135–165 bp agency spread"
+      "note": "10Y (5.08%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
-    "2s10s": "+19",
-    "3m10y": "+61",
-    "5s30s": "+55",
-    "10s30s": "+38"
+    "2s10s": "+22",
+    "3m10y": "+74",
+    "5s30s": "+50",
+    "10s30s": "+34"
   },
   "cre_market": {
     "as_of": "As of Aug 2026 · manually maintained from CBRE, CoStar & Trepp releases"
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "66.90",
-      "chg": "-2.26%",
+      "price": "67.02",
+      "chg": "-2.09%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.09",
-      "chg": "-0.34%",
-      "dir": -1
+      "price": "95.72",
+      "chg": "+0.31%",
+      "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.87",
-      "chg": "-1.26%",
+      "price": "63.26",
+      "chg": "-0.64%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.03",
-      "chg": "-0.75%",
+      "price": "127.94",
+      "chg": "-0.04%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "64.70",
-      "chg": "-0.67%",
-      "dir": -1
+      "price": "65.44",
+      "chg": "+0.46%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "229.32",
-      "chg": "-0.59%",
+      "price": "230.54",
+      "chg": "-0.06%",
       "dir": -1
     }
   ],
@@ -651,84 +651,84 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.28,
+      "y": 4.29,
       "axis": true,
       "mark": true
     },
     {
       "t": "3M",
       "x": 0.25,
-      "y": 4.32,
+      "y": 4.34,
       "axis": false,
       "mark": false
     },
     {
       "t": "6M",
       "x": 0.5,
-      "y": 4.5,
+      "y": 4.52,
       "axis": false,
       "mark": false
     },
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.64,
+      "y": 4.71,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.74,
+      "y": 4.86,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.74,
+      "y": 4.89,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.76,
+      "y": 4.92,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.83,
+      "y": 4.99,
       "axis": false,
       "mark": false
     },
     {
       "t": "10Y",
       "x": 10,
-      "y": 4.93,
+      "y": 5.08,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.35,
+      "y": 5.47,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.31,
+      "y": 5.42,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.43
+    "new": 6.58
   },
   "orig": {
     "y2025": 633.7,
