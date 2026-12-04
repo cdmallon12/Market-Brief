@@ -3,31 +3,31 @@
     "date_line": "Friday · Dec 04, 2026",
     "as_of": "Auto-compiled from public sources · Dec 04, 2026",
     "compiled": "Compiled Dec 04, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-04T19:47:45Z"
+    "generated_utc": "2026-12-04T21:39:45Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,307.49",
-      "ch": "-1.33%",
+      "vl": "7,297.07",
+      "ch": "-1.47%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,226",
-      "ch": "-2.21%",
+      "vl": "24,187",
+      "ch": "-2.37%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,887",
-      "ch": "-0.53%",
+      "vl": "50,761",
+      "ch": "-0.77%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "20.22",
-      "ch": "+9.53%",
+      "vl": "21.67",
+      "ch": "+17.39%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 1.33%",
-    "standfirst": "At the last close: S&P 500 7,307.49 (-1.33%); Nasdaq 24,226 (-2.21%); Dow 50,887 (-0.53%). VIX 20.22 (+9.53%).",
+    "headline": "The S&P 500 fell 1.47%",
+    "standfirst": "At the last close: S&P 500 7,297.07 (-1.47%); Nasdaq 24,187 (-2.37%); Dow 50,761 (-0.77%). VIX 21.67 (+17.39%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "4 of 6 names on the watchlist closed higher.",
-      "VMRK led at +1.80%; BXP lagged at -1.03%."
+      "VMRK led at +1.45%; BXP lagged at -0.87%."
     ],
     "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 2:47 PM ET, Dec 4"
+    "quote_note": "Quotes ~15-min delayed · as of 4:39 PM ET, Dec 4"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,307.49",
+      "val": "7,297.07",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.33%",
+        "txt": "1.47%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,351.69</span> · <span class=\"up mono\">+6.6%</span> YoY"
+      "note": "Open <span class=\"mono\">7,351.69</span> · <span class=\"up mono\">+6.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,226",
+      "val": "24,187",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "2.21%",
+        "txt": "2.37%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,380</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,887",
+      "val": "50,761",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.53%",
+        "txt": "0.77%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">51,143</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "20.22",
+      "val": "21.67",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "9.53%",
+        "txt": "17.39%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">21.49</span>"
@@ -433,6 +433,18 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
+      "when": "Dec 04",
+      "link": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "The Herd Is Heard: Data Center Turned Away From Site Near Nashville Zoo",
+      "when": "Dec 04",
+      "link": "https://commercialobserver.com/2026/12/data-center-nashville-zoo-dc-blox/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "High-Net-Worth Buyer Nabs SoHo Mixed-Use Property for $31M",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/521-broadway-sale-high-net-worth-buyer/"
@@ -454,18 +466,6 @@
       "title": "November Job Growth Falls Short but Could Lead to Lower Interest Rate Hike",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/bls-jobs-report-november-interest-rate/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Lisa Bova-Hiatt to Step Down as New York City Housing Authority CEO",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/lisa-bova-hiatt-new-york-city-housing-authority-ceo/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Integra Nabs $61M to Build Townhomes in Boca Raton",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/integra-villas-on-5th-florida-atlantic-university/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "66.70",
-      "chg": "-0.47%",
+      "price": "66.77",
+      "chg": "-0.37%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.44",
-      "chg": "+0.75%",
+      "price": "96.64",
+      "chg": "+0.96%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.61",
-      "chg": "-1.03%",
+      "price": "62.71",
+      "chg": "-0.87%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.43",
-      "chg": "+0.38%",
+      "price": "128.37",
+      "chg": "+0.34%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.61",
-      "chg": "+1.80%",
+      "price": "66.39",
+      "chg": "+1.45%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "231.88",
-      "chg": "+0.58%",
+      "price": "232.59",
+      "chg": "+0.89%",
       "dir": 1
     }
   ],
