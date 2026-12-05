@@ -3,7 +3,7 @@
     "date_line": "Friday · Dec 04, 2026",
     "as_of": "Auto-compiled from public sources · Dec 04, 2026",
     "compiled": "Compiled Dec 04, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-04T21:39:45Z"
+    "generated_utc": "2026-12-05T02:32:02Z"
   },
   "ticker": [
     {
@@ -147,7 +147,7 @@
         "body": "November PPI."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 4:39 PM ET, Dec 4"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 4"
   },
   "markets_tiles": [
     {
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Children’s National Plans New D.C. Hospital at Walter Reed Campus",
+      "when": "Dec 04",
+      "link": "https://commercialobserver.com/2026/12/childrens-national-dc-hospital-walter-reed-trump-bowser/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/"
@@ -460,12 +466,6 @@
       "title": "Integritas Capital Lends $54M for Brooklyn Multifamily Tower",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/integritas-capital-brooklyn-apartments/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "November Job Growth Falls Short but Could Lead to Lower Interest Rate Hike",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/bls-jobs-report-november-interest-rate/"
     }
   ],
   "cre_fund_tiles": [
