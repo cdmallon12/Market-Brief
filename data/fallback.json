@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Friday · Dec 04, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 04, 2026",
-    "compiled": "Compiled Dec 04, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-05T02:32:02Z"
+    "date_line": "Monday · Dec 07, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 07, 2026",
+    "compiled": "Compiled Dec 07, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-07T14:50:30Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,297.07",
-      "ch": "-1.47%",
+      "vl": "7,246.45",
+      "ch": "-0.69%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,187",
-      "ch": "-2.37%",
+      "vl": "23,881",
+      "ch": "-1.26%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,761",
-      "ch": "-0.77%",
-      "dir": -1
+      "vl": "50,794",
+      "ch": "+0.06%",
+      "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "21.67",
-      "ch": "+17.39%",
+      "vl": "22.66",
+      "ch": "+4.57%",
       "dir": 1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "3.93%",
+      "vl": "3.91%",
       "ch": "",
       "dir": 0
     },
@@ -110,22 +110,17 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 1.47%",
-    "standfirst": "At the last close: S&P 500 7,297.07 (-1.47%); Nasdaq 24,187 (-2.37%); Dow 50,761 (-0.77%). VIX 21.67 (+17.39%).",
+    "headline": "The S&P 500 fell 0.69%",
+    "standfirst": "At the last close: S&P 500 7,246.45 (-0.69%); Nasdaq 23,881 (-1.26%); Dow 50,794 (+0.06%). VIX 22.66 (+4.57%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "4 of 6 names on the watchlist closed higher.",
-      "VMRK led at +1.45%; BXP lagged at -0.87%."
+      "PLD led at +0.74%; KRE lagged at -0.37%."
     ],
-    "card2_title": "On the calendar today",
+    "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
-      {
-        "when": "08:30 ET · Today",
-        "title": "Employment Situation",
-        "body": "November payrolls. The last jobs report before the December FOMC."
-      },
       {
         "when": "Wed · Dec 9",
         "title": "FOMC decision",
@@ -145,54 +140,59 @@
         "when": "Tue · Dec 15",
         "title": "Producer Price Index",
         "body": "November PPI."
+      },
+      {
+        "when": "Wed · Jan 27",
+        "title": "FOMC decision",
+        "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 4"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 7"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,297.07",
+      "val": "7,246.45",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.47%",
+        "txt": "0.69%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,351.69</span> · <span class=\"up mono\">+6.2%</span> YoY"
+      "note": "Open <span class=\"mono\">7,259.10</span> · <span class=\"up mono\">+5.8%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,187",
+      "val": "23,881",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "2.37%",
+        "txt": "1.26%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,380</span>"
+      "note": "Open <span class=\"mono\">23,920</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,761",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.77%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">51,143</span>"
-    },
-    {
-      "lbl": "VIX · Volatility",
-      "val": "21.67",
+      "val": "50,794",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "17.39%",
+        "txt": "0.06%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">21.49</span>"
+      "note": "Open <span class=\"mono\">50,809</span>"
+    },
+    {
+      "lbl": "VIX · Volatility",
+      "val": "22.66",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "4.57%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">22.24</span>"
     }
   ],
   "economy": {
@@ -336,6 +336,30 @@
   },
   "headlines": [
     {
+      "when": "Dec 06",
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+    },
+    {
+      "when": "Dec 06",
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+    },
+    {
+      "when": "Dec 05",
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+    },
+    {
       "when": "Dec 04",
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "blurb": "",
@@ -358,34 +382,10 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
-    },
-    {
-      "when": "Dec 04",
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
-    },
-    {
-      "when": "Dec 04",
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-    },
-    {
-      "when": "Dec 04",
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.08%, overnight SOFR at 3.93%",
+    "headline": "The 10-year at 5.08%, overnight SOFR at 3.91%",
     "standfirst": "An illustrative agency coupon prices at 6.43–6.73%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Dec 03, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "3.93",
+      "val": "3.91",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,30 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Banks’ Apartment Loan Distress Hits a 13-Year High",
+      "when": "Dec 07",
+      "link": "https://commercialobserver.com/2026/12/bank-apartment-loan-distress/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "‘Unanchored Strip’ Is Retail’s Newest Institutional-Grade Investment Asset",
+      "when": "Dec 07",
+      "link": "https://commercialobserver.com/2026/12/unanchored-strip-retail-investment-convenience-stores/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Winston Fisher On the ‘Relatively Simple’ Formula for Fisher Brothers’ Success",
+      "when": "Dec 07",
+      "link": "https://commercialobserver.com/2026/12/winston-fisher-brothers-office-retail-ai/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Sunday Summary: The Most Wonderful Time of the Year",
+      "when": "Dec 06",
+      "link": "https://commercialobserver.com/2026/12/sunday-summary-the-most-wonderful-time-of-the-year/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Children’s National Plans New D.C. Hospital at Walter Reed Campus",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/childrens-national-dc-hospital-walter-reed-trump-bowser/"
@@ -442,30 +466,6 @@
       "title": "NorthPoint Buys Industrial Portfolio From Blackstone in SoCal’s Inland Empire",
       "when": "Dec 04",
       "link": "https://commercialobserver.com/2026/12/california-northpoint-industrial-blackstone-link-logistics-inland-empire/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "The Herd Is Heard: Data Center Turned Away From Site Near Nashville Zoo",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/data-center-nashville-zoo-dc-blox/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "High-Net-Worth Buyer Nabs SoHo Mixed-Use Property for $31M",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/521-broadway-sale-high-net-worth-buyer/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Wells Fargo, Deutsche Bank Originate $450M CMBS Loan for Hudson Commons",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/wells-fargo-deutsche-bank-450m-cmbs-loan-hudson-commons/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Integritas Capital Lends $54M for Brooklyn Multifamily Tower",
-      "when": "Dec 04",
-      "link": "https://commercialobserver.com/2026/12/integritas-capital-brooklyn-apartments/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "66.77",
+      "price": "66.53",
       "chg": "-0.37%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.64",
-      "chg": "+0.96%",
+      "price": "97.20",
+      "chg": "+0.58%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
       "price": "62.71",
-      "chg": "-0.87%",
-      "dir": -1
+      "chg": "+0.00%",
+      "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.37",
-      "chg": "+0.34%",
+      "price": "129.32",
+      "chg": "+0.74%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.39",
-      "chg": "+1.45%",
+      "price": "66.74",
+      "chg": "+0.53%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "232.59",
-      "chg": "+0.89%",
+      "price": "233.29",
+      "chg": "+0.30%",
       "dir": 1
     }
   ],
