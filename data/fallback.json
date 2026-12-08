@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 08, 2026",
     "as_of": "Auto-compiled from public sources · Dec 08, 2026",
     "compiled": "Compiled Dec 08, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-08T14:50:24Z"
+    "generated_utc": "2026-12-08T20:41:05Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,264.71",
-      "ch": "+0.58%",
+      "vl": "7,261.38",
+      "ch": "+0.54%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,060",
-      "ch": "+0.98%",
+      "vl": "24,033",
+      "ch": "+0.87%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,587",
-      "ch": "+0.33%",
+      "vl": "50,750",
+      "ch": "+0.65%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "22.31",
-      "ch": "-4.08%",
+      "vl": "21.59",
+      "ch": "-7.18%",
       "dir": -1
     },
     {
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.18%",
+      "vl": "1.21%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.55%",
+      "vl": "3.63%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 0.58%",
-    "standfirst": "At the last close: S&P 500 7,264.71 (+0.58%); Nasdaq 24,060 (+0.98%); Dow 50,587 (+0.33%). VIX 22.31 (-4.08%).",
+    "headline": "The S&P 500 rose 0.54%",
+    "standfirst": "At the last close: S&P 500 7,261.38 (+0.54%); Nasdaq 24,033 (+0.87%); Dow 50,750 (+0.65%). VIX 21.59 (-7.18%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "0 of 6 names on the watchlist closed higher.",
-      "BXP led at -0.46%; VMRK lagged at -0.69%."
+      "2 of 6 names on the watchlist closed higher.",
+      "PLD led at +0.16%; BXP lagged at -1.68%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 8"
+    "quote_note": "Quotes ~15-min delayed · as of 3:40 PM ET, Dec 8"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,264.71",
+      "val": "7,261.38",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.58%",
+        "txt": "0.54%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">7,235.29</span> · <span class=\"up mono\">+6.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,060",
+      "val": "24,033",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.98%",
+        "txt": "0.87%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">23,899</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,587",
+      "val": "50,750",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.33%",
+        "txt": "0.65%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,449</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "22.31",
+      "val": "21.59",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "4.08%",
+        "txt": "7.18%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">22.39</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.18%, high-yield at 3.55%",
-    "standfirst": "The high-yield premium over investment grade is 2.37 percentage points. The 2s10s Treasury spread is +22 bps.",
+    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.63%",
+    "standfirst": "The high-yield premium over investment grade is 2.42 percentage points. The 2s10s Treasury spread is +22 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,39 +296,39 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.18",
+      "val": "1.21",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "+0.01pp",
+        "txt": "+0.03pp",
         "note": "wider"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.55",
+      "val": "3.63",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "+0.07pp",
+        "txt": "+0.08pp",
         "note": "wider"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.37",
+      "val": "2.42",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.18,
-    "hy": 3.55
+    "ig": 1.21,
+    "hy": 3.63
   },
   "news": {
     "headline": "Latest headlines",
@@ -337,11 +337,19 @@
   "headlines": [
     {
       "when": "Dec 08",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
       "blurb": "",
       "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+    },
+    {
+      "when": "Dec 08",
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
     },
     {
       "when": "Dec 08",
@@ -352,6 +360,14 @@
       "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
     },
     {
+      "when": "Dec 08",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+    },
+    {
       "when": "Dec 07",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
       "blurb": "",
@@ -360,28 +376,12 @@
       "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
     },
     {
-      "when": "Dec 07",
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
-    },
-    {
       "when": "Dec 06",
       "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
-    },
-    {
-      "when": "Dec 06",
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
     }
   ],
   "cre": {
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
+      "title": "Law Firm Elman Freiberg Expands to 12K SF at 950 Third Avenue",
       "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/retail-ai-icsc-2026/"
+      "link": "https://commercialobserver.com/2026/12/elman-freiberg-lease-expansion-950-third-avenue/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Consulting Firm Stack55 Launches AI Chat Product Signals",
+      "title": "Vista Equity Partners Relocating to 40K SF at 2 Manhattan West",
       "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/consulting-firm-stack55-signals/"
+      "link": "https://commercialobserver.com/2026/12/vista-equity-partners-relocating-lease-2-manhattan-west/"
     },
     {
       "source": "Commercial Observer",
-      "title": "The Healthy Malls Stalked by Commercial Mortgage-Backed Securities Defaults",
+      "title": "Coffee Shop Bluestone Lane to Open at 25 Water Street in FiDi",
       "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/malls-commercial-mortgage-backed-securities-defaults/"
+      "link": "https://commercialobserver.com/2026/12/bluestone-lane-lease-25-water-street-soma/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Meet the Honorees: Anthony Scavo of Basis Industrial",
+      "title": "Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands",
       "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/meet-the-honorees-anthony-scavo-of-basis-industrial/"
+      "link": "https://commercialobserver.com/2026/12/integra-miami-beach-venetian-islands/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Podcast: How to Automate CRE Deal Sourcing with AI, with Altrio CEO Raj Singh",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/podcast-how-to-automate-cre-deal-sourcing-with-ai-with-altrio-ceo-raj-singh/"
+      "title": "Colliers Hires Andrew Chase, Brooks Hauf as Vice Presidents in New York",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/colliers-hires-andrew-chase-brooks-hauf-vice-presidents-new-york/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/lilac-hospitality-lease-103-105-macdougal-street/"
+      "title": "Broadway Theaters One Step Closer to Averting a Strike",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/broadway-theaters-one-step-closer-to-averting-a-strike/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "65.31",
-      "chg": "-0.62%",
-      "dir": -1
+      "price": "65.76",
+      "chg": "+0.06%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.71",
-      "chg": "-0.56%",
+      "price": "95.96",
+      "chg": "-0.30%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.97",
-      "chg": "-0.46%",
+      "price": "62.20",
+      "chg": "-1.68%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "126.94",
-      "chg": "-0.51%",
-      "dir": -1
+      "price": "127.80",
+      "chg": "+0.16%",
+      "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.41",
-      "chg": "-0.69%",
+      "price": "65.77",
+      "chg": "-0.14%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "229.49",
-      "chg": "-0.54%",
+      "price": "230.39",
+      "chg": "-0.15%",
       "dir": -1
     }
   ],
