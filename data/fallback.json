@@ -3,7 +3,7 @@
     "date_line": "Monday · Dec 07, 2026",
     "as_of": "Auto-compiled from public sources · Dec 07, 2026",
     "compiled": "Compiled Dec 07, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-07T21:59:36Z"
+    "generated_utc": "2026-12-08T03:11:20Z"
   },
   "ticker": [
     {
@@ -147,7 +147,7 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 4:59 PM ET, Dec 7"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 7"
   },
   "markets_tiles": [
     {
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Podcast: How to Automate CRE Deal Sourcing with AI, with Altrio CEO Raj Singh",
+      "when": "Dec 07",
+      "link": "https://commercialobserver.com/2026/12/podcast-how-to-automate-cre-deal-sourcing-with-ai-with-altrio-ceo-raj-singh/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
       "when": "Dec 07",
       "link": "https://commercialobserver.com/2026/12/lilac-hospitality-lease-103-105-macdougal-street/"
@@ -460,12 +466,6 @@
       "title": "Philanthropic Organization Expands to 32K SF at Carnegie Hall Tower",
       "when": "Dec 07",
       "link": "https://commercialobserver.com/2026/12/secunda-foundation-lease-expansion-carnegie-hall-tower/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "National Pension Service of Korea Expands to 10K SF at RXR’s 590 Madison Avenue",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/national-pension-service-of-korea-lease-expansion-rxr-590-madison-avenue/"
     }
   ],
   "cre_fund_tiles": [
