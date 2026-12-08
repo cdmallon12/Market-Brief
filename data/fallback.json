@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date_line": "Monday · Dec 07, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 07, 2026",
-    "compiled": "Compiled Dec 07, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-08T03:11:20Z"
+    "date_line": "Tuesday · Dec 08, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 08, 2026",
+    "compiled": "Compiled Dec 08, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-08T08:20:47Z"
   },
   "ticker": [
     {
@@ -122,12 +122,12 @@
     "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
       {
-        "when": "Wed · Dec 9",
+        "when": "Tomorrow",
         "title": "FOMC decision",
         "body": "Final meeting of 2026, with the Summary of Economic Projections and dot plot including the first full look at 2027."
       },
       {
-        "when": "Wed · Dec 9",
+        "when": "Tomorrow",
         "title": "AVGO earnings",
         "body": "Scheduled to report after close."
       },
@@ -147,7 +147,7 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 7"
+    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 7)"
   },
   "markets_tiles": [
     {
@@ -159,7 +159,7 @@
         "txt": "1.02%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,259.10</span> · <span class=\"up mono\">+5.5%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,297.07</span> · <span class=\"up mono\">+5.5%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
@@ -170,7 +170,7 @@
         "txt": "1.49%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,920</span>"
+      "note": "Prior close <span class=\"mono\">24,187</span>"
     },
     {
       "lbl": "Dow Jones",
@@ -181,7 +181,7 @@
         "txt": "0.67%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,809</span>"
+      "note": "Prior close <span class=\"mono\">50,761</span>"
     },
     {
       "lbl": "VIX · Volatility",
@@ -192,7 +192,7 @@
         "txt": "7.34%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">22.24</span>"
+      "note": "Prior close <span class=\"mono\">21.67</span>"
     }
   ],
   "economy": {
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Meet the Honorees: Anthony Scavo of Basis Industrial",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/meet-the-honorees-anthony-scavo-of-basis-industrial/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Podcast: How to Automate CRE Deal Sourcing with AI, with Altrio CEO Raj Singh",
       "when": "Dec 07",
       "link": "https://commercialobserver.com/2026/12/podcast-how-to-automate-cre-deal-sourcing-with-ai-with-altrio-ceo-raj-singh/"
@@ -460,12 +466,6 @@
       "title": "Selling New York City Can Be a Retail Broker’s Toughest Assignment",
       "when": "Dec 07",
       "link": "https://commercialobserver.com/2026/12/selling-new-york-city-retail-brokers/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Philanthropic Organization Expands to 32K SF at Carnegie Hall Tower",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/secunda-foundation-lease-expansion-carnegie-hall-tower/"
     }
   ],
   "cre_fund_tiles": [
