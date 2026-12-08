@@ -3,32 +3,32 @@
     "date_line": "Tuesday · Dec 08, 2026",
     "as_of": "Auto-compiled from public sources · Dec 08, 2026",
     "compiled": "Compiled Dec 08, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-08T08:20:47Z"
+    "generated_utc": "2026-12-08T14:50:24Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,222.54",
-      "ch": "-1.02%",
-      "dir": -1
+      "vl": "7,264.71",
+      "ch": "+0.58%",
+      "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "23,826",
-      "ch": "-1.49%",
-      "dir": -1
+      "vl": "24,060",
+      "ch": "+0.98%",
+      "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,421",
-      "ch": "-0.67%",
-      "dir": -1
+      "vl": "50,587",
+      "ch": "+0.33%",
+      "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "23.26",
-      "ch": "+7.34%",
-      "dir": 1
+      "vl": "22.31",
+      "ch": "-4.08%",
+      "dir": -1
     },
     {
       "nm": "10Y UST",
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 1.02%",
-    "standfirst": "At the last close: S&P 500 7,222.54 (-1.02%); Nasdaq 23,826 (-1.49%); Dow 50,421 (-0.67%). VIX 23.26 (+7.34%).",
+    "headline": "The S&P 500 rose 0.58%",
+    "standfirst": "At the last close: S&P 500 7,264.71 (+0.58%); Nasdaq 24,060 (+0.98%); Dow 50,587 (+0.33%). VIX 22.31 (-4.08%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "1 of 6 names on the watchlist closed higher.",
-      "BXP led at +0.88%; KRE lagged at -1.57%."
+      "0 of 6 names on the watchlist closed higher.",
+      "BXP led at -0.46%; VMRK lagged at -0.69%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,52 +147,52 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 7)"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 8"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,222.54",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "1.02%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">7,297.07</span> · <span class=\"up mono\">+5.5%</span> YoY"
-    },
-    {
-      "lbl": "Nasdaq Composite",
-      "val": "23,826",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "1.49%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">24,187</span>"
-    },
-    {
-      "lbl": "Dow Jones",
-      "val": "50,421",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.67%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">50,761</span>"
-    },
-    {
-      "lbl": "VIX · Volatility",
-      "val": "23.26",
+      "val": "7,264.71",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "7.34%",
+        "txt": "0.58%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">21.67</span>"
+      "note": "Open <span class=\"mono\">7,235.29</span> · <span class=\"up mono\">+6.1%</span> YoY"
+    },
+    {
+      "lbl": "Nasdaq Composite",
+      "val": "24,060",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "0.98%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">23,899</span>"
+    },
+    {
+      "lbl": "Dow Jones",
+      "val": "50,587",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "0.33%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">50,449</span>"
+    },
+    {
+      "lbl": "VIX · Volatility",
+      "val": "22.31",
+      "tone": "neg",
+      "delta": {
+        "dir": -1,
+        "txt": "4.08%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">22.39</span>"
     }
   ],
   "economy": {
@@ -336,6 +336,22 @@
   },
   "headlines": [
     {
+      "when": "Dec 08",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+    },
+    {
+      "when": "Dec 08",
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+    },
+    {
       "when": "Dec 07",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
       "blurb": "",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
-    },
-    {
-      "when": "Dec 05",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
-    },
-    {
-      "when": "Dec 04",
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
     }
   ],
   "cre": {
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "As ICSC New York Kicks Off, AI Is Top of Mind in Retail",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/retail-ai-icsc-2026/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Consulting Firm Stack55 Launches AI Chat Product Signals",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/consulting-firm-stack55-signals/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "The Healthy Malls Stalked by Commercial Mortgage-Backed Securities Defaults",
+      "when": "Dec 08",
+      "link": "https://commercialobserver.com/2026/12/malls-commercial-mortgage-backed-securities-defaults/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Meet the Honorees: Anthony Scavo of Basis Industrial",
       "when": "Dec 08",
       "link": "https://commercialobserver.com/2026/12/meet-the-honorees-anthony-scavo-of-basis-industrial/"
@@ -448,24 +466,6 @@
       "title": "Sip & Guzzle Owner Inks 8K-SF Retail Lease in Greenwich Village for New Venture",
       "when": "Dec 07",
       "link": "https://commercialobserver.com/2026/12/lilac-hospitality-lease-103-105-macdougal-street/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Burlington Stores Taking Over Former Kidstown Location in the Bronx",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/burlington-stores-bronx-lease-100-east-170th-street/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Kushner’s 1M-SF Monmouth Square 86% Leased With Recent Deals",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/kushner-monmouth-square-leases-new-jersey/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Selling New York City Can Be a Retail Broker’s Toughest Assignment",
-      "when": "Dec 07",
-      "link": "https://commercialobserver.com/2026/12/selling-new-york-city-retail-brokers/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "65.72",
-      "chg": "-1.57%",
+      "price": "65.31",
+      "chg": "-0.62%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.25",
-      "chg": "-0.40%",
+      "price": "95.71",
+      "chg": "-0.56%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.26",
-      "chg": "+0.88%",
-      "dir": 1
+      "price": "62.97",
+      "chg": "-0.46%",
+      "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.59",
-      "chg": "-0.61%",
+      "price": "126.94",
+      "chg": "-0.51%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.86",
-      "chg": "-0.80%",
+      "price": "65.41",
+      "chg": "-0.69%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "230.74",
-      "chg": "-0.80%",
+      "price": "229.49",
+      "chg": "-0.54%",
       "dir": -1
     }
   ],
