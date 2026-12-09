@@ -3,31 +3,31 @@
     "date_line": "Wednesday · Dec 09, 2026",
     "as_of": "Auto-compiled from public sources · Dec 09, 2026",
     "compiled": "Compiled Dec 09, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-09T07:45:35Z"
+    "generated_utc": "2026-12-09T14:50:31Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,257.08",
-      "ch": "+0.48%",
+      "vl": "7,281.29",
+      "ch": "+0.33%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,026",
-      "ch": "+0.84%",
+      "vl": "24,078",
+      "ch": "+0.22%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,739",
-      "ch": "+0.63%",
+      "vl": "50,969",
+      "ch": "+0.45%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "21.83",
-      "ch": "-6.15%",
+      "vl": "21.37",
+      "ch": "-2.11%",
       "dir": -1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged higher 0.48%",
-    "standfirst": "At the last close: S&P 500 7,257.08 (+0.48%); Nasdaq 24,026 (+0.84%); Dow 50,739 (+0.63%). VIX 21.83 (-6.15%).",
+    "headline": "The S&P 500 edged higher 0.33%",
+    "standfirst": "At the last close: S&P 500 7,281.29 (+0.33%); Nasdaq 24,078 (+0.22%); Dow 50,969 (+0.45%). VIX 21.37 (-2.11%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "PLD led at +0.38%; BXP lagged at -2.26%."
+      "5 of 6 names on the watchlist closed higher.",
+      "KRE led at +0.37%; SPG lagged at -0.29%."
     ],
     "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,52 +147,52 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 8)"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 9"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,257.08",
+      "val": "7,281.29",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.48%",
+        "txt": "0.33%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">7,222.54</span> · <span class=\"up mono\">+6.1%</span> YoY"
+      "note": "Open <span class=\"mono\">7,239.39</span> · <span class=\"up mono\">+6.4%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,026",
+      "val": "24,078",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.84%",
+        "txt": "0.22%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">23,826</span>"
+      "note": "Open <span class=\"mono\">23,920</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,739",
+      "val": "50,969",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.63%",
+        "txt": "0.45%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">50,421</span>"
+      "note": "Open <span class=\"mono\">50,634</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "21.83",
+      "val": "21.37",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "6.15%",
+        "txt": "2.11%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">23.26</span>"
+      "note": "Open <span class=\"mono\">22.71</span>"
     }
   ],
   "economy": {
@@ -344,6 +344,14 @@
       "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
     },
     {
+      "when": "Dec 09",
+      "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+    },
+    {
       "when": "Dec 08",
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "blurb": "",
@@ -374,14 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
     }
   ],
   "cre": {
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Podcast: How Zoning Data Is Changing CRE Deals, with Zoneomics CEO Matthew Player",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/podcast-how-zoning-data-is-changing-cre-deals-with-zoneomics-ceo-matthew-player/"
+      "title": "Rising Costs, Limited Financing Impact Maintenance of NYC’s Rent-Stabilized Stock",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/rising-costs-financing-maintenance-nyc-rent-stabilized-apartments/"
     },
     {
       "source": "Commercial Observer",
-      "title": "FTAI Aviation Secures 46K SF at 61 Ninth Avenue in Chelsea",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/ftai-aviation-lease-61-ninth-avenue-chelsea/"
+      "title": "TF Cornerstone, Brodsky Buy Greenpoint Development Site for $190M",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/tf-cornerstone-brodsky-buy-greenpoint-terminal/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Software Company Concourse Tech Takes 8K SF at 115 West 30th Street",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/concourse-tech-lease-115-west-30th-street/"
+      "title": "Perimeter Compute Launches With Eye-Popping $41M Seed Round",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/perimeter-compute-seed-round/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Recently Launched Erebor Bank Grows to 63K SF at 401 Park Avenue South",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/erebor-bank-lease-401-park-avenue-south/"
+      "title": "Comp AI Secures First Official NYC Office at 3 East 28th Street",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/comp-ai-lease-office-3-east-28th-street/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Law Firm Elman Freiberg Expands to 12K SF at 950 Third Avenue",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/elman-freiberg-lease-expansion-950-third-avenue/"
+      "title": "Signature Acquisitions Seals CMBS Loan Modification for N.J. Office Portfolio",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/signature-acquisitions-modification-iron-hound/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Vista Equity Partners Relocating to 40K SF at 2 Manhattan West",
-      "when": "Dec 08",
-      "link": "https://commercialobserver.com/2026/12/vista-equity-partners-relocating-lease-2-manhattan-west/"
+      "title": "The Plan: The Elodie Aims at Where the Upper East Side Tips ‘From Canes to Strollers’",
+      "when": "Dec 09",
+      "link": "https://commercialobserver.com/2026/12/the-plan-the-elodie-upper-east-side/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "65.63",
-      "chg": "-0.14%",
-      "dir": -1
+      "price": "65.87",
+      "chg": "+0.37%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.93",
-      "chg": "-0.33%",
-      "dir": -1
+      "price": "96.05",
+      "chg": "+0.13%",
+      "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.83",
-      "chg": "-2.26%",
-      "dir": -1
+      "price": "61.94",
+      "chg": "+0.17%",
+      "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.08",
-      "chg": "+0.38%",
+      "price": "128.12",
+      "chg": "+0.03%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.66",
-      "chg": "-0.30%",
-      "dir": -1
+      "price": "65.76",
+      "chg": "+0.15%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "231.00",
-      "chg": "+0.11%",
-      "dir": 1
+      "price": "230.34",
+      "chg": "-0.29%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
