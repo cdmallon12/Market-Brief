@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date_line": "Tuesday · Dec 08, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 08, 2026",
-    "compiled": "Compiled Dec 08, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-09T00:20:25Z"
+    "date_line": "Wednesday · Dec 09, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 09, 2026",
+    "compiled": "Compiled Dec 09, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-09T07:45:35Z"
   },
   "ticker": [
     {
@@ -118,21 +118,21 @@
       "2 of 6 names on the watchlist closed higher.",
       "PLD led at +0.38%; BXP lagged at -2.26%."
     ],
-    "card2_title": "Coming up",
+    "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
     "catalysts": [
       {
-        "when": "Tomorrow",
+        "when": "14:00 ET · Today",
         "title": "FOMC decision",
         "body": "Final meeting of 2026, with the Summary of Economic Projections and dot plot including the first full look at 2027."
       },
       {
-        "when": "Tomorrow",
+        "when": "Today",
         "title": "AVGO earnings",
         "body": "Scheduled to report after close."
       },
       {
-        "when": "Thu · Dec 10",
+        "when": "Tomorrow",
         "title": "Consumer Price Index",
         "body": "November CPI, headline and core."
       },
@@ -147,7 +147,7 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 8"
+    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 8)"
   },
   "markets_tiles": [
     {
@@ -159,7 +159,7 @@
         "txt": "0.48%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,235.29</span> · <span class=\"up mono\">+6.1%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,222.54</span> · <span class=\"up mono\">+6.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
@@ -170,7 +170,7 @@
         "txt": "0.84%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,899</span>"
+      "note": "Prior close <span class=\"mono\">23,826</span>"
     },
     {
       "lbl": "Dow Jones",
@@ -181,7 +181,7 @@
         "txt": "0.63%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,449</span>"
+      "note": "Prior close <span class=\"mono\">50,421</span>"
     },
     {
       "lbl": "VIX · Volatility",
@@ -192,7 +192,7 @@
         "txt": "6.15%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">22.39</span>"
+      "note": "Prior close <span class=\"mono\">23.26</span>"
     }
   ],
   "economy": {
@@ -336,6 +336,22 @@
   },
   "headlines": [
     {
+      "when": "Dec 09",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+    },
+    {
+      "when": "Dec 08",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+    },
+    {
       "when": "Dec 08",
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
       "blurb": "",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-    },
-    {
-      "when": "Dec 07",
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
     }
   ],
   "cre": {
