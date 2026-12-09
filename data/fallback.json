@@ -3,48 +3,48 @@
     "date_line": "Wednesday · Dec 09, 2026",
     "as_of": "Auto-compiled from public sources · Dec 09, 2026",
     "compiled": "Compiled Dec 09, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-09T14:50:31Z"
+    "generated_utc": "2026-12-09T23:33:03Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,281.29",
-      "ch": "+0.33%",
+      "vl": "7,258.07",
+      "ch": "+0.01%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,078",
-      "ch": "+0.22%",
+      "vl": "24,063",
+      "ch": "+0.16%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,969",
-      "ch": "+0.45%",
-      "dir": 1
+      "vl": "50,735",
+      "ch": "-0.01%",
+      "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "21.37",
-      "ch": "-2.11%",
+      "vl": "20.73",
+      "ch": "-5.04%",
       "dir": -1
     },
     {
       "nm": "10Y UST",
-      "vl": "5.01%",
+      "vl": "4.92%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "2Y UST",
-      "vl": "4.83%",
+      "vl": "4.78%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "30Y UST",
-      "vl": "5.38%",
+      "vl": "5.31%",
       "ch": "",
       "dir": 0
     },
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.21%",
+      "vl": "1.20%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.63%",
+      "vl": "3.60%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged higher 0.33%",
-    "standfirst": "At the last close: S&P 500 7,281.29 (+0.33%); Nasdaq 24,078 (+0.22%); Dow 50,969 (+0.45%). VIX 21.37 (-2.11%).",
+    "headline": "The S&P 500 was little changed",
+    "standfirst": "At the last close: S&P 500 7,258.07 (+0.01%); Nasdaq 24,063 (+0.16%); Dow 50,735 (-0.01%). VIX 20.73 (-5.04%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "KRE led at +0.37%; SPG lagged at -0.29%."
+      "3 of 6 names on the watchlist closed higher.",
+      "BXP led at +2.31%; KRE lagged at -0.73%."
     ],
     "card2_title": "On the calendar today",
     "card2_sub": "Scheduled releases and earnings (ET)",
@@ -147,49 +147,49 @@
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 9"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 9"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,281.29",
+      "val": "7,258.07",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.33%",
+        "txt": "0.01%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,239.39</span> · <span class=\"up mono\">+6.4%</span> YoY"
+      "note": "Open <span class=\"mono\">7,239.39</span> · <span class=\"up mono\">+5.4%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,078",
+      "val": "24,063",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.22%",
+        "txt": "0.16%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">23,920</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,969",
-      "tone": "pos",
+      "val": "50,735",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "0.45%",
+        "dir": -1,
+        "txt": "0.01%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,634</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "21.37",
+      "val": "20.73",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "2.11%",
+        "txt": "5.04%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">22.71</span>"
@@ -254,25 +254,25 @@
   "energy_tiles": [
     {
       "lbl": "Brent Crude",
-      "val": "$98.28",
+      "val": "$101.36",
       "unit": "",
       "tone": "",
       "note": "Global benchmark — the swing factor in headline inflation",
       "delta": {
-        "dir": -1,
-        "txt": "-0.85",
+        "dir": 1,
+        "txt": "+6.17",
         "note": "d/d"
       }
     },
     {
       "lbl": "WTI Crude",
-      "val": "$86.72",
+      "val": "$84.21",
       "unit": "",
       "tone": "",
       "note": "U.S. benchmark",
       "delta": {
         "dir": 1,
-        "txt": "+3.95",
+        "txt": "+0.63",
         "note": "d/d"
       }
     },
@@ -285,50 +285,50 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.63%",
-    "standfirst": "The high-yield premium over investment grade is 2.42 percentage points. The 2s10s Treasury spread is +18 bps.",
+    "headline": "Investment-grade OAS at 1.20%, high-yield at 3.60%",
+    "standfirst": "The high-yield premium over investment grade is 2.40 percentage points. The 2s10s Treasury spread is +14 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +18 bps; 3m10y +64 bps; 5s30s +53 bps; 10s30s +37 bps."
+      "Across the curve: 2s10s +14 bps; 3m10y +54 bps; 5s30s +53 bps; 10s30s +39 bps."
     ]
   },
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.21",
+      "val": "1.20",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "+0.03pp",
-        "note": "wider"
+        "txt": "-0.01pp",
+        "note": "tighter"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.63",
+      "val": "3.60",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "+0.08pp",
-        "note": "wider"
+        "txt": "-0.03pp",
+        "note": "tighter"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.42",
+      "val": "2.40",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.21,
-    "hy": 3.63
+    "ig": 1.2,
+    "hy": 3.6
   },
   "news": {
     "headline": "Latest headlines",
@@ -337,57 +337,57 @@
   "headlines": [
     {
       "when": "Dec 09",
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
       "blurb": "",
       "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
     },
     {
       "when": "Dec 09",
-      "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
+    },
+    {
+      "when": "Dec 09",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+    },
+    {
+      "when": "Dec 09",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+    },
+    {
+      "when": "Dec 09",
+      "title": "Here is what changed in the new Fed statement",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
+    },
+    {
+      "when": "Dec 09",
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
-    },
-    {
-      "when": "Dec 08",
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.01%, overnight SOFR at 3.91%",
-    "standfirst": "An illustrative agency coupon prices at 6.36–6.66%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Dec 08, 2026",
+    "headline": "The 10-year at 4.92%, overnight SOFR at 3.91%",
+    "standfirst": "An illustrative agency coupon prices at 6.27–6.57%. The Freddie Mac 30-year survey rate is 7.21%.",
+    "curve_date": "Dec 09, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,14 +398,14 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "5.01",
+      "val": "4.92",
       "unit": "%",
       "tone": "",
-      "note": "2s10s curve spread: <span class=\"mono\">+18 bps</span>"
+      "note": "2s10s curve spread: <span class=\"mono\">+14 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.83",
+      "val": "4.78",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Rising Costs, Limited Financing Impact Maintenance of NYC’s Rent-Stabilized Stock",
+      "title": "Knight Electric Renews 9K-SF Lease at 599 11th Avenue",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/rising-costs-financing-maintenance-nyc-rent-stabilized-apartments/"
+      "link": "https://commercialobserver.com/2026/12/knight-electric-renews-lease-599-11th-avenue/"
     },
     {
       "source": "Commercial Observer",
-      "title": "TF Cornerstone, Brodsky Buy Greenpoint Development Site for $190M",
+      "title": "Axim Real Estate Partners Acquires Mixed-Use Brooklyn Property for $25M",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/tf-cornerstone-brodsky-buy-greenpoint-terminal/"
+      "link": "https://commercialobserver.com/2026/12/axim-real-estate-buys-271-lenox-25m-greystone/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Perimeter Compute Launches With Eye-Popping $41M Seed Round",
+      "title": "IBT Media Picks Up 347 West 36th Street in $27M Owner-Occupier Deal",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/perimeter-compute-seed-round/"
+      "link": "https://commercialobserver.com/2026/12/ibt-media-affiliate-buys-347-west-36th-street/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Comp AI Secures First Official NYC Office at 3 East 28th Street",
+      "title": "TZ Capital Lands $40M Loan for New Palm Beach, Fla., Purchases",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/comp-ai-lease-office-3-east-28th-street/"
+      "link": "https://commercialobserver.com/2026/12/tz-capital-219-worth-avenue-steven-tananbaum/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Signature Acquisitions Seals CMBS Loan Modification for N.J. Office Portfolio",
+      "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/signature-acquisitions-modification-iron-hound/"
+      "link": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/"
     },
     {
       "source": "Commercial Observer",
-      "title": "The Plan: The Elodie Aims at Where the Upper East Side Tips ‘From Canes to Strollers’",
+      "title": "Fantasy Sports Platform PrizePicks to Open First NYC Office Near Union Square",
       "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/the-plan-the-elodie-upper-east-side/"
+      "link": "https://commercialobserver.com/2026/12/prizepicks-lease-office-union-square-215-park-avenue-south/"
     }
   ],
   "cre_fund_tiles": [
@@ -511,17 +511,17 @@
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.36–6.66",
+      "val": "6.27–6.57",
       "unit": "%",
       "tone": "",
-      "note": "10Y (5.01%) + 135–165 bp agency spread"
+      "note": "10Y (4.92%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
-    "2s10s": "+18",
-    "3m10y": "+64",
+    "2s10s": "+14",
+    "3m10y": "+54",
     "5s30s": "+53",
-    "10s30s": "+37"
+    "10s30s": "+39"
   },
   "cre_market": {
     "as_of": "As of Aug 2026 · manually maintained from CBRE, CoStar & Trepp releases"
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "65.87",
-      "chg": "+0.37%",
-      "dir": 1
+      "price": "65.15",
+      "chg": "-0.73%",
+      "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.05",
-      "chg": "+0.13%",
+      "price": "96.28",
+      "chg": "+0.36%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.94",
-      "chg": "+0.17%",
+      "price": "63.26",
+      "chg": "+2.31%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.12",
-      "chg": "+0.03%",
-      "dir": 1
+      "price": "127.30",
+      "chg": "-0.61%",
+      "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.76",
-      "chg": "+0.15%",
-      "dir": 1
+      "price": "65.50",
+      "chg": "-0.24%",
+      "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "230.34",
-      "chg": "-0.29%",
-      "dir": -1
+      "price": "231.85",
+      "chg": "+0.37%",
+      "dir": 1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
@@ -651,14 +651,14 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.29,
+      "y": 4.3,
       "axis": true,
       "mark": true
     },
     {
       "t": "3M",
       "x": 0.25,
-      "y": 4.37,
+      "y": 4.38,
       "axis": false,
       "mark": false
     },
@@ -672,63 +672,63 @@
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.71,
+      "y": 4.7,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.83,
+      "y": 4.78,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.81,
+      "y": 4.74,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.85,
+      "y": 4.78,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.92,
+      "y": 4.84,
       "axis": false,
       "mark": false
     },
     {
       "t": "10Y",
       "x": 10,
-      "y": 5.01,
+      "y": 4.92,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.42,
+      "y": 5.35,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.38,
+      "y": 5.31,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.51
+    "new": 6.42
   },
   "orig": {
     "y2025": 633.7,
