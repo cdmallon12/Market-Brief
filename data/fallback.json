@@ -3,7 +3,7 @@
     "date_line": "Wednesday · Dec 09, 2026",
     "as_of": "Auto-compiled from public sources · Dec 09, 2026",
     "compiled": "Compiled Dec 09, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-09T23:33:03Z"
+    "generated_utc": "2026-12-10T04:37:28Z"
   },
   "ticker": [
     {
@@ -119,17 +119,12 @@
       "BXP led at +2.31%; KRE lagged at -0.73%."
     ],
     "card2_title": "On the calendar today",
-    "card2_sub": "Scheduled releases and earnings (ET)",
+    "card2_sub": "Scheduled economic releases (ET)",
     "catalysts": [
       {
         "when": "14:00 ET · Today",
         "title": "FOMC decision",
         "body": "Final meeting of 2026, with the Summary of Economic Projections and dot plot including the first full look at 2027."
-      },
-      {
-        "when": "Today",
-        "title": "AVGO earnings",
-        "body": "Scheduled to report after close."
       },
       {
         "when": "Tomorrow",
@@ -145,6 +140,11 @@
         "when": "Wed · Jan 27",
         "title": "FOMC decision",
         "body": "First meeting of 2027. Date is the Fed's tentative schedule and is confirmed at the preceding meeting."
+      },
+      {
+        "when": "Wed · Mar 17",
+        "title": "FOMC decision",
+        "body": "With the Summary of Economic Projections. Tentative Fed schedule."
       }
     ],
     "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 9"
