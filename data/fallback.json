@@ -1,34 +1,34 @@
 {
   "meta": {
-    "date_line": "Wednesday · Dec 09, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 09, 2026",
-    "compiled": "Compiled Dec 09, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-10T04:37:28Z"
+    "date_line": "Thursday · Dec 10, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 10, 2026",
+    "compiled": "Compiled Dec 10, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-10T14:50:25Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,258.07",
-      "ch": "+0.01%",
-      "dir": 1
+      "vl": "7,234.16",
+      "ch": "-0.33%",
+      "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,063",
-      "ch": "+0.16%",
+      "vl": "24,091",
+      "ch": "+0.12%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,735",
-      "ch": "-0.01%",
+      "vl": "50,183",
+      "ch": "-1.09%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "20.73",
-      "ch": "-5.04%",
-      "dir": -1
+      "vl": "20.97",
+      "ch": "+1.16%",
+      "dir": 1
     },
     {
       "nm": "10Y UST",
@@ -62,7 +62,7 @@
     },
     {
       "nm": "CPI",
-      "vl": "4.1%",
+      "vl": "3.7%",
       "ch": "",
       "dir": 0
     },
@@ -110,24 +110,19 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 was little changed",
-    "standfirst": "At the last close: S&P 500 7,258.07 (+0.01%); Nasdaq 24,063 (+0.16%); Dow 50,735 (-0.01%). VIX 20.73 (-5.04%).",
+    "headline": "The S&P 500 edged lower 0.33%",
+    "standfirst": "At the last close: S&P 500 7,234.16 (-0.33%); Nasdaq 24,091 (+0.12%); Dow 50,183 (-1.09%). VIX 20.97 (+1.16%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "3 of 6 names on the watchlist closed higher.",
-      "BXP led at +2.31%; KRE lagged at -0.73%."
+      "2 of 6 names on the watchlist closed higher.",
+      "BXP led at +0.51%; SPG lagged at -1.73%."
     ],
     "card2_title": "On the calendar today",
     "card2_sub": "Scheduled economic releases (ET)",
     "catalysts": [
       {
-        "when": "14:00 ET · Today",
-        "title": "FOMC decision",
-        "body": "Final meeting of 2026, with the Summary of Economic Projections and dot plot including the first full look at 2027."
-      },
-      {
-        "when": "Tomorrow",
+        "when": "08:30 ET · Today",
         "title": "Consumer Price Index",
         "body": "November CPI, headline and core."
       },
@@ -145,61 +140,66 @@
         "when": "Wed · Mar 17",
         "title": "FOMC decision",
         "body": "With the Summary of Economic Projections. Tentative Fed schedule."
+      },
+      {
+        "when": "Wed · Apr 28",
+        "title": "FOMC decision",
+        "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 9"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 10"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,258.07",
-      "tone": "pos",
+      "val": "7,234.16",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "0.01%",
+        "dir": -1,
+        "txt": "0.33%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,239.39</span> · <span class=\"up mono\">+5.4%</span> YoY"
+      "note": "Open <span class=\"mono\">7,206.08</span> · <span class=\"up mono\">+5.0%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,063",
+      "val": "24,091",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.16%",
+        "txt": "0.12%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,920</span>"
+      "note": "Open <span class=\"mono\">23,872</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,735",
+      "val": "50,183",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.01%",
+        "txt": "1.09%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,634</span>"
+      "note": "Open <span class=\"mono\">50,311</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "20.73",
-      "tone": "neg",
+      "val": "20.97",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "5.04%",
+        "dir": 1,
+        "txt": "1.16%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">22.71</span>"
+      "note": "Open <span class=\"mono\">21.70</span>"
     }
   ],
   "economy": {
-    "headline": "Policy and prices: the federal funds target at 3.75-4.00%, headline CPI at 4.1% year over year, core PCE at 3.3%",
-    "standfirst": "Real GDP was last reported at 4.3% annualized. The IMF puts world real growth at 3.3%. The next FOMC decision is scheduled for December 9.",
+    "headline": "Policy and prices: the federal funds target at 3.75-4.00%, headline CPI at 3.7% year over year, core PCE at 3.3%",
+    "standfirst": "Real GDP was last reported at 4.3% annualized. The IMF puts world real growth at 3.3%. The next FOMC decision is scheduled for January 27.",
     "body": [
-      "CPI stands at 4.1% and core PCE at 3.3%, against the Federal Reserve's stated 2% objective.",
+      "CPI stands at 3.7% and core PCE at 3.3%, against the Federal Reserve's stated 2% objective.",
       "The target range has been 3.75-4.00% as of the most recent decision."
     ]
   },
@@ -211,12 +211,12 @@
       "tone": "",
       "pill": {
         "cls": "watch",
-        "txt": "Dec 9 decision"
+        "txt": "Jan 27 decision"
       }
     },
     {
-      "lbl": "CPI Inflation · Oct",
-      "val": "4.1",
+      "lbl": "CPI Inflation · Nov",
+      "val": "3.7",
       "unit": "%",
       "tone": "",
       "note": "Core CPI: <span class=\"mono\">2.9%</span>"
@@ -336,6 +336,38 @@
   },
   "headlines": [
     {
+      "when": "Dec 10",
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "when": "Dec 10",
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+    },
+    {
+      "when": "Dec 10",
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+    },
+    {
+      "when": "Dec 10",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+    },
+    {
       "when": "Dec 09",
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
       "blurb": "",
@@ -350,38 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html"
-    },
-    {
-      "when": "Dec 09",
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
-    },
-    {
-      "when": "Dec 09",
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
-    },
-    {
-      "when": "Dec 09",
-      "title": "Here is what changed in the new Fed statement",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html"
-    },
-    {
-      "when": "Dec 09",
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
     }
   ],
   "cre": {
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Apollo Hires Dara Friedman From BGO as Partner in Real Estate Equity Team",
+      "when": "Dec 10",
+      "link": "https://commercialobserver.com/2026/12/apollo-dara-friedman-real-estate-equity/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Sea Salt Restaurant to Open at 107 East 34th Street in Murray Hill",
+      "when": "Dec 10",
+      "link": "https://commercialobserver.com/2026/12/sea-salt-107-east-34th-street-murray-hill/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Get to Know the Broker: Cindy Scholz of Compass",
+      "when": "Dec 10",
+      "link": "https://commercialobserver.com/2026/12/get-to-know-the-broker-cindy-scholz-compass/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "A Lease Navidad",
+      "when": "Dec 10",
+      "link": "https://commercialobserver.com/2026/12/new-york-city-lease-apartment-rent/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Meet the Honorees: Justin Pelsinger of Charney Companies",
+      "when": "Dec 10",
+      "link": "https://commercialobserver.com/2026/12/meet-the-honorees-justin-pelsinger-of-charney-companies/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Knight Electric Renews 9K-SF Lease at 599 11th Avenue",
       "when": "Dec 09",
       "link": "https://commercialobserver.com/2026/12/knight-electric-renews-lease-599-11th-avenue/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Axim Real Estate Partners Acquires Mixed-Use Brooklyn Property for $25M",
-      "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/axim-real-estate-buys-271-lenox-25m-greystone/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "IBT Media Picks Up 347 West 36th Street in $27M Owner-Occupier Deal",
-      "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/ibt-media-affiliate-buys-347-west-36th-street/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "TZ Capital Lands $40M Loan for New Palm Beach, Fla., Purchases",
-      "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/tz-capital-219-worth-avenue-steven-tananbaum/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Fed Ends 2026 With Rate Hike and Signals Two More Increases for 2027",
-      "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/fed-interest-rate-hike-kevin-warsh-trump/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Fantasy Sports Platform PrizePicks to Open First NYC Office Near Union Square",
-      "when": "Dec 09",
-      "link": "https://commercialobserver.com/2026/12/prizepicks-lease-office-union-square-215-park-avenue-south/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "65.15",
-      "chg": "-0.73%",
+      "price": "64.76",
+      "chg": "-0.60%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.28",
-      "chg": "+0.36%",
-      "dir": 1
+      "price": "95.58",
+      "chg": "-0.73%",
+      "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.26",
-      "chg": "+2.31%",
+      "price": "63.59",
+      "chg": "+0.51%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.30",
-      "chg": "-0.61%",
+      "price": "126.42",
+      "chg": "-0.69%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.50",
-      "chg": "-0.24%",
-      "dir": -1
+      "price": "65.66",
+      "chg": "+0.24%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "231.85",
-      "chg": "+0.37%",
-      "dir": 1
+      "price": "227.85",
+      "chg": "-1.73%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
