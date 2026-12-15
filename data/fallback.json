@@ -3,7 +3,7 @@
     "date_line": "Tuesday · Dec 15, 2026",
     "as_of": "Auto-compiled from public sources · Dec 15, 2026",
     "compiled": "Compiled Dec 15, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-15T05:23:05Z"
+    "generated_utc": "2026-12-15T10:59:31Z"
   },
   "ticker": [
     {
@@ -26,9 +26,9 @@
     },
     {
       "nm": "VIX",
-      "vl": "24.61",
-      "ch": "+5.85%",
-      "dir": 1
+      "vl": "24.10",
+      "ch": "-2.07%",
+      "dir": -1
     },
     {
       "nm": "10Y UST",
@@ -111,7 +111,7 @@
   ],
   "markets": {
     "headline": "The S&P 500 fell 1.15%",
-    "standfirst": "At the last close: S&P 500 6,984.58 (-1.15%); Nasdaq 23,309 (-1.18%); Dow 48,500 (-1.01%). VIX 24.61 (+5.85%).",
+    "standfirst": "At the last close: S&P 500 6,984.58 (-1.15%); Nasdaq 23,309 (-1.18%); Dow 48,500 (-1.01%). VIX 24.10 (-2.07%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
@@ -147,7 +147,7 @@
         "body": "With the Summary of Economic Projections. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 14)"
+    "quote_note": "Quotes ~15-min delayed · as of 5:44 AM ET, Dec 15"
   },
   "markets_tiles": [
     {
@@ -185,14 +185,14 @@
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "24.61",
-      "tone": "pos",
+      "val": "24.10",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "5.85%",
+        "dir": -1,
+        "txt": "2.07%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">23.25</span>"
+      "note": "Open <span class=\"mono\">23.74</span>"
     }
   ],
   "economy": {
