@@ -3,31 +3,31 @@
     "date_line": "Wednesday · Dec 16, 2026",
     "as_of": "Auto-compiled from public sources · Dec 16, 2026",
     "compiled": "Compiled Dec 16, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-16T14:50:24Z"
+    "generated_utc": "2026-12-16T19:01:02Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "6,905.21",
-      "ch": "+0.17%",
+      "vl": "6,981.38",
+      "ch": "+1.28%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "23,257",
-      "ch": "+0.65%",
+      "vl": "23,479",
+      "ch": "+1.61%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "47,561",
-      "ch": "-0.32%",
-      "dir": -1
+      "vl": "48,037",
+      "ch": "+0.68%",
+      "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "24.46",
-      "ch": "-3.70%",
+      "vl": "23.82",
+      "ch": "-6.22%",
       "dir": -1
     },
     {
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.26%",
+      "vl": "1.28%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.85%",
+      "vl": "3.91%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged higher 0.17%",
-    "standfirst": "At the last close: S&P 500 6,905.21 (+0.17%); Nasdaq 23,257 (+0.65%); Dow 47,561 (-0.32%). VIX 24.46 (-3.70%).",
+    "headline": "The S&P 500 rose 1.28%",
+    "standfirst": "At the last close: S&P 500 6,981.38 (+1.28%); Nasdaq 23,479 (+1.61%); Dow 48,037 (+0.68%). VIX 23.82 (-6.22%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "0 of 6 names on the watchlist closed higher.",
-      "KRE led at -0.28%; PLD lagged at -1.87%."
+      "2 of 6 names on the watchlist closed higher.",
+      "KRE led at +0.51%; PLD lagged at -1.58%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 16"
+    "quote_note": "Quotes ~15-min delayed · as of 2:00 PM ET, Dec 16"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "6,905.21",
+      "val": "6,981.38",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.17%",
+        "txt": "1.28%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">6,929.51</span> · <span class=\"up mono\">+1.5%</span> YoY"
+      "note": "Open <span class=\"mono\">6,929.51</span> · <span class=\"up mono\">+2.7%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "23,257",
+      "val": "23,479",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.65%",
+        "txt": "1.61%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">23,350</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "47,561",
-      "tone": "neg",
+      "val": "48,037",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "0.32%",
+        "dir": 1,
+        "txt": "0.68%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">47,768</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "24.46",
+      "val": "23.82",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "3.70%",
+        "txt": "6.22%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24.42</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.26%, high-yield at 3.85%",
-    "standfirst": "The high-yield premium over investment grade is 2.59 percentage points. The 2s10s Treasury spread is +17 bps.",
+    "headline": "Investment-grade OAS at 1.28%, high-yield at 3.91%",
+    "standfirst": "The high-yield premium over investment grade is 2.63 percentage points. The 2s10s Treasury spread is +17 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,7 +296,7 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.26",
+      "val": "1.28",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
@@ -308,33 +308,49 @@
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.85",
+      "val": "3.91",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "+0.05pp",
+        "txt": "+0.06pp",
         "note": "wider"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.59",
+      "val": "2.63",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.26,
-    "hy": 3.85
+    "ig": 1.28,
+    "hy": 3.91
   },
   "news": {
     "headline": "Latest headlines",
     "standfirst": "6 market and 6 commercial real-estate headlines, newest first."
   },
   "headlines": [
+    {
+      "when": "Dec 16",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+    },
+    {
+      "when": "Dec 16",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+    },
     {
       "when": "Dec 15",
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
-    },
-    {
-      "when": "Dec 15",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-    },
-    {
-      "when": "Dec 14",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
     }
   ],
   "cre": {
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Lincoln Property, Prospect Ridge Buy 108-Unit 515 Ninth Avenue for $54M",
+      "title": "Wisconsin Investor Buys Broward County Rental for $107M",
       "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/lincoln-property-prospect-ridge-buy-515-ninth-avenue/"
+      "link": "https://commercialobserver.com/2026/12/priderock-capital-partners-mlg-capital-pembroke-pines-landings-apartments/"
     },
     {
       "source": "Commercial Observer",
-      "title": "The 10 Largest CMBS Financings of 2026",
+      "title": "Lightstone Capital Refis North Carolina Apartments With $24M Loan",
       "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/10-largest-cmbs-financings-2026/"
+      "link": "https://commercialobserver.com/2026/12/lightstone-capital-cary-north-carolina-apartments/"
     },
     {
       "source": "Commercial Observer",
-      "title": "The Plan: At the Bowen, Brownstone Brooklyn Meets the Upper East Side",
+      "title": "Engineering Consultant TYLin Renews 50K-SF Lease at RXR’s 32 Old Slip",
       "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/the-plan-bowen-brownstone-brooklyn-meets-upper-east-side/"
+      "link": "https://commercialobserver.com/2026/12/tylin-renews-lease-rxr-32-old-slip/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/"
+      "title": "Federal Defenders of New York Renews 36K-SF Lease at 52 Duane Street",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/federal-defenders-of-new-york-renewal-lease-52-duane-street/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Settlement Housing Fund, Hudson Companies Buy Bronx Multifamily Building",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/hudson-companies-settlement-housing-fund-buys-3269-third-avenue/"
+      "title": "New York’s First-in-the-Nation Data Center Pause Has Just Over Six Months to Go",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/new-york-data-center-moratorium-2027-effects/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/"
+      "title": "Follow the Money in New York City Investment Sales, and You’ll Be Optimistic Too",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/new-york-city-investment-sales-forecast-2027/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.07",
-      "chg": "-0.28%",
-      "dir": -1
+      "price": "60.55",
+      "chg": "+0.51%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "94.05",
-      "chg": "-0.60%",
-      "dir": -1
+      "price": "94.76",
+      "chg": "+0.15%",
+      "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.40",
-      "chg": "-1.46%",
+      "price": "61.57",
+      "chg": "-1.19%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "124.84",
-      "chg": "-1.87%",
+      "price": "125.20",
+      "chg": "-1.58%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.57",
-      "chg": "-1.12%",
+      "price": "65.85",
+      "chg": "-0.69%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "217.04",
-      "chg": "-1.36%",
+      "price": "217.89",
+      "chg": "-0.97%",
       "dir": -1
     }
   ],
