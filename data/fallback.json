@@ -3,32 +3,32 @@
     "date_line": "Wednesday · Dec 16, 2026",
     "as_of": "Auto-compiled from public sources · Dec 16, 2026",
     "compiled": "Compiled Dec 16, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-16T06:47:58Z"
+    "generated_utc": "2026-12-16T14:50:24Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "6,893.46",
-      "ch": "-2.44%",
-      "dir": -1
+      "vl": "6,905.21",
+      "ch": "+0.17%",
+      "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "23,106",
-      "ch": "-2.04%",
-      "dir": -1
+      "vl": "23,257",
+      "ch": "+0.65%",
+      "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "47,714",
-      "ch": "-2.61%",
+      "vl": "47,561",
+      "ch": "-0.32%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "25.40",
-      "ch": "+9.25%",
-      "dir": 1
+      "vl": "24.46",
+      "ch": "-3.70%",
+      "dir": -1
     },
     {
       "nm": "10Y UST",
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.14%",
+      "vl": "4.20%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 dropped 2.44%",
-    "standfirst": "At the last close: S&P 500 6,893.46 (-2.44%); Nasdaq 23,106 (-2.04%); Dow 47,714 (-2.61%). VIX 25.40 (+9.25%).",
+    "headline": "The S&P 500 edged higher 0.17%",
+    "standfirst": "At the last close: S&P 500 6,905.21 (+0.17%); Nasdaq 23,257 (+0.65%); Dow 47,561 (-0.32%). VIX 24.46 (-3.70%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "PLD led at +1.55%; KRE lagged at -3.68%."
+      "0 of 6 names on the watchlist closed higher.",
+      "KRE led at -0.28%; PLD lagged at -1.87%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 15)"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 16"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "6,893.46",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "2.44%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">7,066.17</span> · <span class=\"up mono\">+1.4%</span> YoY"
-    },
-    {
-      "lbl": "Nasdaq Composite",
-      "val": "23,106",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "2.04%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">23,588</span>"
-    },
-    {
-      "lbl": "Dow Jones",
-      "val": "47,714",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "2.61%",
-        "note": "vs prior close"
-      },
-      "note": "Prior close <span class=\"mono\">48,994</span>"
-    },
-    {
-      "lbl": "VIX · Volatility",
-      "val": "25.40",
+      "val": "6,905.21",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "9.25%",
+        "txt": "0.17%",
         "note": "vs prior close"
       },
-      "note": "Prior close <span class=\"mono\">23.25</span>"
+      "note": "Open <span class=\"mono\">6,929.51</span> · <span class=\"up mono\">+1.5%</span> YoY"
+    },
+    {
+      "lbl": "Nasdaq Composite",
+      "val": "23,257",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "0.65%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">23,350</span>"
+    },
+    {
+      "lbl": "Dow Jones",
+      "val": "47,561",
+      "tone": "neg",
+      "delta": {
+        "dir": -1,
+        "txt": "0.32%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">47,768</span>"
+    },
+    {
+      "lbl": "VIX · Volatility",
+      "val": "24.46",
+      "tone": "neg",
+      "delta": {
+        "dir": -1,
+        "txt": "3.70%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">24.42</span>"
     }
   ],
   "economy": {
@@ -385,7 +385,7 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.84%, overnight SOFR at 4.14%",
+    "headline": "The 10-year at 4.84%, overnight SOFR at 4.20%",
     "standfirst": "An illustrative agency coupon prices at 6.19–6.49%. The Freddie Mac 30-year survey rate is 7.23%.",
     "curve_date": "Dec 15, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.14",
+      "val": "4.20",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Lincoln Property, Prospect Ridge Buy 108-Unit 515 Ninth Avenue for $54M",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/lincoln-property-prospect-ridge-buy-515-ninth-avenue/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "The 10 Largest CMBS Financings of 2026",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/10-largest-cmbs-financings-2026/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "The Plan: At the Bowen, Brownstone Brooklyn Meets the Upper East Side",
+      "when": "Dec 16",
+      "link": "https://commercialobserver.com/2026/12/the-plan-bowen-brownstone-brooklyn-meets-upper-east-side/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily",
       "when": "Dec 15",
       "link": "https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/"
@@ -448,24 +466,6 @@
       "title": "Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank",
       "when": "Dec 15",
       "link": "https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Citi Originates $75M Refi for Google’s Seattle-Area Office Campus",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/citi-originates-75m-refi-google-seattle-office-campus/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "KBS’s Sondra Wenger On the Debt and Equity Opportunities in Commercial Real Estate",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/kbs-sondra-wenger-debt-equity-commercial-real-estate/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "U.S. Poised for CRE Recovery in 2027, Led by Alternative Sectors: Brookfield",
-      "when": "Dec 15",
-      "link": "https://commercialobserver.com/2026/12/u-s-cre-recovery-2027-brookfield/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.24",
-      "chg": "-3.68%",
+      "price": "60.07",
+      "chg": "-0.28%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "94.62",
-      "chg": "-0.25%",
+      "price": "94.05",
+      "chg": "-0.60%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.31",
-      "chg": "-1.13%",
+      "price": "61.40",
+      "chg": "-1.46%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.22",
-      "chg": "+1.55%",
-      "dir": 1
+      "price": "124.84",
+      "chg": "-1.87%",
+      "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.31",
-      "chg": "+0.21%",
-      "dir": 1
+      "price": "65.57",
+      "chg": "-1.12%",
+      "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "220.03",
-      "chg": "-3.40%",
+      "price": "217.04",
+      "chg": "-1.36%",
       "dir": -1
     }
   ],
