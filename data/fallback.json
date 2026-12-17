@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Wednesday · Dec 16, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 16, 2026",
-    "compiled": "Compiled Dec 16, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-17T01:28:57Z"
+    "date_line": "Thursday · Dec 17, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 17, 2026",
+    "compiled": "Compiled Dec 17, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-17T14:50:23Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "6,974.08",
-      "ch": "+1.17%",
+      "vl": "7,109.37",
+      "ch": "+1.94%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "23,448",
-      "ch": "+1.48%",
+      "vl": "24,078",
+      "ch": "+2.69%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "47,916",
-      "ch": "+0.43%",
+      "vl": "48,386",
+      "ch": "+0.98%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "23.77",
-      "ch": "-6.42%",
+      "vl": "21.72",
+      "ch": "-8.62%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.20%",
+      "vl": "4.18%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 1.17%",
-    "standfirst": "At the last close: S&P 500 6,974.08 (+1.17%); Nasdaq 23,448 (+1.48%); Dow 47,916 (+0.43%). VIX 23.77 (-6.42%).",
+    "headline": "The S&P 500 climbed 1.94%",
+    "standfirst": "At the last close: S&P 500 7,109.37 (+1.94%); Nasdaq 24,078 (+2.69%); Dow 48,386 (+0.98%). VIX 21.72 (-8.62%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "1 of 6 names on the watchlist closed higher.",
-      "VNQ led at +0.02%; SPG lagged at -3.17%."
+      "6 of 6 names on the watchlist closed higher.",
+      "KRE led at +1.44%; BXP lagged at +0.18%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 16"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 17"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "6,974.08",
+      "val": "7,109.37",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.17%",
+        "txt": "1.94%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">6,929.51</span> · <span class=\"up mono\">+3.8%</span> YoY"
+      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+5.8%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "23,448",
+      "val": "24,078",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.48%",
+        "txt": "2.69%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,350</span>"
+      "note": "Open <span class=\"mono\">23,881</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "47,916",
+      "val": "48,386",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.43%",
+        "txt": "0.98%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">47,768</span>"
+      "note": "Open <span class=\"mono\">48,230</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "23.77",
+      "val": "21.72",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "6.42%",
+        "txt": "8.62%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24.42</span>"
+      "note": "Open <span class=\"mono\">22.76</span>"
     }
   ],
   "economy": {
@@ -336,56 +336,56 @@
   },
   "headlines": [
     {
+      "when": "Dec 17",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+    },
+    {
+      "when": "Dec 16",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+    },
+    {
       "when": "Dec 16",
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
-    },
-    {
-      "when": "Dec 16",
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
-    },
-    {
-      "when": "Dec 16",
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
-    },
-    {
-      "when": "Dec 16",
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
-    },
-    {
-      "when": "Dec 15",
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
-    },
-    {
-      "when": "Dec 15",
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.90%, overnight SOFR at 4.20%",
+    "headline": "The 10-year at 4.90%, overnight SOFR at 4.18%",
     "standfirst": "An illustrative agency coupon prices at 6.25–6.55%. The Freddie Mac 30-year survey rate is 7.23%.",
     "curve_date": "Dec 16, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.20",
+      "val": "4.18",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,30 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Barings Refis Sun Belt Industrial Portfolio With $224M Loan",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/barings-sun-belt-industrial/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Get to Know the Broker: Padraic Gallagher of Compass",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/get-to-know-the-broker-padraic-gallagher-compass/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "What a Home’s Listing History Is Really Telling You",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/what-a-homes-listing-history-is-really-telling-you/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Why CRE Investors Need to Underwrite to a Wider Range of Outcomes",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/why-cre-investors-need-to-underwrite-to-a-wider-range-of-outcomes/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
       "when": "Dec 16",
       "link": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/"
@@ -442,30 +466,6 @@
       "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
       "when": "Dec 16",
       "link": "https://commercialobserver.com/2026/12/170-broadway-sale-aurora-capital/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "FedEx Buys Its Distribution Center at 660 12th Avenue for $317M",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/fedex-buys-distribution-center-660-12th-avenue/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Wisconsin Investor Buys Broward County Rental for $107M",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/priderock-capital-partners-mlg-capital-pembroke-pines-landings-apartments/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Lightstone Capital Refis North Carolina Apartments With $24M Loan",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/lightstone-capital-cary-north-carolina-apartments/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Engineering Consultant TYLin Renews 50K-SF Lease at RXR’s 32 Old Slip",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/tylin-renews-lease-rxr-32-old-slip/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.54",
-      "chg": "-1.64%",
-      "dir": -1
+      "price": "61.41",
+      "chg": "+1.44%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "94.84",
-      "chg": "+0.02%",
+      "price": "95.18",
+      "chg": "+0.36%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.19",
-      "chg": "-1.95%",
-      "dir": -1
+      "price": "61.30",
+      "chg": "+0.18%",
+      "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "125.66",
-      "chg": "-1.16%",
-      "dir": -1
+      "price": "127.05",
+      "chg": "+1.11%",
+      "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.01",
-      "chg": "-0.50%",
-      "dir": -1
+      "price": "66.48",
+      "chg": "+0.71%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "218.79",
-      "chg": "-3.17%",
-      "dir": -1
+      "price": "219.31",
+      "chg": "+0.24%",
+      "dir": 1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
