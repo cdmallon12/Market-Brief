@@ -3,31 +3,31 @@
     "date_line": "Thursday · Dec 17, 2026",
     "as_of": "Auto-compiled from public sources · Dec 17, 2026",
     "compiled": "Compiled Dec 17, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-17T15:13:48Z"
+    "generated_utc": "2026-12-17T18:39:33Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,133.00",
-      "ch": "+2.28%",
+      "vl": "7,178.97",
+      "ch": "+2.94%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,153",
-      "ch": "+3.00%",
+      "vl": "24,368",
+      "ch": "+3.92%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "48,555",
-      "ch": "+1.33%",
+      "vl": "48,871",
+      "ch": "+1.99%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "21.48",
-      "ch": "-9.63%",
+      "vl": "20.49",
+      "ch": "-13.80%",
       "dir": -1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 climbed 2.28%",
-    "standfirst": "At the last close: S&P 500 7,133.00 (+2.28%); Nasdaq 24,153 (+3.00%); Dow 48,555 (+1.33%). VIX 21.48 (-9.63%).",
+    "headline": "The S&P 500 climbed 2.94%",
+    "standfirst": "At the last close: S&P 500 7,178.97 (+2.94%); Nasdaq 24,368 (+3.92%); Dow 48,871 (+1.99%). VIX 20.49 (-13.80%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "6 of 6 names on the watchlist closed higher.",
-      "PLD led at +2.15%; SPG lagged at +0.20%."
+      "5 of 6 names on the watchlist closed higher.",
+      "BXP led at +2.68%; VMRK lagged at -0.14%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 10:13 AM ET, Dec 17"
+    "quote_note": "Quotes ~15-min delayed · as of 1:39 PM ET, Dec 17"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,133.00",
+      "val": "7,178.97",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.28%",
+        "txt": "2.94%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+6.1%</span> YoY"
+      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+6.8%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,153",
+      "val": "24,368",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "3.00%",
+        "txt": "3.92%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">23,881</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "48,555",
+      "val": "48,871",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.33%",
+        "txt": "1.99%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">48,230</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "21.48",
+      "val": "20.49",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "9.63%",
+        "txt": "13.80%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">22.76</span>"
@@ -337,19 +337,19 @@
   "headlines": [
     {
       "when": "Dec 17",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-    },
-    {
-      "when": "Dec 17",
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
     },
     {
       "when": "Dec 17",
@@ -386,7 +386,7 @@
   ],
   "cre": {
     "headline": "The 10-year at 4.90%, overnight SOFR at 4.18%",
-    "standfirst": "An illustrative agency coupon prices at 6.25–6.55%. The Freddie Mac 30-year survey rate is 7.23%.",
+    "standfirst": "An illustrative agency coupon prices at 6.25–6.55%. The Freddie Mac 30-year survey rate is 7.15%.",
     "curve_date": "Dec 16, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Peter Johnson of Avison Young: 5 Questions",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/peter-johnson-avison-young-5-questions/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Aritzia Taking 28K SF on Miami Beach’s Lincoln Road",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/aritzia-701-lincoln-road-miami-beach-michael-comras/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Data Center Development Finds New Battlegrounds for 2027",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/data-center-development-2027-new-strategies/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "United American Land Plans 812 Residential Units at 54 Willoughby Street",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/united-american-land-residential-54-willoughby-street/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "ABC Carpet & Home Signs 5K-SF Office Lease Near Union Square",
+      "when": "Dec 17",
+      "link": "https://commercialobserver.com/2026/12/abc-carpet-home-lease-37-union-square-west/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Barings Refis Sun Belt Industrial Portfolio With $224M Loan",
       "when": "Dec 17",
       "link": "https://commercialobserver.com/2026/12/barings-sun-belt-industrial/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Get to Know the Broker: Padraic Gallagher of Compass",
-      "when": "Dec 17",
-      "link": "https://commercialobserver.com/2026/12/get-to-know-the-broker-padraic-gallagher-compass/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "What a Home’s Listing History Is Really Telling You",
-      "when": "Dec 17",
-      "link": "https://commercialobserver.com/2026/12/what-a-homes-listing-history-is-really-telling-you/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Why CRE Investors Need to Underwrite to a Wider Range of Outcomes",
-      "when": "Dec 17",
-      "link": "https://commercialobserver.com/2026/12/why-cre-investors-need-to-underwrite-to-a-wider-range-of-outcomes/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "As Many as 7 in 10 New York Jobs Affected by AI: Report",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/kathy-hochul-futureworks-report-ai-jobs-new-york/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Gap-Anchored Retail Condominium Sells to Aurora Capital for $27M",
-      "when": "Dec 16",
-      "link": "https://commercialobserver.com/2026/12/170-broadway-sale-aurora-capital/"
     }
   ],
   "cre_fund_tiles": [
@@ -499,13 +499,13 @@
   "cre_fin_tiles": [
     {
       "lbl": "30-Yr Mortgage · PMMS",
-      "val": "7.23",
+      "val": "7.15",
       "unit": "%",
       "tone": "",
       "note": "Freddie Mac Primary Mortgage Market Survey",
       "delta": {
         "dir": 0,
-        "txt": "+0.02pp",
+        "txt": "-0.08pp",
         "note": "wk/wk"
       }
     },
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.31",
-      "chg": "+1.27%",
+      "price": "61.66",
+      "chg": "+1.86%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.41",
-      "chg": "+0.60%",
+      "price": "95.63",
+      "chg": "+0.83%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.83",
-      "chg": "+1.04%",
+      "price": "62.83",
+      "chg": "+2.68%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.37",
-      "chg": "+2.15%",
+      "price": "128.53",
+      "chg": "+2.29%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.39",
-      "chg": "+0.58%",
-      "dir": 1
+      "price": "65.92",
+      "chg": "-0.14%",
+      "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "219.22",
-      "chg": "+0.20%",
+      "price": "220.79",
+      "chg": "+0.92%",
       "dir": 1
     }
   ],
