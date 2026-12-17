@@ -3,7 +3,7 @@
     "date_line": "Wednesday · Dec 16, 2026",
     "as_of": "Auto-compiled from public sources · Dec 16, 2026",
     "compiled": "Compiled Dec 16, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-16T21:56:07Z"
+    "generated_utc": "2026-12-17T01:28:57Z"
   },
   "ticker": [
     {
@@ -115,8 +115,8 @@
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "KRE led at +0.50%; BXP lagged at -1.80%."
+      "1 of 6 names on the watchlist closed higher.",
+      "VNQ led at +0.02%; SPG lagged at -3.17%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,7 +147,7 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 4:55 PM ET, Dec 16"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 16"
   },
   "markets_tiles": [
     {
@@ -337,11 +337,11 @@
   "headlines": [
     {
       "when": "Dec 16",
-      "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "blurb": "",
       "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
     },
     {
       "when": "Dec 16",
@@ -360,6 +360,14 @@
       "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
     },
     {
+      "when": "Dec 16",
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
+    },
+    {
       "when": "Dec 15",
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
       "blurb": "",
@@ -374,14 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
-    },
-    {
-      "when": "Dec 15",
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
     }
   ],
   "cre": {
@@ -607,42 +607,42 @@
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
       "price": "60.54",
-      "chg": "+0.50%",
-      "dir": 1
+      "chg": "-1.64%",
+      "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
       "price": "94.84",
-      "chg": "+0.23%",
+      "chg": "+0.02%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
       "price": "61.19",
-      "chg": "-1.80%",
+      "chg": "-1.95%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
       "price": "125.66",
-      "chg": "-1.23%",
+      "chg": "-1.16%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
       "price": "66.01",
-      "chg": "-0.45%",
+      "chg": "-0.50%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
       "price": "218.79",
-      "chg": "-0.56%",
+      "chg": "-3.17%",
       "dir": -1
     }
   ],
