@@ -3,31 +3,31 @@
     "date_line": "Thursday · Dec 17, 2026",
     "as_of": "Auto-compiled from public sources · Dec 17, 2026",
     "compiled": "Compiled Dec 17, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-17T14:50:23Z"
+    "generated_utc": "2026-12-17T15:13:48Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,109.37",
-      "ch": "+1.94%",
+      "vl": "7,133.00",
+      "ch": "+2.28%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,078",
-      "ch": "+2.69%",
+      "vl": "24,153",
+      "ch": "+3.00%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "48,386",
-      "ch": "+0.98%",
+      "vl": "48,555",
+      "ch": "+1.33%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "21.72",
-      "ch": "-8.62%",
+      "vl": "21.48",
+      "ch": "-9.63%",
       "dir": -1
     },
     {
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.28%",
+      "vl": "1.29%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.91%",
+      "vl": "3.89%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 climbed 1.94%",
-    "standfirst": "At the last close: S&P 500 7,109.37 (+1.94%); Nasdaq 24,078 (+2.69%); Dow 48,386 (+0.98%). VIX 21.72 (-8.62%).",
+    "headline": "The S&P 500 climbed 2.28%",
+    "standfirst": "At the last close: S&P 500 7,133.00 (+2.28%); Nasdaq 24,153 (+3.00%); Dow 48,555 (+1.33%). VIX 21.48 (-9.63%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "6 of 6 names on the watchlist closed higher.",
-      "KRE led at +1.44%; BXP lagged at +0.18%."
+      "PLD led at +2.15%; SPG lagged at +0.20%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 17"
+    "quote_note": "Quotes ~15-min delayed · as of 10:13 AM ET, Dec 17"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,109.37",
+      "val": "7,133.00",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.94%",
+        "txt": "2.28%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+5.8%</span> YoY"
+      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+6.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,078",
+      "val": "24,153",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.69%",
+        "txt": "3.00%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">23,881</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "48,386",
+      "val": "48,555",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.98%",
+        "txt": "1.33%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">48,230</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "21.72",
+      "val": "21.48",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "8.62%",
+        "txt": "9.63%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">22.76</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.28%, high-yield at 3.91%",
-    "standfirst": "The high-yield premium over investment grade is 2.63 percentage points. The 2s10s Treasury spread is +19 bps.",
+    "headline": "Investment-grade OAS at 1.29%, high-yield at 3.89%",
+    "standfirst": "The high-yield premium over investment grade is 2.60 percentage points. The 2s10s Treasury spread is +19 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,39 +296,39 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.28",
+      "val": "1.29",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "+0.02pp",
+        "txt": "+0.01pp",
         "note": "wider"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.91",
+      "val": "3.89",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "+0.06pp",
-        "note": "wider"
+        "txt": "-0.02pp",
+        "note": "tighter"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.63",
+      "val": "2.60",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.28,
-    "hy": 3.91
+    "ig": 1.29,
+    "hy": 3.89
   },
   "news": {
     "headline": "Latest headlines",
@@ -342,6 +342,22 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+      "when": "Dec 17",
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
     },
     {
       "when": "Dec 17",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
-    },
-    {
-      "when": "Dec 16",
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
-    },
-    {
-      "when": "Dec 16",
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
     }
   ],
   "cre": {
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.41",
-      "chg": "+1.44%",
+      "price": "61.31",
+      "chg": "+1.27%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.18",
-      "chg": "+0.36%",
+      "price": "95.41",
+      "chg": "+0.60%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.30",
-      "chg": "+0.18%",
+      "price": "61.83",
+      "chg": "+1.04%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "127.05",
-      "chg": "+1.11%",
+      "price": "128.37",
+      "chg": "+2.15%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.48",
-      "chg": "+0.71%",
+      "price": "66.39",
+      "chg": "+0.58%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "219.31",
-      "chg": "+0.24%",
+      "price": "219.22",
+      "chg": "+0.20%",
       "dir": 1
     }
   ],
