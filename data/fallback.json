@@ -3,7 +3,7 @@
     "date_line": "Thursday · Dec 17, 2026",
     "as_of": "Auto-compiled from public sources · Dec 17, 2026",
     "compiled": "Compiled Dec 17, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-17T21:23:04Z"
+    "generated_utc": "2026-12-18T02:31:18Z"
   },
   "ticker": [
     {
@@ -26,8 +26,8 @@
     },
     {
       "nm": "VIX",
-      "vl": "20.27",
-      "ch": "-14.72%",
+      "vl": "20.38",
+      "ch": "-14.26%",
       "dir": -1
     },
     {
@@ -111,7 +111,7 @@
   ],
   "markets": {
     "headline": "The S&P 500 climbed 3.19%",
-    "standfirst": "At the last close: S&P 500 7,196.60 (+3.19%); Nasdaq 24,420 (+4.14%); Dow 48,974 (+2.21%). VIX 20.27 (-14.72%).",
+    "standfirst": "At the last close: S&P 500 7,196.60 (+3.19%); Nasdaq 24,420 (+4.14%); Dow 48,974 (+2.21%). VIX 20.38 (-14.26%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
@@ -147,7 +147,7 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 4:22 PM ET, Dec 17"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 17"
   },
   "markets_tiles": [
     {
@@ -185,11 +185,11 @@
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "20.27",
+      "val": "20.38",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "14.72%",
+        "txt": "14.26%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">22.76</span>"
@@ -337,6 +337,14 @@
   "headlines": [
     {
       "when": "Dec 17",
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+      "when": "Dec 17",
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "blurb": "",
       "kind": "",
@@ -374,14 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
-    },
-    {
-      "when": "Dec 17",
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
     }
   ],
   "cre": {
