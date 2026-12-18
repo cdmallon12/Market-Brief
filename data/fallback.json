@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Thursday · Dec 17, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 17, 2026",
-    "compiled": "Compiled Dec 17, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-18T02:31:18Z"
+    "date_line": "Friday · Dec 18, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 18, 2026",
+    "compiled": "Compiled Dec 18, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-18T14:50:29Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,196.60",
-      "ch": "+3.19%",
+      "vl": "7,221.75",
+      "ch": "+0.35%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,420",
-      "ch": "+4.14%",
+      "vl": "24,487",
+      "ch": "+0.27%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "48,974",
-      "ch": "+2.21%",
+      "vl": "49,227",
+      "ch": "+0.52%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "20.38",
-      "ch": "-14.26%",
+      "vl": "20.14",
+      "ch": "-1.18%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.18%",
+      "vl": "4.17%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 climbed 3.19%",
-    "standfirst": "At the last close: S&P 500 7,196.60 (+3.19%); Nasdaq 24,420 (+4.14%); Dow 48,974 (+2.21%). VIX 20.38 (-14.26%).",
+    "headline": "The S&P 500 edged higher 0.35%",
+    "standfirst": "At the last close: S&P 500 7,221.75 (+0.35%); Nasdaq 24,487 (+0.27%); Dow 49,227 (+0.52%). VIX 20.14 (-1.18%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "6 of 6 names on the watchlist closed higher.",
-      "PLD led at +2.71%; VMRK lagged at +0.38%."
+      "KRE led at +0.59%; SPG lagged at +0.05%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 17"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 18"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,196.60",
+      "val": "7,221.75",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "3.19%",
+        "txt": "0.35%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,055.47</span> · <span class=\"up mono\">+6.2%</span> YoY"
+      "note": "Open <span class=\"mono\">7,199.26</span> · <span class=\"up mono\">+6.6%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,420",
+      "val": "24,487",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "4.14%",
+        "txt": "0.27%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">23,881</span>"
+      "note": "Open <span class=\"mono\">24,400</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "48,974",
+      "val": "49,227",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.21%",
+        "txt": "0.52%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">48,230</span>"
+      "note": "Open <span class=\"mono\">49,159</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "20.38",
+      "val": "20.14",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "14.26%",
+        "txt": "1.18%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">22.76</span>"
+      "note": "Open <span class=\"mono\">21.19</span>"
     }
   ],
   "economy": {
@@ -336,8 +336,16 @@
   },
   "headlines": [
     {
+      "when": "Dec 18",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    },
+    {
       "when": "Dec 17",
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "blurb": "",
       "kind": "",
       "tag": "CNBC Markets",
@@ -374,18 +382,10 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
-    },
-    {
-      "when": "Dec 17",
-      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.99%, overnight SOFR at 4.18%",
+    "headline": "The 10-year at 4.99%, overnight SOFR at 4.17%",
     "standfirst": "An illustrative agency coupon prices at 6.34–6.64%. The Freddie Mac 30-year survey rate is 7.15%.",
     "curve_date": "Dec 17, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.18",
+      "val": "4.17",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -431,6 +431,12 @@
     }
   ],
   "cre_headlines": [
+    {
+      "source": "Commercial Observer",
+      "title": "ACORE Capital Provides $176M Refi for New Long Island City Industrial Property",
+      "when": "Dec 18",
+      "link": "https://commercialobserver.com/2026/12/acore-capital-176m-refi-long-island-city-industrial-property/"
+    },
     {
       "source": "Commercial Observer",
       "title": "Swiss Sportswear Brand On Signs 14K-SF Retail Lease in General Motors Building",
@@ -460,12 +466,6 @@
       "title": "Data Center Development Finds New Battlegrounds for 2027",
       "when": "Dec 17",
       "link": "https://commercialobserver.com/2026/12/data-center-development-2027-new-strategies/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "United American Land Plans 812 Apartments in Downtown Brooklyn",
-      "when": "Dec 17",
-      "link": "https://commercialobserver.com/2026/12/united-american-land-residential-54-willoughby-street/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.33",
-      "chg": "+1.30%",
+      "price": "61.69",
+      "chg": "+0.59%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.91",
-      "chg": "+1.13%",
+      "price": "96.29",
+      "chg": "+0.40%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.83",
-      "chg": "+2.68%",
+      "price": "63.18",
+      "chg": "+0.56%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "129.06",
-      "chg": "+2.71%",
+      "price": "129.77",
+      "chg": "+0.55%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.26",
-      "chg": "+0.38%",
+      "price": "66.39",
+      "chg": "+0.19%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.94",
-      "chg": "+1.44%",
+      "price": "222.04",
+      "chg": "+0.05%",
       "dir": 1
     }
   ],
