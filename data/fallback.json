@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Friday · Dec 18, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 18, 2026",
-    "compiled": "Compiled Dec 18, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-19T02:23:03Z"
+    "date_line": "Monday · Dec 21, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 21, 2026",
+    "compiled": "Compiled Dec 21, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-21T14:50:48Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,301.33",
-      "ch": "+1.46%",
+      "vl": "7,334.73",
+      "ch": "+0.46%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,888",
-      "ch": "+1.92%",
+      "vl": "24,951",
+      "ch": "+0.25%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "49,575",
-      "ch": "+1.23%",
+      "vl": "49,785",
+      "ch": "+0.42%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "17.39",
-      "ch": "-14.67%",
+      "vl": "17.20",
+      "ch": "-1.09%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.17%",
+      "vl": "4.18%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 1.46%",
-    "standfirst": "At the last close: S&P 500 7,301.33 (+1.46%); Nasdaq 24,888 (+1.92%); Dow 49,575 (+1.23%). VIX 17.39 (-14.67%).",
+    "headline": "The S&P 500 edged higher 0.46%",
+    "standfirst": "At the last close: S&P 500 7,334.73 (+0.46%); Nasdaq 24,951 (+0.25%); Dow 49,785 (+0.42%). VIX 17.20 (-1.09%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "BXP led at +2.55%; VMRK lagged at -0.44%."
+      "2 of 6 names on the watchlist closed higher.",
+      "VMRK led at +0.25%; KRE lagged at -1.38%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 18"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 21"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,301.33",
+      "val": "7,334.73",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.46%",
+        "txt": "0.46%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,199.26</span> · <span class=\"up mono\">+6.8%</span> YoY"
+      "note": "Open <span class=\"mono\">7,345.25</span> · <span class=\"up mono\">+6.6%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,888",
+      "val": "24,951",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.92%",
+        "txt": "0.25%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,400</span>"
+      "note": "Open <span class=\"mono\">25,069</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,575",
+      "val": "49,785",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.23%",
+        "txt": "0.42%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">49,159</span>"
+      "note": "Open <span class=\"mono\">49,717</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.39",
+      "val": "17.20",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "14.67%",
+        "txt": "1.09%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">21.19</span>"
+      "note": "Open <span class=\"mono\">17.74</span>"
     }
   ],
   "economy": {
@@ -385,7 +385,7 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 4.98%, overnight SOFR at 4.17%",
+    "headline": "The 10-year at 4.98%, overnight SOFR at 4.18%",
     "standfirst": "An illustrative agency coupon prices at 6.33–6.63%. The Freddie Mac 30-year survey rate is 7.15%.",
     "curve_date": "Dec 18, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.17",
+      "val": "4.18",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Gupreet ‘Sonny’ Singh Joins NYCIA From Cushman & Wakefield",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/sonny-singh-joins-nycia-from-cushman-wakefield/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Ravi Kantha of Serhant: 5 Questions",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/ravi-kantha-serhant-5-questions/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Sunday Summary: All I Want For Christmas Is a Third Comma",
+      "when": "Dec 20",
+      "link": "https://commercialobserver.com/2026/12/sunday-summary-all-i-want-for-christmas-is-a-third-comma/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Food Distributor Takes 100K SF at Miami-Dade’s Flagler Station",
       "when": "Dec 18",
       "link": "https://commercialobserver.com/2026/12/tropical-foods-miami-dade-flagler-station-aew/"
@@ -448,24 +466,6 @@
       "title": "Stonelake Buys Inland Empire Warehouse From IDI Logistics for $30M",
       "when": "Dec 18",
       "link": "https://commercialobserver.com/2026/12/stonelake-inland-empire-industrial-idi-logistics/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "EMP Capital Buys Queens Development Site for $27M",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/emp-capital-group-purchase-35-19-steinway-street-27m/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Nora District Owners in West Palm Land $190M to Build Rental",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/nora-district-west-palm-beach-george-florida/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "2026’s Largest Investment Sales Outside of New York City",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/2026-largest-investment-sales-outside-of-new-york-city/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.19",
-      "chg": "+1.07%",
-      "dir": 1
+      "price": "60.34",
+      "chg": "-1.38%",
+      "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.96",
-      "chg": "+1.18%",
-      "dir": 1
+      "price": "95.28",
+      "chg": "-0.71%",
+      "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.75",
-      "chg": "+2.55%",
+      "price": "62.90",
+      "chg": "+0.24%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.86",
-      "chg": "+2.55%",
-      "dir": 1
+      "price": "128.74",
+      "chg": "-0.09%",
+      "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.72",
-      "chg": "-0.44%",
-      "dir": -1
+      "price": "65.89",
+      "chg": "+0.25%",
+      "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.65",
-      "chg": "+1.31%",
-      "dir": 1
+      "price": "220.62",
+      "chg": "-0.46%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
