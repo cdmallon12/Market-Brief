@@ -3,32 +3,32 @@
     "date_line": "Monday · Dec 21, 2026",
     "as_of": "Auto-compiled from public sources · Dec 21, 2026",
     "compiled": "Compiled Dec 21, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-21T14:50:48Z"
+    "generated_utc": "2026-12-21T18:01:16Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,334.73",
-      "ch": "+0.46%",
+      "vl": "7,340.28",
+      "ch": "+0.53%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,951",
-      "ch": "+0.25%",
+      "vl": "24,967",
+      "ch": "+0.32%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "49,785",
+      "vl": "49,782",
       "ch": "+0.42%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "17.20",
-      "ch": "-1.09%",
-      "dir": -1
+      "vl": "17.46",
+      "ch": "+0.40%",
+      "dir": 1
     },
     {
       "nm": "10Y UST",
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.25%",
+      "vl": "1.22%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.71%",
+      "vl": "3.65%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged higher 0.46%",
-    "standfirst": "At the last close: S&P 500 7,334.73 (+0.46%); Nasdaq 24,951 (+0.25%); Dow 49,785 (+0.42%). VIX 17.20 (-1.09%).",
+    "headline": "The S&P 500 rose 0.53%",
+    "standfirst": "At the last close: S&P 500 7,340.28 (+0.53%); Nasdaq 24,967 (+0.32%); Dow 49,782 (+0.42%). VIX 17.46 (+0.40%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "VMRK led at +0.25%; KRE lagged at -1.38%."
+      "3 of 6 names on the watchlist closed higher.",
+      "BXP led at +1.12%; SPG lagged at -0.74%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,34 +147,34 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 21"
+    "quote_note": "Quotes ~15-min delayed · as of 1:00 PM ET, Dec 21"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,334.73",
+      "val": "7,340.28",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.46%",
+        "txt": "0.53%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,345.25</span> · <span class=\"up mono\">+6.6%</span> YoY"
+      "note": "Open <span class=\"mono\">7,345.25</span> · <span class=\"up mono\">+6.7%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,951",
+      "val": "24,967",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.25%",
+        "txt": "0.32%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">25,069</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,785",
+      "val": "49,782",
       "tone": "pos",
       "delta": {
         "dir": 1,
@@ -185,11 +185,11 @@
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.20",
-      "tone": "neg",
+      "val": "17.46",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "1.09%",
+        "dir": 1,
+        "txt": "0.40%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.74</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.25%, high-yield at 3.71%",
-    "standfirst": "The high-yield premium over investment grade is 2.46 percentage points. The 2s10s Treasury spread is +17 bps.",
+    "headline": "Investment-grade OAS at 1.22%, high-yield at 3.65%",
+    "standfirst": "The high-yield premium over investment grade is 2.43 percentage points. The 2s10s Treasury spread is +17 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,45 +296,53 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.25",
+      "val": "1.22",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "-0.04pp",
+        "txt": "-0.03pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.71",
+      "val": "3.65",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "-0.18pp",
+        "txt": "-0.06pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.46",
+      "val": "2.43",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.25,
-    "hy": 3.71
+    "ig": 1.22,
+    "hy": 3.65
   },
   "news": {
     "headline": "Latest headlines",
     "standfirst": "6 market and 6 commercial real-estate headlines, newest first."
   },
   "headlines": [
+    {
+      "when": "Dec 21",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
+    },
     {
       "when": "Dec 18",
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -374,14 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-    },
-    {
-      "when": "Dec 17",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
     }
   ],
   "cre": {
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Gupreet ‘Sonny’ Singh Joins NYCIA From Cushman & Wakefield",
+      "title": "Marketing Agency Tinuiti Takes 29K SF at 5 Penn Plaza",
       "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/sonny-singh-joins-nycia-from-cushman-wakefield/"
+      "link": "https://commercialobserver.com/2026/12/tinuiti-haymes-investment-5-penn-plaza-lease/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Ravi Kantha of Serhant: 5 Questions",
+      "title": "Sotheby’s Breuer Building at 945 Madison Avenue Secures $90M Refi",
       "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/ravi-kantha-serhant-5-questions/"
+      "link": "https://commercialobserver.com/2026/12/sothebys-breuer-building-945-madison-avenue-90m-refi/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Sunday Summary: All I Want For Christmas Is a Third Comma",
-      "when": "Dec 20",
-      "link": "https://commercialobserver.com/2026/12/sunday-summary-all-i-want-for-christmas-is-a-third-comma/"
+      "title": "Walton Realty Acquires Staten Island Development Site for $20M",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/walton-realty-sale-staten-island-development-richmond-terrace/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Food Distributor Takes 100K SF at Miami-Dade’s Flagler Station",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/tropical-foods-miami-dade-flagler-station-aew/"
+      "title": "Greenpoint Landing Developers Secure $852M Financing Package for Three Resi Towers",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/greenpoint-landing-750m-financing-domain-lmxd/"
     },
     {
       "source": "Commercial Observer",
-      "title": "U.S. Office Vacancy Falls to 18.3% as NYC, L.A. and Miami Outperform",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/us-office-nyc-los-angeles-miami/"
+      "title": "Blackstone Launches Foreclosure Sale of Terminal Warehouse Office Conversion Project",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/blackstone-foreclosure-terminal-warehouse/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Stonelake Buys Inland Empire Warehouse From IDI Logistics for $30M",
-      "when": "Dec 18",
-      "link": "https://commercialobserver.com/2026/12/stonelake-inland-empire-industrial-idi-logistics/"
+      "title": "Future Site of Cobble Hill Whole Foods Sells for $43M",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/318-warren-street-whole-foods-sale-shel-capital/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.34",
-      "chg": "-1.38%",
+      "price": "60.84",
+      "chg": "-0.56%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.28",
-      "chg": "-0.71%",
+      "price": "95.52",
+      "chg": "-0.46%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.90",
-      "chg": "+0.24%",
+      "price": "63.45",
+      "chg": "+1.12%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.74",
-      "chg": "-0.09%",
-      "dir": -1
+      "price": "129.44",
+      "chg": "+0.45%",
+      "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "65.89",
-      "chg": "+0.25%",
+      "price": "66.20",
+      "chg": "+0.73%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "220.62",
-      "chg": "-0.46%",
+      "price": "220.00",
+      "chg": "-0.74%",
       "dir": -1
     }
   ],
