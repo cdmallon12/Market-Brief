@@ -3,7 +3,7 @@
     "date_line": "Monday · Dec 21, 2026",
     "as_of": "Auto-compiled from public sources · Dec 21, 2026",
     "compiled": "Compiled Dec 21, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-21T21:51:44Z"
+    "generated_utc": "2026-12-22T02:14:05Z"
   },
   "ticker": [
     {
@@ -115,8 +115,8 @@
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "2 of 6 names on the watchlist closed higher.",
-      "VMRK led at +0.72%; SPG lagged at -0.96%."
+      "1 of 6 names on the watchlist closed higher.",
+      "BXP led at +0.25%; SPG lagged at -1.09%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,7 +147,7 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 4:51 PM ET, Dec 21"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 21"
   },
   "markets_tiles": [
     {
@@ -337,6 +337,14 @@
   "headlines": [
     {
       "when": "Dec 21",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+    },
+    {
+      "when": "Dec 21",
       "title": "Christmas tree indicator points to cautious consumer spending",
       "blurb": "",
       "kind": "",
@@ -366,14 +374,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-    },
-    {
-      "when": "Dec 18",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
     },
     {
       "when": "Dec 18",
@@ -433,6 +433,18 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Billionaire John Paulson Sells Midtown’s Princeton Club for $30M",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca",
+      "when": "Dec 21",
+      "link": "https://commercialobserver.com/2026/12/bh-group-pebb-enterprises-office-depot-hq-boca-raton/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "SL Green, Mori Building Acquire 350 Madison Avenue for $257M: Updated",
       "when": "Dec 21",
       "link": "https://commercialobserver.com/2026/12/sl-green-mori-building-acquire-350-madison-avenue/"
@@ -454,18 +466,6 @@
       "title": "Lowe’s Subsidiary Leases 110K-SF Industrial Facility in Maspeth, Queens",
       "when": "Dec 21",
       "link": "https://commercialobserver.com/2026/12/foundational-building-materials-lease-58-40-borden-avenue-lowes/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Nuveen Real Estate Supplies $220M Refi for NYC-Area Self-Storage Portfolio",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/nuveen-real-estate-self-storage-nyc/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Drone Maker Expands Maryland Headquarters to Nearly 100K SF",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/platform-aerospace-st-john-properties-maryland/"
     }
   ],
   "cre_fund_tiles": [
@@ -607,42 +607,42 @@
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
       "price": "60.70",
-      "chg": "-0.80%",
+      "chg": "-1.03%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
       "price": "95.44",
-      "chg": "-0.54%",
+      "chg": "-0.49%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
       "price": "62.99",
-      "chg": "+0.38%",
+      "chg": "+0.25%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
       "price": "128.76",
-      "chg": "-0.08%",
+      "chg": "-0.23%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
       "price": "66.19",
-      "chg": "+0.72%",
-      "dir": 1
+      "chg": "-0.11%",
+      "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
       "price": "219.53",
-      "chg": "-0.96%",
+      "chg": "-1.09%",
       "dir": -1
     }
   ],
