@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 22, 2026",
     "as_of": "Auto-compiled from public sources · Dec 22, 2026",
     "compiled": "Compiled Dec 22, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-22T15:58:59Z"
+    "generated_utc": "2026-12-22T20:01:37Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,305.29",
-      "ch": "-0.60%",
+      "vl": "7,304.66",
+      "ch": "-0.61%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,684",
-      "ch": "-1.33%",
+      "vl": "24,690",
+      "ch": "-1.31%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,776",
-      "ch": "-0.05%",
+      "vl": "49,731",
+      "ch": "-0.14%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "17.57",
-      "ch": "+3.35%",
+      "vl": "17.58",
+      "ch": "+3.41%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.60%",
-    "standfirst": "At the last close: S&P 500 7,305.29 (-0.60%); Nasdaq 24,684 (-1.33%); Dow 49,776 (-0.05%). VIX 17.57 (+3.35%).",
+    "headline": "The S&P 500 fell 0.61%",
+    "standfirst": "At the last close: S&P 500 7,304.66 (-0.61%); Nasdaq 24,690 (-1.31%); Dow 49,731 (-0.14%). VIX 17.58 (+3.41%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "4 of 6 names on the watchlist closed higher.",
-      "SPG led at +0.76%; KRE lagged at -0.21%."
+      "SPG led at +1.07%; KRE lagged at -0.50%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 10:58 AM ET, Dec 22"
+    "quote_note": "Quotes ~15-min delayed · as of 3:01 PM ET, Dec 22"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,305.29",
+      "val": "7,304.66",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.60%",
+        "txt": "0.61%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">7,313.68</span> · <span class=\"up mono\">+6.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,684",
+      "val": "24,690",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.33%",
+        "txt": "1.31%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,737</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,776",
+      "val": "49,731",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.05%",
+        "txt": "0.14%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,787</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.57",
+      "val": "17.58",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "3.35%",
+        "txt": "3.41%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.50</span>"
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Corebridge Financial Loans $96M For Construction of Aventura Rental",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/veneto-aventura-corebridge-financial/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Lego Resale Store to Open at 81 Washington Street in Dumbo",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/lego-simon-says-lease-81-washington-street-dumbo/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/associated-bank-chicago-cook-county-illinois-apartments/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/gencom-275m-refinancing-hotel-thompson-central-park/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/rxr-credit-solutions-99m-bridge-debt-bower-brooklyn/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Engineering Firm WSP Renews 131K SF at Vornado’s Penn 1",
       "when": "Dec 22",
       "link": "https://commercialobserver.com/2026/12/wsp-renews-lease-vornado-penn-1/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "In 2026, Real Estate Tech Investment Grew Beyond Proptech",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/2026-real-estate-tech-investment/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Billionaire John Paulson Sells Midtown’s Princeton Club for $30M",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/john-paulson-sale-princeton-club/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/bh-group-pebb-enterprises-office-depot-hq-boca-raton/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "SL Green, Mori Building Acquire 350 Madison Avenue for $257M: Updated",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/sl-green-mori-building-acquire-350-madison-avenue/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.58",
-      "chg": "-0.21%",
+      "price": "60.40",
+      "chg": "-0.50%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.91",
-      "chg": "+0.49%",
+      "price": "95.92",
+      "chg": "+0.51%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.91",
-      "chg": "-0.13%",
+      "price": "62.71",
+      "chg": "-0.44%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "129.22",
-      "chg": "+0.36%",
+      "price": "129.69",
+      "chg": "+0.72%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.39",
-      "chg": "+0.30%",
+      "price": "66.45",
+      "chg": "+0.39%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.20",
-      "chg": "+0.76%",
+      "price": "221.88",
+      "chg": "+1.07%",
       "dir": 1
     }
   ],
