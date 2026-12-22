@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 22, 2026",
     "as_of": "Auto-compiled from public sources · Dec 22, 2026",
     "compiled": "Compiled Dec 22, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-22T20:01:37Z"
+    "generated_utc": "2026-12-22T22:13:41Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,304.66",
-      "ch": "-0.61%",
+      "vl": "7,318.07",
+      "ch": "-0.42%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,690",
-      "ch": "-1.31%",
+      "vl": "24,746",
+      "ch": "-1.08%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,731",
-      "ch": "-0.14%",
+      "vl": "49,781",
+      "ch": "-0.04%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "17.58",
-      "ch": "+3.41%",
+      "vl": "17.35",
+      "ch": "+2.06%",
       "dir": 1
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "nm": "2Y UST",
-      "vl": "4.86%",
+      "vl": "4.85%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.61%",
-    "standfirst": "At the last close: S&P 500 7,304.66 (-0.61%); Nasdaq 24,690 (-1.31%); Dow 49,731 (-0.14%). VIX 17.58 (+3.41%).",
+    "headline": "The S&P 500 edged lower 0.42%",
+    "standfirst": "At the last close: S&P 500 7,318.07 (-0.42%); Nasdaq 24,746 (-1.08%); Dow 49,781 (-0.04%). VIX 17.35 (+2.06%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "4 of 6 names on the watchlist closed higher.",
-      "SPG led at +1.07%; KRE lagged at -0.50%."
+      "SPG led at +0.94%; BXP lagged at -0.43%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 3:01 PM ET, Dec 22"
+    "quote_note": "Quotes ~15-min delayed · as of 5:13 PM ET, Dec 22"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,304.66",
+      "val": "7,318.07",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.61%",
+        "txt": "0.42%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,313.68</span> · <span class=\"up mono\">+6.2%</span> YoY"
+      "note": "Open <span class=\"mono\">7,313.68</span> · <span class=\"up mono\">+5.9%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,690",
+      "val": "24,746",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.31%",
+        "txt": "1.08%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,737</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,731",
+      "val": "49,781",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.14%",
+        "txt": "0.04%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,787</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.58",
+      "val": "17.35",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "3.41%",
+        "txt": "2.06%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.50</span>"
@@ -286,11 +286,11 @@
   ],
   "credit": {
     "headline": "Investment-grade OAS at 1.21%, high-yield at 3.57%",
-    "standfirst": "The high-yield premium over investment grade is 2.36 percentage points. The 2s10s Treasury spread is +16 bps.",
+    "standfirst": "The high-yield premium over investment grade is 2.36 percentage points. The 2s10s Treasury spread is +17 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +16 bps; 3m10y +57 bps; 5s30s +55 bps; 10s30s +39 bps."
+      "Across the curve: 2s10s +17 bps; 3m10y +57 bps; 5s30s +55 bps; 10s30s +39 bps."
     ]
   },
   "credit_tiles": [
@@ -387,7 +387,7 @@
   "cre": {
     "headline": "The 10-year at 5.02%, overnight SOFR at 4.17%",
     "standfirst": "An illustrative agency coupon prices at 6.37–6.67%. The Freddie Mac 30-year survey rate is 7.15%.",
-    "curve_date": "Dec 21, 2026",
+    "curve_date": "Dec 22, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -401,11 +401,11 @@
       "val": "5.02",
       "unit": "%",
       "tone": "",
-      "note": "2s10s curve spread: <span class=\"mono\">+16 bps</span>"
+      "note": "2s10s curve spread: <span class=\"mono\">+17 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.86",
+      "val": "4.85",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "L.A. Industrial Sales Nearly Double in 2026 to $4.5B as National Construction Surges",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/california-la-industrial-warehouse-sales-rent/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/inspire-brands-dunkin-baskin-robbins-retail-chain-closures/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/bronx-pro-group-st-francis-affordable-housing-2162-third-avenue/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Corebridge Financial Loans $96M For Construction of Aventura Rental",
       "when": "Dec 22",
       "link": "https://commercialobserver.com/2026/12/veneto-aventura-corebridge-financial/"
@@ -448,24 +466,6 @@
       "title": "Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex",
       "when": "Dec 22",
       "link": "https://commercialobserver.com/2026/12/associated-bank-chicago-cook-county-illinois-apartments/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Gencom Secures $275M Refinancing for Billionaires’ Row Hotel",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/gencom-275m-refinancing-hotel-thompson-central-park/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/rxr-credit-solutions-99m-bridge-debt-bower-brooklyn/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Engineering Firm WSP Renews 131K SF at Vornado’s Penn 1",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/wsp-renews-lease-vornado-penn-1/"
     }
   ],
   "cre_fund_tiles": [
@@ -518,7 +518,7 @@
     }
   ],
   "curve_spreads": {
-    "2s10s": "+16",
+    "2s10s": "+17",
     "3m10y": "+57",
     "5s30s": "+55",
     "10s30s": "+39"
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.40",
-      "chg": "-0.50%",
+      "price": "60.61",
+      "chg": "-0.15%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.92",
-      "chg": "+0.51%",
+      "price": "96.06",
+      "chg": "+0.65%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.71",
-      "chg": "-0.44%",
+      "price": "62.72",
+      "chg": "-0.43%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "129.69",
-      "chg": "+0.72%",
+      "price": "129.81",
+      "chg": "+0.82%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.45",
-      "chg": "+0.39%",
+      "price": "66.71",
+      "chg": "+0.79%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.88",
-      "chg": "+1.07%",
+      "price": "221.59",
+      "chg": "+0.94%",
       "dir": 1
     }
   ],
@@ -651,7 +651,7 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.31,
+      "y": 4.34,
       "axis": true,
       "mark": true
     },
@@ -672,21 +672,21 @@
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.76,
+      "y": 4.74,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.86,
+      "y": 4.85,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.86,
+      "y": 4.85,
       "axis": false,
       "mark": false
     },
@@ -700,7 +700,7 @@
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.93,
+      "y": 4.92,
       "axis": false,
       "mark": false
     },
