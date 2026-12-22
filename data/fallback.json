@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 22, 2026",
     "as_of": "Auto-compiled from public sources · Dec 22, 2026",
     "compiled": "Compiled Dec 22, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-22T14:50:26Z"
+    "generated_utc": "2026-12-22T15:58:59Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,303.87",
-      "ch": "-0.62%",
+      "vl": "7,305.29",
+      "ch": "-0.60%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,686",
-      "ch": "-1.32%",
+      "vl": "24,684",
+      "ch": "-1.33%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,818",
-      "ch": "+0.04%",
-      "dir": 1
+      "vl": "49,776",
+      "ch": "-0.05%",
+      "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "17.75",
-      "ch": "+4.41%",
+      "vl": "17.57",
+      "ch": "+3.35%",
       "dir": 1
     },
     {
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.22%",
+      "vl": "1.21%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.65%",
+      "vl": "3.57%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.62%",
-    "standfirst": "At the last close: S&P 500 7,303.87 (-0.62%); Nasdaq 24,686 (-1.32%); Dow 49,818 (+0.04%). VIX 17.75 (+4.41%).",
+    "headline": "The S&P 500 fell 0.60%",
+    "standfirst": "At the last close: S&P 500 7,305.29 (-0.60%); Nasdaq 24,684 (-1.33%); Dow 49,776 (-0.05%). VIX 17.57 (+3.35%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "VMRK led at +0.73%; KRE lagged at -0.30%."
+      "4 of 6 names on the watchlist closed higher.",
+      "SPG led at +0.76%; KRE lagged at -0.21%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 22"
+    "quote_note": "Quotes ~15-min delayed · as of 10:58 AM ET, Dec 22"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,303.87",
+      "val": "7,305.29",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.62%",
+        "txt": "0.60%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">7,313.68</span> · <span class=\"up mono\">+6.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,686",
+      "val": "24,684",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.32%",
+        "txt": "1.33%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,737</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,818",
-      "tone": "pos",
+      "val": "49,776",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "0.04%",
+        "dir": -1,
+        "txt": "0.05%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,787</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.75",
+      "val": "17.57",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "4.41%",
+        "txt": "3.35%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.50</span>"
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.22%, high-yield at 3.65%",
-    "standfirst": "The high-yield premium over investment grade is 2.43 percentage points. The 2s10s Treasury spread is +16 bps.",
+    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.57%",
+    "standfirst": "The high-yield premium over investment grade is 2.36 percentage points. The 2s10s Treasury spread is +16 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -296,39 +296,39 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.22",
+      "val": "1.21",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "-0.03pp",
+        "txt": "-0.01pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.65",
+      "val": "3.57",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "-0.06pp",
+        "txt": "-0.08pp",
         "note": "tighter"
       }
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.43",
+      "val": "2.36",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
     }
   ],
   "credit_chart": {
-    "ig": 1.22,
-    "hy": 3.65
+    "ig": 1.21,
+    "hy": 3.57
   },
   "news": {
     "headline": "Latest headlines",
@@ -433,6 +433,18 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Engineering Firm WSP Renews 131K SF at Vornado’s Penn 1",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/wsp-renews-lease-vornado-penn-1/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "AI Robot Maker Ultra Robotics Expands to 31K SF at Brooklyn’s Industry City",
+      "when": "Dec 22",
+      "link": "https://commercialobserver.com/2026/12/ultra-robotics-lease-brooklyn-industry-city/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "In 2026, Real Estate Tech Investment Grew Beyond Proptech",
       "when": "Dec 22",
       "link": "https://commercialobserver.com/2026/12/2026-real-estate-tech-investment/"
@@ -454,18 +466,6 @@
       "title": "SL Green, Mori Building Acquire 350 Madison Avenue for $257M: Updated",
       "when": "Dec 21",
       "link": "https://commercialobserver.com/2026/12/sl-green-mori-building-acquire-350-madison-avenue/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Maddd Equities Secures $61M Refi for South Bronx School Facility",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/maddd-equities-61m-refi-20-bruckner-boulevard/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition",
-      "when": "Dec 21",
-      "link": "https://commercialobserver.com/2026/12/keybank-saratoga-springs-townhomes/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.52",
-      "chg": "-0.30%",
+      "price": "60.58",
+      "chg": "-0.21%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.82",
-      "chg": "+0.40%",
+      "price": "95.91",
+      "chg": "+0.49%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.02",
-      "chg": "+0.06%",
-      "dir": 1
+      "price": "62.91",
+      "chg": "-0.13%",
+      "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.90",
-      "chg": "+0.11%",
+      "price": "129.22",
+      "chg": "+0.36%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.67",
-      "chg": "+0.73%",
+      "price": "66.39",
+      "chg": "+0.30%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "220.54",
-      "chg": "+0.46%",
+      "price": "221.20",
+      "chg": "+0.76%",
       "dir": 1
     }
   ],
