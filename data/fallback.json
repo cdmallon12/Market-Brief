@@ -3,48 +3,48 @@
     "date_line": "Wednesday · Dec 23, 2026",
     "as_of": "Auto-compiled from public sources · Dec 23, 2026",
     "compiled": "Compiled Dec 23, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-23T19:43:10Z"
+    "generated_utc": "2026-12-23T21:59:52Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,361.89",
-      "ch": "+0.17%",
+      "vl": "7,378.44",
+      "ch": "+0.40%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,961",
-      "ch": "-0.23%",
-      "dir": -1
+      "vl": "25,029",
+      "ch": "+0.05%",
+      "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,040",
-      "ch": "+0.48%",
+      "vl": "50,106",
+      "ch": "+0.62%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "15.85",
-      "ch": "-6.76%",
+      "vl": "15.68",
+      "ch": "-7.76%",
       "dir": -1
     },
     {
       "nm": "10Y UST",
-      "vl": "5.02%",
+      "vl": "5.03%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "2Y UST",
-      "vl": "4.85%",
+      "vl": "4.86%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "30Y UST",
-      "vl": "5.41%",
+      "vl": "5.42%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged higher 0.17%",
-    "standfirst": "At the last close: S&P 500 7,361.89 (+0.17%); Nasdaq 24,961 (-0.23%); Dow 50,040 (+0.48%). VIX 15.85 (-6.76%).",
+    "headline": "The S&P 500 edged higher 0.40%",
+    "standfirst": "At the last close: S&P 500 7,378.44 (+0.40%); Nasdaq 25,029 (+0.05%); Dow 50,106 (+0.62%). VIX 15.68 (-7.76%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "PLD led at +2.00%; BXP lagged at -0.27%."
+      "6 of 6 names on the watchlist closed higher.",
+      "PLD led at +2.28%; BXP lagged at +0.40%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 2:42 PM ET, Dec 23"
+    "quote_note": "Quotes ~15-min delayed · as of 4:59 PM ET, Dec 23"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,361.89",
+      "val": "7,378.44",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.17%",
+        "txt": "0.40%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.5%</span> YoY"
+      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.4%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,961",
-      "tone": "neg",
+      "val": "25,029",
+      "tone": "pos",
       "delta": {
-        "dir": -1,
-        "txt": "0.23%",
+        "dir": 1,
+        "txt": "0.05%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,722</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,040",
+      "val": "50,106",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.48%",
+        "txt": "0.62%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,840</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.85",
+      "val": "15.68",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "6.76%",
+        "txt": "7.76%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.26</span>"
@@ -385,9 +385,9 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.02%, overnight SOFR at 4.17%",
-    "standfirst": "An illustrative agency coupon prices at 6.37–6.67%. The Freddie Mac 30-year survey rate is 7.15%.",
-    "curve_date": "Dec 22, 2026",
+    "headline": "The 10-year at 5.03%, overnight SOFR at 4.17%",
+    "standfirst": "An illustrative agency coupon prices at 6.38–6.68%. The Freddie Mac 30-year survey rate is 7.15%.",
+    "curve_date": "Dec 23, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,14 +398,14 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "5.02",
+      "val": "5.03",
       "unit": "%",
       "tone": "",
       "note": "2s10s curve spread: <span class=\"mono\">+17 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.85",
+      "val": "4.86",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Simpson Thacher & Bartlett Takes 180K SF at Historic D.C. Office",
+      "when": "Dec 23",
+      "link": "https://commercialobserver.com/2026/12/simpson-thacher-bartlett-dc-1445-new-york-avenue/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Art Gallery Sperone Westwater Sells 257 Bowery for $26M",
+      "when": "Dec 23",
+      "link": "https://commercialobserver.com/2026/12/art-gallery-sperone-westwater-sells-257-bowery/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion",
+      "when": "Dec 23",
+      "link": "https://commercialobserver.com/2026/12/san-diego-downtown-office-to-resi-101-ash/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
       "when": "Dec 23",
       "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/"
@@ -448,24 +466,6 @@
       "title": "Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project",
       "when": "Dec 23",
       "link": "https://commercialobserver.com/2026/12/goldman-sachs-construction-financing-affordable-housing-bushwick/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "L.A. Industrial Sales Nearly Double in 2026 to $4.5B as National Construction Surges",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/california-la-industrial-warehouse-sales-rent/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Inspire Brands’ Dunkin’ and Baskin-Robbins at Two Ends of NYC Chain Retail in 2026",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/inspire-brands-dunkin-baskin-robbins-retail-chain-closures/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem",
-      "when": "Dec 22",
-      "link": "https://commercialobserver.com/2026/12/bronx-pro-group-st-francis-affordable-housing-2162-third-avenue/"
     }
   ],
   "cre_fund_tiles": [
@@ -511,10 +511,10 @@
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.37–6.67",
+      "val": "6.38–6.68",
       "unit": "%",
       "tone": "",
-      "note": "10Y (5.02%) + 135–165 bp agency spread"
+      "note": "10Y (5.03%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.88",
-      "chg": "+0.30%",
+      "price": "61.01",
+      "chg": "+0.51%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.75",
-      "chg": "+1.37%",
+      "price": "96.93",
+      "chg": "+1.56%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.82",
-      "chg": "-0.27%",
-      "dir": -1
+      "price": "63.24",
+      "chg": "+0.40%",
+      "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.33",
-      "chg": "+2.00%",
+      "price": "131.70",
+      "chg": "+2.28%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.48",
-      "chg": "+1.96%",
+      "price": "67.56",
+      "chg": "+2.07%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "222.31",
-      "chg": "+1.27%",
+      "price": "222.38",
+      "chg": "+1.30%",
       "dir": 1
     }
   ],
@@ -651,84 +651,84 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.34,
+      "y": 4.35,
       "axis": true,
       "mark": true
     },
     {
       "t": "3M",
       "x": 0.25,
-      "y": 4.45,
+      "y": 4.46,
       "axis": false,
       "mark": false
     },
     {
       "t": "6M",
       "x": 0.5,
-      "y": 4.65,
+      "y": 4.66,
       "axis": false,
       "mark": false
     },
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.74,
+      "y": 4.75,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.85,
+      "y": 4.86,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.85,
+      "y": 4.86,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.86,
+      "y": 4.87,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.92,
+      "y": 4.93,
       "axis": false,
       "mark": false
     },
     {
       "t": "10Y",
       "x": 10,
-      "y": 5.02,
+      "y": 5.03,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.44,
+      "y": 5.45,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.41,
+      "y": 5.42,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.52
+    "new": 6.53
   },
   "orig": {
     "y2025": 633.7,
