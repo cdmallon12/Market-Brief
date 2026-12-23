@@ -3,32 +3,32 @@
     "date_line": "Wednesday · Dec 23, 2026",
     "as_of": "Auto-compiled from public sources · Dec 23, 2026",
     "compiled": "Compiled Dec 23, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-23T14:50:27Z"
+    "generated_utc": "2026-12-23T15:53:10Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,342.96",
-      "ch": "-0.08%",
+      "vl": "7,329.06",
+      "ch": "-0.27%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,876",
-      "ch": "-0.56%",
+      "vl": "24,823",
+      "ch": "-0.78%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,959",
-      "ch": "+0.32%",
+      "vl": "49,875",
+      "ch": "+0.15%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "17.28",
-      "ch": "+1.65%",
-      "dir": 1
+      "vl": "16.81",
+      "ch": "-1.12%",
+      "dir": -1
     },
     {
       "nm": "10Y UST",
@@ -98,25 +98,25 @@
     },
     {
       "nm": "IG OAS",
-      "vl": "1.21%",
+      "vl": "1.22%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "HY OAS",
-      "vl": "3.57%",
+      "vl": "3.58%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 was little changed",
-    "standfirst": "At the last close: S&P 500 7,342.96 (-0.08%); Nasdaq 24,876 (-0.56%); Dow 49,959 (+0.32%). VIX 17.28 (+1.65%).",
+    "headline": "The S&P 500 edged lower 0.27%",
+    "standfirst": "At the last close: S&P 500 7,329.06 (-0.27%); Nasdaq 24,823 (-0.78%); Dow 49,875 (+0.15%). VIX 16.81 (-1.12%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "5 of 6 names on the watchlist closed higher.",
-      "PLD led at +1.15%; BXP lagged at -0.31%."
+      "VMRK led at +1.72%; BXP lagged at -0.63%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 23"
+    "quote_note": "Quotes ~15-min delayed · as of 10:53 AM ET, Dec 23"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,342.96",
+      "val": "7,329.06",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.08%",
+        "txt": "0.27%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.3%</span> YoY"
+      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,876",
+      "val": "24,823",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.56%",
+        "txt": "0.78%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,722</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,959",
+      "val": "49,875",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.32%",
+        "txt": "0.15%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,840</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "17.28",
-      "tone": "pos",
+      "val": "16.81",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "1.65%",
+        "dir": -1,
+        "txt": "1.12%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.26</span>"
@@ -285,7 +285,7 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.57%",
+    "headline": "Investment-grade OAS at 1.22%, high-yield at 3.58%",
     "standfirst": "The high-yield premium over investment grade is 2.36 percentage points. The 2s10s Treasury spread is +17 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
@@ -296,26 +296,26 @@
   "credit_tiles": [
     {
       "lbl": "Investment-Grade OAS",
-      "val": "1.21",
+      "val": "1.22",
       "unit": "%",
       "tone": "",
       "note": "BBB corporate spread over Treasuries (ICE BofA)",
       "delta": {
         "dir": 0,
-        "txt": "-0.01pp",
-        "note": "tighter"
+        "txt": "+0.01pp",
+        "note": "wider"
       }
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.57",
+      "val": "3.58",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
       "delta": {
         "dir": 0,
-        "txt": "-0.08pp",
-        "note": "tighter"
+        "txt": "+0.01pp",
+        "note": "wider"
       }
     },
     {
@@ -327,8 +327,8 @@
     }
   ],
   "credit_chart": {
-    "ig": 1.21,
-    "hy": 3.57
+    "ig": 1.22,
+    "hy": 3.58
   },
   "news": {
     "headline": "Latest headlines",
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.85",
-      "chg": "+0.25%",
+      "price": "60.71",
+      "chg": "+0.02%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.34",
-      "chg": "+0.95%",
+      "price": "96.62",
+      "chg": "+1.24%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.80",
-      "chg": "-0.31%",
+      "price": "62.59",
+      "chg": "-0.63%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "130.24",
-      "chg": "+1.15%",
+      "price": "130.85",
+      "chg": "+1.63%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.95",
-      "chg": "+1.15%",
+      "price": "67.33",
+      "chg": "+1.72%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.88",
-      "chg": "+1.07%",
+      "price": "222.32",
+      "chg": "+1.27%",
       "dir": 1
     }
   ],
