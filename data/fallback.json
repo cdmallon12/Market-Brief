@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Tuesday · Dec 22, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 22, 2026",
-    "compiled": "Compiled Dec 22, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-23T03:26:18Z"
+    "date_line": "Wednesday · Dec 23, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 23, 2026",
+    "compiled": "Compiled Dec 23, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-23T14:50:27Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,318.07",
-      "ch": "-0.42%",
+      "vl": "7,342.96",
+      "ch": "-0.08%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,746",
-      "ch": "-1.08%",
+      "vl": "24,876",
+      "ch": "-0.56%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,781",
-      "ch": "-0.04%",
-      "dir": -1
+      "vl": "49,959",
+      "ch": "+0.32%",
+      "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "17.35",
-      "ch": "+2.06%",
+      "vl": "17.28",
+      "ch": "+1.65%",
       "dir": 1
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "nm": "Core PCE",
-      "vl": "3.3%",
+      "vl": "3.4%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.42%",
-    "standfirst": "At the last close: S&P 500 7,318.07 (-0.42%); Nasdaq 24,746 (-1.08%); Dow 49,781 (-0.04%). VIX 17.35 (+2.06%).",
+    "headline": "The S&P 500 was little changed",
+    "standfirst": "At the last close: S&P 500 7,342.96 (-0.08%); Nasdaq 24,876 (-0.56%); Dow 49,959 (+0.32%). VIX 17.28 (+1.65%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "3 of 6 names on the watchlist closed higher.",
-      "VMRK led at +1.51%; KRE lagged at -0.95%."
+      "5 of 6 names on the watchlist closed higher.",
+      "PLD led at +1.15%; BXP lagged at -0.31%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,59 +147,59 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 22"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 23"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,318.07",
+      "val": "7,342.96",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.42%",
+        "txt": "0.08%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,313.68</span> · <span class=\"up mono\">+5.9%</span> YoY"
+      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.3%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,746",
+      "val": "24,876",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.08%",
+        "txt": "0.56%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,737</span>"
+      "note": "Open <span class=\"mono\">24,722</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,781",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.04%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">49,787</span>"
-    },
-    {
-      "lbl": "VIX · Volatility",
-      "val": "17.35",
+      "val": "49,959",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.06%",
+        "txt": "0.32%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">17.50</span>"
+      "note": "Open <span class=\"mono\">49,840</span>"
+    },
+    {
+      "lbl": "VIX · Volatility",
+      "val": "17.28",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "1.65%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">17.26</span>"
     }
   ],
   "economy": {
-    "headline": "Policy and prices: the federal funds target at 4.00-4.25%, headline CPI at 3.7% year over year, core PCE at 3.3%",
+    "headline": "Policy and prices: the federal funds target at 4.00-4.25%, headline CPI at 3.7% year over year, core PCE at 3.4%",
     "standfirst": "Real GDP was last reported at 4.3% annualized. The IMF puts world real growth at 3.3%. The next FOMC decision is scheduled for January 27.",
     "body": [
-      "CPI stands at 3.7% and core PCE at 3.3%, against the Federal Reserve's stated 2% objective.",
+      "CPI stands at 3.7% and core PCE at 3.4%, against the Federal Reserve's stated 2% objective.",
       "The target range has been 4.00-4.25% as of the most recent decision."
     ]
   },
@@ -222,8 +222,8 @@
       "note": "Core CPI: <span class=\"mono\">2.9%</span>"
     },
     {
-      "lbl": "Core PCE · Oct",
-      "val": "3.3",
+      "lbl": "Core PCE · Nov",
+      "val": "3.4",
       "unit": "%",
       "tone": "",
       "note": "Fed's preferred gauge — above the 2% goal"
@@ -277,11 +277,11 @@
       }
     },
     {
-      "lbl": "Headline PCE · Oct",
+      "lbl": "Headline PCE · Nov",
       "val": "3.8",
       "unit": "%",
       "tone": "",
-      "note": "+0.6pp above core PCE — the energy pass-through"
+      "note": "+0.3pp above core PCE — the energy pass-through"
     }
   ],
   "credit": {
@@ -336,6 +336,22 @@
   },
   "headlines": [
     {
+      "when": "Dec 23",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    },
+    {
+      "when": "Dec 23",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+    },
+    {
       "when": "Dec 22",
       "title": "Christmas tree indicator points to cautious consumer spending",
       "blurb": "",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-    },
-    {
-      "when": "Dec 18",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-    },
-    {
-      "when": "Dec 18",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     }
   ],
   "cre": {
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.61",
-      "chg": "-0.95%",
-      "dir": -1
+      "price": "60.85",
+      "chg": "+0.25%",
+      "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.06",
-      "chg": "+0.10%",
+      "price": "96.34",
+      "chg": "+0.95%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.72",
-      "chg": "-0.05%",
+      "price": "62.80",
+      "chg": "-0.31%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "129.81",
-      "chg": "+0.74%",
+      "price": "130.24",
+      "chg": "+1.15%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.71",
-      "chg": "+1.51%",
+      "price": "66.95",
+      "chg": "+1.15%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.59",
-      "chg": "-0.03%",
-      "dir": -1
+      "price": "221.88",
+      "chg": "+1.07%",
+      "dir": 1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
