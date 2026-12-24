@@ -3,31 +3,31 @@
     "date_line": "Thursday · Dec 24, 2026",
     "as_of": "Auto-compiled from public sources · Dec 24, 2026",
     "compiled": "Compiled Dec 24, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-24T14:50:30Z"
+    "generated_utc": "2026-12-24T15:47:01Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,417.38",
-      "ch": "+0.53%",
+      "vl": "7,432.58",
+      "ch": "+0.73%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "25,199",
-      "ch": "+0.68%",
+      "vl": "25,226",
+      "ch": "+0.79%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,358",
-      "ch": "+0.50%",
+      "vl": "50,518",
+      "ch": "+0.82%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "15.38",
-      "ch": "-1.91%",
+      "vl": "15.13",
+      "ch": "-3.51%",
       "dir": -1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 0.53%",
-    "standfirst": "At the last close: S&P 500 7,417.38 (+0.53%); Nasdaq 25,199 (+0.68%); Dow 50,358 (+0.50%). VIX 15.38 (-1.91%).",
+    "headline": "The S&P 500 rose 0.73%",
+    "standfirst": "At the last close: S&P 500 7,432.58 (+0.73%); Nasdaq 25,226 (+0.79%); Dow 50,518 (+0.82%). VIX 15.13 (-3.51%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "5 of 6 names on the watchlist closed higher.",
-      "PLD led at +0.36%; BXP lagged at -0.03%."
+      "6 of 6 names on the watchlist closed higher.",
+      "VMRK led at +1.07%; SPG lagged at +0.43%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 24"
+    "quote_note": "Quotes ~15-min delayed · as of 10:46 AM ET, Dec 24"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,417.38",
+      "val": "7,432.58",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.53%",
+        "txt": "0.73%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,396.35</span> · <span class=\"up mono\">+7.0%</span> YoY"
+      "note": "Open <span class=\"mono\">7,396.35</span> · <span class=\"up mono\">+7.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "25,199",
+      "val": "25,226",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.68%",
+        "txt": "0.79%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">25,111</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,358",
+      "val": "50,518",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.50%",
+        "txt": "0.82%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,235</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.38",
+      "val": "15.13",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.91%",
+        "txt": "3.51%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">15.68</span>"
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.13",
-      "chg": "+0.20%",
+      "price": "61.32",
+      "chg": "+0.51%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "97.17",
-      "chg": "+0.25%",
+      "price": "97.67",
+      "chg": "+0.76%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.22",
-      "chg": "-0.03%",
-      "dir": -1
+      "price": "63.58",
+      "chg": "+0.54%",
+      "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "132.17",
-      "chg": "+0.36%",
+      "price": "132.85",
+      "chg": "+0.87%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.74",
-      "chg": "+0.27%",
+      "price": "68.28",
+      "chg": "+1.07%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "222.40",
-      "chg": "+0.01%",
+      "price": "223.34",
+      "chg": "+0.43%",
       "dir": 1
     }
   ],
