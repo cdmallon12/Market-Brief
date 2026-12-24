@@ -3,7 +3,7 @@
     "date_line": "Thursday · Dec 24, 2026",
     "as_of": "Auto-compiled from public sources · Dec 24, 2026",
     "compiled": "Compiled Dec 24, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-24T19:40:34Z"
+    "generated_utc": "2026-12-24T22:04:14Z"
   },
   "ticker": [
     {
@@ -32,19 +32,19 @@
     },
     {
       "nm": "10Y UST",
-      "vl": "5.03%",
+      "vl": "5.04%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "2Y UST",
-      "vl": "4.86%",
+      "vl": "4.85%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "30Y UST",
-      "vl": "5.42%",
+      "vl": "5.43%",
       "ch": "",
       "dir": 0
     },
@@ -286,11 +286,11 @@
   ],
   "credit": {
     "headline": "Investment-grade OAS at 1.21%, high-yield at 3.55%",
-    "standfirst": "The high-yield premium over investment grade is 2.34 percentage points. The 2s10s Treasury spread is +17 bps.",
+    "standfirst": "The high-yield premium over investment grade is 2.34 percentage points. The 2s10s Treasury spread is +19 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +17 bps; 3m10y +57 bps; 5s30s +55 bps; 10s30s +39 bps."
+      "Across the curve: 2s10s +19 bps; 3m10y +58 bps; 5s30s +57 bps; 10s30s +39 bps."
     ]
   },
   "credit_tiles": [
@@ -385,9 +385,9 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.03%, overnight SOFR at 4.19%",
-    "standfirst": "An illustrative agency coupon prices at 6.38–6.68%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Dec 23, 2026",
+    "headline": "The 10-year at 5.04%, overnight SOFR at 4.19%",
+    "standfirst": "An illustrative agency coupon prices at 6.39–6.69%. The Freddie Mac 30-year survey rate is 7.21%.",
+    "curve_date": "Dec 24, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,14 +398,14 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "5.03",
+      "val": "5.04",
       "unit": "%",
       "tone": "",
-      "note": "2s10s curve spread: <span class=\"mono\">+17 bps</span>"
+      "note": "2s10s curve spread: <span class=\"mono\">+19 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.86",
+      "val": "4.85",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -511,16 +511,16 @@
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.38–6.68",
+      "val": "6.39–6.69",
       "unit": "%",
       "tone": "",
-      "note": "10Y (5.03%) + 135–165 bp agency spread"
+      "note": "10Y (5.04%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
-    "2s10s": "+17",
-    "3m10y": "+57",
-    "5s30s": "+55",
+    "2s10s": "+19",
+    "3m10y": "+58",
+    "5s30s": "+57",
     "10s30s": "+39"
   },
   "cre_market": {
@@ -672,28 +672,28 @@
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.75,
+      "y": 4.77,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.86,
+      "y": 4.85,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.86,
+      "y": 4.85,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.87,
+      "y": 4.86,
       "axis": true,
       "mark": false
     },
@@ -707,28 +707,28 @@
     {
       "t": "10Y",
       "x": 10,
-      "y": 5.03,
+      "y": 5.04,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.45,
+      "y": 5.46,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.42,
+      "y": 5.43,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.53
+    "new": 6.54
   },
   "orig": {
     "y2025": 633.7,
