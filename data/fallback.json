@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Wednesday · Dec 23, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 23, 2026",
-    "compiled": "Compiled Dec 23, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-24T03:30:50Z"
+    "date_line": "Thursday · Dec 24, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 24, 2026",
+    "compiled": "Compiled Dec 24, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-24T14:50:30Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,378.44",
-      "ch": "+0.82%",
+      "vl": "7,417.38",
+      "ch": "+0.53%",
       "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "25,029",
-      "ch": "+1.14%",
+      "vl": "25,199",
+      "ch": "+0.68%",
       "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,106",
-      "ch": "+0.65%",
+      "vl": "50,358",
+      "ch": "+0.50%",
       "dir": 1
     },
     {
       "nm": "VIX",
-      "vl": "15.68",
-      "ch": "-9.63%",
+      "vl": "15.38",
+      "ch": "-1.91%",
       "dir": -1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.17%",
+      "vl": "4.19%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 rose 0.82%",
-    "standfirst": "At the last close: S&P 500 7,378.44 (+0.82%); Nasdaq 25,029 (+1.14%); Dow 50,106 (+0.65%). VIX 15.68 (-9.63%).",
+    "headline": "The S&P 500 rose 0.53%",
+    "standfirst": "At the last close: S&P 500 7,417.38 (+0.53%); Nasdaq 25,199 (+0.68%); Dow 50,358 (+0.50%). VIX 15.38 (-1.91%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "6 of 6 names on the watchlist closed higher.",
-      "PLD led at +1.46%; SPG lagged at +0.36%."
+      "5 of 6 names on the watchlist closed higher.",
+      "PLD led at +0.36%; BXP lagged at -0.03%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 23"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 24"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,378.44",
+      "val": "7,417.38",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.82%",
+        "txt": "0.53%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,316.93</span> · <span class=\"up mono\">+6.4%</span> YoY"
+      "note": "Open <span class=\"mono\">7,396.35</span> · <span class=\"up mono\">+7.0%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "25,029",
+      "val": "25,199",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.14%",
+        "txt": "0.68%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,722</span>"
+      "note": "Open <span class=\"mono\">25,111</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,106",
+      "val": "50,358",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.65%",
+        "txt": "0.50%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">49,840</span>"
+      "note": "Open <span class=\"mono\">50,235</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.68",
+      "val": "15.38",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "9.63%",
+        "txt": "1.91%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">17.26</span>"
+      "note": "Open <span class=\"mono\">15.68</span>"
     }
   ],
   "economy": {
@@ -336,6 +336,14 @@
   },
   "headlines": [
     {
+      "when": "Dec 24",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+    },
+    {
       "when": "Dec 23",
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "blurb": "",
@@ -374,18 +382,10 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
-    },
-    {
-      "when": "Dec 21",
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.03%, overnight SOFR at 4.17%",
+    "headline": "The 10-year at 5.03%, overnight SOFR at 4.19%",
     "standfirst": "An illustrative agency coupon prices at 6.38–6.68%. The Freddie Mac 30-year survey rate is 7.15%.",
     "curve_date": "Dec 23, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.17",
+      "val": "4.19",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -431,6 +431,12 @@
     }
   ],
   "cre_headlines": [
+    {
+      "source": "Commercial Observer",
+      "title": "Lindsay Barad of Brown Harris Stevens Development Marketing: 5 Questions",
+      "when": "Dec 24",
+      "link": "https://commercialobserver.com/2026/12/lindsay-barad-brown-harris-stevens-development-marketing-5-questions/"
+    },
     {
       "source": "Commercial Observer",
       "title": "Pershing Square Foundation Finishes Buying Upper West Side Life Sciences Project",
@@ -460,12 +466,6 @@
       "title": "Macerich-Led JV Buys Discounted Miami-Dade Mall for $125M",
       "when": "Dec 23",
       "link": "https://commercialobserver.com/2026/12/macerich-westland-mall-hialeah-miami-sandeep-mathrani-atlas-hill/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Housing Nonprofit Sells Bronx Residential Portfolio for $45M",
-      "when": "Dec 23",
-      "link": "https://commercialobserver.com/2026/12/settlement-housing-fund-bronx-portfolio/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.01",
-      "chg": "+0.66%",
+      "price": "61.13",
+      "chg": "+0.20%",
       "dir": 1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.93",
-      "chg": "+0.91%",
+      "price": "97.17",
+      "chg": "+0.25%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.24",
-      "chg": "+0.83%",
-      "dir": 1
+      "price": "63.22",
+      "chg": "-0.03%",
+      "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.70",
-      "chg": "+1.46%",
+      "price": "132.17",
+      "chg": "+0.36%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.56",
-      "chg": "+1.27%",
+      "price": "67.74",
+      "chg": "+0.27%",
       "dir": 1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "222.38",
-      "chg": "+0.36%",
+      "price": "222.40",
+      "chg": "+0.01%",
       "dir": 1
     }
   ],
