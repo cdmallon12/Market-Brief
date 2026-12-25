@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date_line": "Thursday · Dec 24, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 24, 2026",
-    "compiled": "Compiled Dec 24, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-25T03:13:52Z"
+    "date_line": "Friday · Dec 25, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 25, 2026",
+    "compiled": "Compiled Dec 25, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-25T14:50:25Z"
   },
   "ticker": [
     {
@@ -147,7 +147,7 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 2:15 PM ET, Dec 24"
+    "quote_note": "Markets closed — showing the prior session's close (last update 2:15 PM ET, Dec 24)"
   },
   "markets_tiles": [
     {
@@ -159,7 +159,7 @@
         "txt": "0.71%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,396.35</span> · <span class=\"up mono\">+7.2%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,378.44</span> · <span class=\"up mono\">+7.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
@@ -170,7 +170,7 @@
         "txt": "0.63%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">25,111</span>"
+      "note": "Prior close <span class=\"mono\">25,029</span>"
     },
     {
       "lbl": "Dow Jones",
@@ -181,7 +181,7 @@
         "txt": "0.86%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,235</span>"
+      "note": "Prior close <span class=\"mono\">50,106</span>"
     },
     {
       "lbl": "VIX · Volatility",
@@ -192,7 +192,7 @@
         "txt": "5.48%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">15.68</span>"
+      "note": "Prior close <span class=\"mono\">15.68</span>"
     }
   ],
   "economy": {
