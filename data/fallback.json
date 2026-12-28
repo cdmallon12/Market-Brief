@@ -3,31 +3,31 @@
     "date_line": "Monday · Dec 28, 2026",
     "as_of": "Auto-compiled from public sources · Dec 28, 2026",
     "compiled": "Compiled Dec 28, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-28T19:15:46Z"
+    "generated_utc": "2026-12-28T23:31:22Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,412.50",
-      "ch": "-0.25%",
+      "vl": "7,418.97",
+      "ch": "-0.16%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "25,053",
-      "ch": "-0.53%",
+      "vl": "25,091",
+      "ch": "-0.38%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,502",
-      "ch": "-0.07%",
+      "vl": "50,482",
+      "ch": "-0.11%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.72",
-      "ch": "+6.07%",
+      "vl": "15.43",
+      "ch": "+4.12%",
       "dir": 1
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "nm": "30Y UST",
-      "vl": "5.43%",
+      "vl": "5.44%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.25%",
-    "standfirst": "At the last close: S&P 500 7,412.50 (-0.25%); Nasdaq 25,053 (-0.53%); Dow 50,502 (-0.07%). VIX 15.72 (+6.07%).",
+    "headline": "The S&P 500 edged lower 0.16%",
+    "standfirst": "At the last close: S&P 500 7,418.97 (-0.16%); Nasdaq 25,091 (-0.38%); Dow 50,482 (-0.11%). VIX 15.43 (+4.12%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "4 of 6 names on the watchlist closed higher.",
-      "BXP led at +0.69%; VMRK lagged at -0.10%."
+      "BXP led at +0.67%; VMRK lagged at -0.36%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 2:15 PM ET, Dec 28"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 28"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,412.50",
+      "val": "7,418.97",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.25%",
+        "txt": "0.16%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,395.00</span> · <span class=\"up mono\">+7.3%</span> YoY"
+      "note": "Open <span class=\"mono\">7,395.00</span> · <span class=\"up mono\">+7.4%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "25,053",
+      "val": "25,091",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.53%",
+        "txt": "0.38%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">25,032</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,502",
+      "val": "50,482",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.07%",
+        "txt": "0.11%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,456</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.72",
+      "val": "15.43",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "6.07%",
+        "txt": "4.12%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.14</span>"
@@ -290,7 +290,7 @@
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +19 bps; 3m10y +58 bps; 5s30s +57 bps; 10s30s +39 bps."
+      "Across the curve: 2s10s +19 bps; 3m10y +54 bps; 5s30s +57 bps; 10s30s +40 bps."
     ]
   },
   "credit_tiles": [
@@ -387,7 +387,7 @@
   "cre": {
     "headline": "The 10-year at 5.04%, overnight SOFR at 4.22%",
     "standfirst": "An illustrative agency coupon prices at 6.39–6.69%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Dec 24, 2026",
+    "curve_date": "Dec 28, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -433,6 +433,30 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Leviathan Development Plans Second Project Near Miami Design District",
+      "when": "Dec 28",
+      "link": "https://commercialobserver.com/2026/12/miami-design-district-leviathan-development-4510-northeast-second-ave/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Hunter College Renews 95K-SF Lease at 205 Hudson Street",
+      "when": "Dec 28",
+      "link": "https://commercialobserver.com/2026/12/hunter-college-lease-205-hudson-street/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Jay Group Plans Six-Building Residential Development on Greenpoint Waterfront",
+      "when": "Dec 28",
+      "link": "https://commercialobserver.com/2026/12/jay-group-housing-greenpoint-97-west-street/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "U.S. Self-Storage Construction Drops 16%",
+      "when": "Dec 28",
+      "link": "https://commercialobserver.com/2026/12/national-self-storage-construction/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Opera Buys Istituto Marangoni Building Near Miami Design District for $32M",
       "when": "Dec 28",
       "link": "https://commercialobserver.com/2026/12/opera-istituto-marangoni-miami-design-district/"
@@ -442,30 +466,6 @@
       "title": "Class B Rents Fell 10% Where New Luxury Supply Was Heaviest",
       "when": "Dec 28",
       "link": "https://www.credaily.com/briefs/class-b-rents-fell-10-where-new-luxury-supply-was-heaviest/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Sacramento Industrial Vacancy Hits 9.2% as Renewals Dominate",
-      "when": "Dec 28",
-      "link": "https://www.credaily.com/briefs/sacramento-industrial-vacancy-hits-9-2-as-renewals-dominate/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Outer Suburbs Gain 51% in Home Value as Commutes Stretch",
-      "when": "Dec 28",
-      "link": "https://www.credaily.com/briefs/outer-suburbs-gain-51-in-home-value-as-commutes-stretch/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Inclusionary Zoning Rules Loosen as Cities Try to Spur Building",
-      "when": "Dec 28",
-      "link": "https://www.credaily.com/briefs/inclusionary-zoning-rules-loosen-as-cities-try-to-spur-building/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Miami Student Housing: Landmark Plans 1,115 Beds Near UM",
-      "when": "Dec 28",
-      "link": "https://www.credaily.com/briefs/miami-student-housing-landmark-plans-1115-beds-near-um/"
     }
   ],
   "cre_fund_tiles": [
@@ -519,9 +519,9 @@
   ],
   "curve_spreads": {
     "2s10s": "+19",
-    "3m10y": "+58",
+    "3m10y": "+54",
     "5s30s": "+57",
-    "10s30s": "+39"
+    "10s30s": "+40"
   },
   "cre_market": {
     "as_of": "As of Aug 2026 · manually maintained from CBRE, CoStar & Trepp releases"
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.49",
-      "chg": "-0.07%",
+      "price": "61.48",
+      "chg": "-0.10%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "98.12",
-      "chg": "+0.09%",
+      "price": "98.08",
+      "chg": "+0.04%",
       "dir": 1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "64.29",
-      "chg": "+0.69%",
+      "price": "64.28",
+      "chg": "+0.67%",
       "dir": 1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "133.34",
-      "chg": "+0.22%",
+      "price": "133.21",
+      "chg": "+0.13%",
       "dir": 1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "68.65",
-      "chg": "-0.10%",
+      "price": "68.47",
+      "chg": "-0.36%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "224.32",
-      "chg": "+0.32%",
+      "price": "224.09",
+      "chg": "+0.21%",
       "dir": 1
     }
   ],
@@ -651,28 +651,28 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.35,
+      "y": 4.36,
       "axis": true,
       "mark": true
     },
     {
       "t": "3M",
       "x": 0.25,
-      "y": 4.46,
+      "y": 4.5,
       "axis": false,
       "mark": false
     },
     {
       "t": "6M",
       "x": 0.5,
-      "y": 4.66,
+      "y": 4.64,
       "axis": false,
       "mark": false
     },
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.77,
+      "y": 4.75,
       "axis": false,
       "mark": false
     },
@@ -693,14 +693,14 @@
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.86,
+      "y": 4.87,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.93,
+      "y": 4.94,
       "axis": false,
       "mark": false
     },
@@ -714,14 +714,14 @@
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.46,
+      "y": 5.47,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.43,
+      "y": 5.44,
       "axis": true,
       "mark": true
     }
