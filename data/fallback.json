@@ -3,31 +3,31 @@
     "date_line": "Tuesday · Dec 29, 2026",
     "as_of": "Auto-compiled from public sources · Dec 29, 2026",
     "compiled": "Compiled Dec 29, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-29T20:58:02Z"
+    "generated_utc": "2026-12-29T22:45:24Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,394.52",
-      "ch": "-0.33%",
+      "vl": "7,393.40",
+      "ch": "-0.34%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,934",
-      "ch": "-0.62%",
+      "vl": "24,936",
+      "ch": "-0.61%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,466",
-      "ch": "-0.03%",
+      "vl": "50,456",
+      "ch": "-0.05%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.51",
-      "ch": "+0.52%",
+      "vl": "15.55",
+      "ch": "+0.78%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.33%",
-    "standfirst": "At the last close: S&P 500 7,394.52 (-0.33%); Nasdaq 24,934 (-0.62%); Dow 50,466 (-0.03%). VIX 15.51 (+0.52%).",
+    "headline": "The S&P 500 edged lower 0.34%",
+    "standfirst": "At the last close: S&P 500 7,393.40 (-0.34%); Nasdaq 24,936 (-0.61%); Dow 50,456 (-0.05%). VIX 15.55 (+0.78%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "1 of 6 names on the watchlist closed higher.",
-      "SPG led at +0.39%; BXP lagged at -1.17%."
+      "SPG led at +0.46%; PLD lagged at -1.18%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 3:57 PM ET, Dec 29"
+    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 29"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,394.52",
+      "val": "7,393.40",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.33%",
+        "txt": "0.34%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,406.85</span> · <span class=\"up mono\">+7.1%</span> YoY"
+      "note": "Open <span class=\"mono\">7,406.85</span> · <span class=\"up mono\">+7.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,934",
+      "val": "24,936",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.62%",
+        "txt": "0.61%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">25,057</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,466",
+      "val": "50,456",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.03%",
+        "txt": "0.05%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,456</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.51",
+      "val": "15.55",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.52%",
+        "txt": "0.78%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">15.55</span>"
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Bank OZK Provides $93M Loan for Boca Raton Rental",
+      "when": "Dec 29",
+      "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "MetLife Sells Downtown D.C. Office Building to Capstone for $136M",
       "when": "Dec 29",
       "link": "https://commercialobserver.com/2026/12/metlife-dc-office-capstone/"
@@ -460,12 +466,6 @@
       "title": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
       "when": "Dec 29",
       "link": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/madison-realty-capital-university-of-miami-student-housing/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,8 +606,8 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.16",
-      "chg": "-0.51%",
+      "price": "61.18",
+      "chg": "-0.49%",
       "dir": -1
     },
     {
@@ -620,29 +620,29 @@
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.52",
-      "chg": "-1.17%",
+      "price": "63.57",
+      "chg": "-1.10%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.73",
-      "chg": "-1.11%",
+      "price": "131.64",
+      "chg": "-1.18%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "68.05",
-      "chg": "-0.62%",
+      "price": "68.08",
+      "chg": "-0.57%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "224.96",
-      "chg": "+0.39%",
+      "price": "225.13",
+      "chg": "+0.46%",
       "dir": 1
     }
   ],
