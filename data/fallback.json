@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Monday · Dec 28, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 28, 2026",
-    "compiled": "Compiled Dec 28, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-29T03:04:51Z"
+    "date_line": "Tuesday · Dec 29, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 29, 2026",
+    "compiled": "Compiled Dec 29, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-29T14:50:26Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,418.97",
-      "ch": "-0.16%",
-      "dir": -1
-    },
-    {
-      "nm": "Nasdaq",
-      "vl": "25,091",
-      "ch": "-0.38%",
-      "dir": -1
-    },
-    {
-      "nm": "Dow",
-      "vl": "50,482",
+      "vl": "7,410.70",
       "ch": "-0.11%",
       "dir": -1
     },
     {
+      "nm": "Nasdaq",
+      "vl": "25,063",
+      "ch": "-0.11%",
+      "dir": -1
+    },
+    {
+      "nm": "Dow",
+      "vl": "50,527",
+      "ch": "+0.09%",
+      "dir": 1
+    },
+    {
       "nm": "VIX",
-      "vl": "15.43",
-      "ch": "+4.12%",
+      "vl": "15.54",
+      "ch": "+0.71%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.16%",
-    "standfirst": "At the last close: S&P 500 7,418.97 (-0.16%); Nasdaq 25,091 (-0.38%); Dow 50,482 (-0.11%). VIX 15.43 (+4.12%).",
+    "headline": "The S&P 500 edged lower 0.11%",
+    "standfirst": "At the last close: S&P 500 7,410.70 (-0.11%); Nasdaq 25,063 (-0.11%); Dow 50,527 (+0.09%). VIX 15.54 (+0.71%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "4 of 6 names on the watchlist closed higher.",
-      "BXP led at +0.67%; VMRK lagged at -0.36%."
+      "0 of 6 names on the watchlist closed higher.",
+      "SPG led at -0.03%; BXP lagged at -0.56%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 28"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 29"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,418.97",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.16%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">7,395.00</span> · <span class=\"up mono\">+7.4%</span> YoY"
-    },
-    {
-      "lbl": "Nasdaq Composite",
-      "val": "25,091",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.38%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">25,032</span>"
-    },
-    {
-      "lbl": "Dow Jones",
-      "val": "50,482",
+      "val": "7,410.70",
       "tone": "neg",
       "delta": {
         "dir": -1,
         "txt": "0.11%",
         "note": "vs prior close"
       },
+      "note": "Open <span class=\"mono\">7,406.85</span> · <span class=\"up mono\">+7.3%</span> YoY"
+    },
+    {
+      "lbl": "Nasdaq Composite",
+      "val": "25,063",
+      "tone": "neg",
+      "delta": {
+        "dir": -1,
+        "txt": "0.11%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">25,057</span>"
+    },
+    {
+      "lbl": "Dow Jones",
+      "val": "50,527",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "0.09%",
+        "note": "vs prior close"
+      },
       "note": "Open <span class=\"mono\">50,456</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.43",
+      "val": "15.54",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "4.12%",
+        "txt": "0.71%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">17.14</span>"
+      "note": "Open <span class=\"mono\">15.55</span>"
     }
   ],
   "economy": {
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "For Real Estate Tech in 2027, AI and Robotics Are All Anyone Can Talk About",
+      "when": "Dec 29",
+      "link": "https://commercialobserver.com/2026/12/real-estate-tech-2027-ai-robotics-forecast/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "NYC Rent Growth Hits 4.5% as Manhattan Pulls Further Ahead",
+      "when": "Dec 29",
+      "link": "https://www.credaily.com/newsletters/new-york/issue/nyc-rent-growth-hits-4-5-as-manhattan-pulls-further-ahead/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "New Apartment Supply Is Pulling Class B Rents Down Where It’s Heaviest",
+      "when": "Dec 29",
+      "link": "https://www.credaily.com/newsletters/national/issue/new-apartment-supply-is-pulling-class-b-rents-down-where-its-heaviest/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Leviathan Development Plans Second Project Near Miami Design District",
       "when": "Dec 28",
       "link": "https://commercialobserver.com/2026/12/miami-design-district-leviathan-development-4510-northeast-second-ave/"
@@ -448,24 +466,6 @@
       "title": "Jay Group Plans Six-Building Residential Development on Greenpoint Waterfront",
       "when": "Dec 28",
       "link": "https://commercialobserver.com/2026/12/jay-group-housing-greenpoint-97-west-street/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "U.S. Self-Storage Construction Drops 16%",
-      "when": "Dec 28",
-      "link": "https://commercialobserver.com/2026/12/national-self-storage-construction/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Opera Buys Istituto Marangoni Building Near Miami Design District for $32M",
-      "when": "Dec 28",
-      "link": "https://commercialobserver.com/2026/12/opera-istituto-marangoni-miami-design-district/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Class B Rents Fell 10% Where New Luxury Supply Was Heaviest",
-      "when": "Dec 28",
-      "link": "https://www.credaily.com/briefs/class-b-rents-fell-10-where-new-luxury-supply-was-heaviest/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.48",
-      "chg": "-0.10%",
+      "price": "61.34",
+      "chg": "-0.24%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "98.08",
-      "chg": "+0.04%",
-      "dir": 1
+      "price": "97.81",
+      "chg": "-0.27%",
+      "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "64.28",
-      "chg": "+0.67%",
-      "dir": 1
+      "price": "63.92",
+      "chg": "-0.56%",
+      "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "133.21",
-      "chg": "+0.13%",
-      "dir": 1
+      "price": "132.50",
+      "chg": "-0.54%",
+      "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "68.47",
-      "chg": "-0.36%",
+      "price": "68.38",
+      "chg": "-0.13%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "224.09",
-      "chg": "+0.21%",
-      "dir": 1
+      "price": "224.02",
+      "chg": "-0.03%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
