@@ -3,36 +3,36 @@
     "date_line": "Tuesday · Dec 29, 2026",
     "as_of": "Auto-compiled from public sources · Dec 29, 2026",
     "compiled": "Compiled Dec 29, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-29T16:39:14Z"
+    "generated_utc": "2026-12-29T20:58:02Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,395.99",
-      "ch": "-0.31%",
+      "vl": "7,394.52",
+      "ch": "-0.33%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "25,019",
-      "ch": "-0.28%",
+      "vl": "24,934",
+      "ch": "-0.62%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,417",
-      "ch": "-0.13%",
+      "vl": "50,466",
+      "ch": "-0.03%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.62",
-      "ch": "+1.23%",
+      "vl": "15.51",
+      "ch": "+0.52%",
       "dir": 1
     },
     {
       "nm": "10Y UST",
-      "vl": "5.04%",
+      "vl": "5.07%",
       "ch": "",
       "dir": 0
     },
@@ -44,7 +44,7 @@
     },
     {
       "nm": "30Y UST",
-      "vl": "5.44%",
+      "vl": "5.46%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.31%",
-    "standfirst": "At the last close: S&P 500 7,395.99 (-0.31%); Nasdaq 25,019 (-0.28%); Dow 50,417 (-0.13%). VIX 15.62 (+1.23%).",
+    "headline": "The S&P 500 edged lower 0.33%",
+    "standfirst": "At the last close: S&P 500 7,394.52 (-0.33%); Nasdaq 24,934 (-0.62%); Dow 50,466 (-0.03%). VIX 15.51 (+0.52%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "0 of 6 names on the watchlist closed higher.",
-      "SPG led at -0.11%; BXP lagged at -0.78%."
+      "1 of 6 names on the watchlist closed higher.",
+      "SPG led at +0.39%; BXP lagged at -1.17%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 11:39 AM ET, Dec 29"
+    "quote_note": "Quotes ~15-min delayed · as of 3:57 PM ET, Dec 29"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,395.99",
+      "val": "7,394.52",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.31%",
+        "txt": "0.33%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">7,406.85</span> · <span class=\"up mono\">+7.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "25,019",
+      "val": "24,934",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.28%",
+        "txt": "0.62%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">25,057</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,417",
+      "val": "50,466",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.13%",
+        "txt": "0.03%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,456</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.62",
+      "val": "15.51",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.23%",
+        "txt": "0.52%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">15.55</span>"
@@ -286,11 +286,11 @@
   ],
   "credit": {
     "headline": "Investment-grade OAS at 1.21%, high-yield at 3.52%",
-    "standfirst": "The high-yield premium over investment grade is 2.31 percentage points. The 2s10s Treasury spread is +19 bps.",
+    "standfirst": "The high-yield premium over investment grade is 2.31 percentage points. The 2s10s Treasury spread is +22 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +19 bps; 3m10y +54 bps; 5s30s +57 bps; 10s30s +40 bps."
+      "Across the curve: 2s10s +22 bps; 3m10y +60 bps; 5s30s +57 bps; 10s30s +39 bps."
     ]
   },
   "credit_tiles": [
@@ -385,9 +385,9 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.04%, overnight SOFR at 4.22%",
-    "standfirst": "An illustrative agency coupon prices at 6.39–6.69%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Dec 28, 2026",
+    "headline": "The 10-year at 5.07%, overnight SOFR at 4.22%",
+    "standfirst": "An illustrative agency coupon prices at 6.42–6.72%. The Freddie Mac 30-year survey rate is 7.21%.",
+    "curve_date": "Dec 29, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,10 +398,10 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "5.04",
+      "val": "5.07",
       "unit": "%",
       "tone": "",
-      "note": "2s10s curve spread: <span class=\"mono\">+19 bps</span>"
+      "note": "2s10s curve spread: <span class=\"mono\">+22 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Joyland Management Buys Religious Building at 228 West 29th Street for $23M",
+      "title": "MetLife Sells Downtown D.C. Office Building to Capstone for $136M",
       "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/joyland-management-buys-228-west-29th-street/"
+      "link": "https://commercialobserver.com/2026/12/metlife-dc-office-capstone/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Benefit Street Partners Closes $47M Acquisition Loan for S.C. Apartments Purchase",
+      "title": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
       "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/benefit-street-partners-south-carolina-apartments-2/"
+      "link": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/"
     },
     {
       "source": "Commercial Observer",
-      "title": "New York Life Originates $86M Refi for N.J. Luxury Apartment Complex",
+      "title": "Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail",
       "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/new-york-life-originates-86m-refi-sheffield-englewood/"
+      "link": "https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/"
     },
     {
       "source": "Commercial Observer",
-      "title": "BayernLB Originates $125M Refi for Upper Manhattan Luxury Resi Building",
+      "title": "Adam Gallistel Out as CBRE Investment Management Co-CEO After 21 Months",
       "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/bayernlb-originates-125m-refi-220-east-72-street/"
+      "link": "https://commercialobserver.com/2026/12/adam-gallistel-cbre-investment-management-departure/"
     },
     {
       "source": "Commercial Observer",
-      "title": "For Real Estate Tech in 2027, AI and Robotics Are All Anyone Can Talk About",
+      "title": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
       "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/real-estate-tech-2027-ai-robotics-forecast/"
+      "link": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/"
     },
     {
-      "source": "CRE Daily",
-      "title": "NYC Rent Growth Hits 4.5% as Manhattan Pulls Further Ahead",
+      "source": "Commercial Observer",
+      "title": "Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project",
       "when": "Dec 29",
-      "link": "https://www.credaily.com/newsletters/new-york/issue/nyc-rent-growth-hits-4-5-as-manhattan-pulls-further-ahead/"
+      "link": "https://commercialobserver.com/2026/12/madison-realty-capital-university-of-miami-student-housing/"
     }
   ],
   "cre_fund_tiles": [
@@ -511,17 +511,17 @@
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.39–6.69",
+      "val": "6.42–6.72",
       "unit": "%",
       "tone": "",
-      "note": "10Y (5.04%) + 135–165 bp agency spread"
+      "note": "10Y (5.07%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
-    "2s10s": "+19",
-    "3m10y": "+54",
+    "2s10s": "+22",
+    "3m10y": "+60",
     "5s30s": "+57",
-    "10s30s": "+40"
+    "10s30s": "+39"
   },
   "cre_market": {
     "as_of": "As of Aug 2026 · manually maintained from CBRE, CoStar & Trepp releases"
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.14",
-      "chg": "-0.55%",
+      "price": "61.16",
+      "chg": "-0.51%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "97.49",
-      "chg": "-0.60%",
+      "price": "97.44",
+      "chg": "-0.65%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.78",
-      "chg": "-0.78%",
+      "price": "63.52",
+      "chg": "-1.17%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "132.34",
-      "chg": "-0.66%",
+      "price": "131.73",
+      "chg": "-1.11%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "68.10",
-      "chg": "-0.54%",
+      "price": "68.05",
+      "chg": "-0.62%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "223.84",
-      "chg": "-0.11%",
-      "dir": -1
+      "price": "224.96",
+      "chg": "+0.39%",
+      "dir": 1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
@@ -651,21 +651,21 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.36,
+      "y": 4.34,
       "axis": true,
       "mark": true
     },
     {
       "t": "3M",
       "x": 0.25,
-      "y": 4.5,
+      "y": 4.47,
       "axis": false,
       "mark": false
     },
     {
       "t": "6M",
       "x": 0.5,
-      "y": 4.64,
+      "y": 4.63,
       "axis": false,
       "mark": false
     },
@@ -686,49 +686,49 @@
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.85,
+      "y": 4.86,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.87,
+      "y": 4.89,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.94,
+      "y": 4.97,
       "axis": false,
       "mark": false
     },
     {
       "t": "10Y",
       "x": 10,
-      "y": 5.04,
+      "y": 5.07,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.47,
+      "y": 5.49,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.44,
+      "y": 5.46,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.54
+    "new": 6.57
   },
   "orig": {
     "y2025": 633.7,
