@@ -3,31 +3,31 @@
     "date_line": "Wednesday · Dec 30, 2026",
     "as_of": "Auto-compiled from public sources · Dec 30, 2026",
     "compiled": "Compiled Dec 30, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-30T14:50:27Z"
+    "generated_utc": "2026-12-30T16:18:55Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,397.73",
-      "ch": "+0.06%",
-      "dir": 1
+      "vl": "7,356.76",
+      "ch": "-0.50%",
+      "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,987",
-      "ch": "+0.20%",
-      "dir": 1
+      "vl": "24,793",
+      "ch": "-0.57%",
+      "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,418",
-      "ch": "-0.08%",
+      "vl": "50,169",
+      "ch": "-0.57%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.75",
-      "ch": "+1.29%",
+      "vl": "15.94",
+      "ch": "+2.51%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 was little changed",
-    "standfirst": "At the last close: S&P 500 7,397.73 (+0.06%); Nasdaq 24,987 (+0.20%); Dow 50,418 (-0.08%). VIX 15.75 (+1.29%).",
+    "headline": "The S&P 500 fell 0.50%",
+    "standfirst": "At the last close: S&P 500 7,356.76 (-0.50%); Nasdaq 24,793 (-0.57%); Dow 50,169 (-0.57%). VIX 15.94 (+2.51%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "SPG led at -0.08%; KRE lagged at -0.83%."
+      "PLD led at -0.45%; KRE lagged at -1.49%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 30"
+    "quote_note": "Quotes ~15-min delayed · as of 11:18 AM ET, Dec 30"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,397.73",
-      "tone": "pos",
+      "val": "7,356.76",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "0.06%",
+        "dir": -1,
+        "txt": "0.50%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+7.3%</span> YoY"
+      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+6.7%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,987",
-      "tone": "pos",
+      "val": "24,793",
+      "tone": "neg",
       "delta": {
-        "dir": 1,
-        "txt": "0.20%",
+        "dir": -1,
+        "txt": "0.57%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,973</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,418",
+      "val": "50,169",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.08%",
+        "txt": "0.57%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,449</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.75",
+      "val": "15.94",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "1.29%",
+        "txt": "2.51%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">15.78</span>"
@@ -432,40 +432,40 @@
   ],
   "cre_headlines": [
     {
+      "source": "CRE Daily",
+      "title": "NYC Basement Apartments Near a Legal Path as Storms Hit",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/briefs/nyc-basement-apartments-near-a-legal-path-as-storms-hit/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "NYCHA Redevelopment in Chelsea Lands $18M From the State",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/briefs/nycha-redevelopment-in-chelsea-lands-18m-from-the-state/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "Times Square Hotels Hit Record Rates Ahead of New Year’s Eve",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/briefs/times-square-hotels-hit-record-rates-ahead-of-new-years-eve/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "Bushwick Warehouse Sells for $225M to TF Cornerstone",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/briefs/bushwick-warehouse-sells-for-225m-to-tf-cornerstone/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "Manhattan Office Leases: New Towers Take 2026’s Top Three",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/briefs/manhattan-office-leases-new-towers-take-2026s-top-three/"
+    },
+    {
       "source": "Commercial Observer",
       "title": "Inside WeWork’s Cautious Reemergence",
       "when": "Dec 30",
       "link": "https://commercialobserver.com/2026/12/wework-reemergence-peter-greenspan-luke-robinson/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Seven DFW Suburbs Are Quietly Rewriting Texas’s New Apartment Law",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/newsletters/texas/issue/seven-dfw-suburbs-are-quietly-rewriting-texass-new-apartment-law/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Office Led the Biggest Loan Comeback of 2026",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/newsletters/national/issue/office-led-the-biggest-loan-comeback-of-2026/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Bank OZK Provides $93M Loan for Boca Raton Rental",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "MetLife Sells Downtown D.C. Office Building to Capstone for $136M",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/metlife-dc-office-capstone/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.67",
-      "chg": "-0.83%",
+      "price": "60.27",
+      "chg": "-1.49%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "97.17",
-      "chg": "-0.28%",
+      "price": "96.67",
+      "chg": "-0.79%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.23",
-      "chg": "-0.54%",
+      "price": "62.73",
+      "chg": "-1.32%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.49",
-      "chg": "-0.11%",
+      "price": "131.04",
+      "chg": "-0.45%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.79",
-      "chg": "-0.43%",
+      "price": "67.34",
+      "chg": "-1.09%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "224.94",
-      "chg": "-0.08%",
+      "price": "223.40",
+      "chg": "-0.77%",
       "dir": -1
     }
   ],
