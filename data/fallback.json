@@ -3,31 +3,31 @@
     "date_line": "Wednesday · Dec 30, 2026",
     "as_of": "Auto-compiled from public sources · Dec 30, 2026",
     "compiled": "Compiled Dec 30, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-30T16:18:55Z"
+    "generated_utc": "2026-12-30T20:27:03Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,356.76",
-      "ch": "-0.50%",
+      "vl": "7,323.29",
+      "ch": "-0.95%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,793",
-      "ch": "-0.57%",
+      "vl": "24,681",
+      "ch": "-1.02%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "50,169",
-      "ch": "-0.57%",
+      "vl": "49,958",
+      "ch": "-0.99%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.94",
-      "ch": "+2.51%",
+      "vl": "17.27",
+      "ch": "+11.06%",
       "dir": 1
     },
     {
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.50%",
-    "standfirst": "At the last close: S&P 500 7,356.76 (-0.50%); Nasdaq 24,793 (-0.57%); Dow 50,169 (-0.57%). VIX 15.94 (+2.51%).",
+    "headline": "The S&P 500 fell 0.95%",
+    "standfirst": "At the last close: S&P 500 7,323.29 (-0.95%); Nasdaq 24,681 (-1.02%); Dow 49,958 (-0.99%). VIX 17.27 (+11.06%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "PLD led at -0.45%; KRE lagged at -1.49%."
+      "SPG led at -1.01%; BXP lagged at -1.79%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 11:18 AM ET, Dec 30"
+    "quote_note": "Quotes ~15-min delayed · as of 3:26 PM ET, Dec 30"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,356.76",
+      "val": "7,323.29",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.50%",
+        "txt": "0.95%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+6.7%</span> YoY"
+      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+6.2%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,793",
+      "val": "24,681",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.57%",
+        "txt": "1.02%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,973</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "50,169",
+      "val": "49,958",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.57%",
+        "txt": "0.99%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">50,449</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "15.94",
+      "val": "17.27",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "2.51%",
+        "txt": "11.06%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">15.78</span>"
@@ -254,7 +254,7 @@
   "energy_tiles": [
     {
       "lbl": "Brent Crude",
-      "val": "$93.05",
+      "val": "$88.09",
       "unit": "",
       "tone": "",
       "note": "Global benchmark — the swing factor in headline inflation",
@@ -266,13 +266,13 @@
     },
     {
       "lbl": "WTI Crude",
-      "val": "$86.64",
+      "val": "$80.90",
       "unit": "",
       "tone": "",
       "note": "U.S. benchmark",
       "delta": {
-        "dir": 1,
-        "txt": "+2.17",
+        "dir": -1,
+        "txt": "-1.52",
         "note": "d/d"
       }
     },
@@ -336,6 +336,22 @@
   },
   "headlines": [
     {
+      "when": "Dec 30",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+    },
+    {
+      "when": "Dec 30",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
       "when": "Dec 29",
       "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
       "blurb": "",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
-    },
-    {
-      "when": "Dec 27",
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
-    },
-    {
-      "when": "Dec 24",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
     }
   ],
   "cre": {
@@ -432,40 +432,40 @@
   ],
   "cre_headlines": [
     {
-      "source": "CRE Daily",
-      "title": "NYC Basement Apartments Near a Legal Path as Storms Hit",
+      "source": "Commercial Observer",
+      "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
       "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/nyc-basement-apartments-near-a-legal-path-as-storms-hit/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "NYCHA Redevelopment in Chelsea Lands $18M From the State",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/nycha-redevelopment-in-chelsea-lands-18m-from-the-state/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Times Square Hotels Hit Record Rates Ahead of New Year’s Eve",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/times-square-hotels-hit-record-rates-ahead-of-new-years-eve/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Bushwick Warehouse Sells for $225M to TF Cornerstone",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/bushwick-warehouse-sells-for-225m-to-tf-cornerstone/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Manhattan Office Leases: New Towers Take 2026’s Top Three",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/manhattan-office-leases-new-towers-take-2026s-top-three/"
+      "link": "https://commercialobserver.com/2026/12/dc-real-capital-office-american-realty-1130-connecticut/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Inside WeWork’s Cautious Reemergence",
+      "title": "Terreno Realty Buys Bronx Recycling Facility for $35.9M",
       "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/wework-reemergence-peter-greenspan-luke-robinson/"
+      "link": "https://commercialobserver.com/2026/12/terreno-realty-acquires-bronx-900-east-138th-street/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Russell Galbut and Oak Row Propose 36-Story Tower in Miami Beach Via Live Local",
+      "when": "Dec 30",
+      "link": "https://commercialobserver.com/2026/12/russell-galbut-oak-row-equities-mondrian-south-beach-miami-gfo/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Integritas Capital Lends $30M on Chinatown Office-to-Resi Conversion",
+      "when": "Dec 30",
+      "link": "https://commercialobserver.com/2026/12/integritas-capital-office-to-resi-conversion-chinatown-manhattan/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan",
+      "when": "Dec 30",
+      "link": "https://commercialobserver.com/2026/12/everbank-st-petersburg-florida-hotel/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "IBX Brooklyn-Queens Train Could Mean Eminent Domain Seizure of 12 Buildings",
+      "when": "Dec 30",
+      "link": "https://commercialobserver.com/2026/12/ibx-mta-draft-environment-impact-statement/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.27",
-      "chg": "-1.49%",
+      "price": "60.22",
+      "chg": "-1.57%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.67",
-      "chg": "-0.79%",
+      "price": "96.23",
+      "chg": "-1.24%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.73",
-      "chg": "-1.32%",
+      "price": "62.43",
+      "chg": "-1.79%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.04",
-      "chg": "-0.45%",
+      "price": "130.01",
+      "chg": "-1.24%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.34",
-      "chg": "-1.09%",
+      "price": "67.08",
+      "chg": "-1.46%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "223.40",
-      "chg": "-0.77%",
+      "price": "222.85",
+      "chg": "-1.01%",
       "dir": -1
     }
   ],
