@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Tuesday · Dec 29, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 29, 2026",
-    "compiled": "Compiled Dec 29, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-30T03:34:52Z"
+    "date_line": "Wednesday · Dec 30, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 30, 2026",
+    "compiled": "Compiled Dec 30, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-30T14:50:27Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,393.40",
-      "ch": "-0.34%",
-      "dir": -1
+      "vl": "7,397.73",
+      "ch": "+0.06%",
+      "dir": 1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,936",
-      "ch": "-0.61%",
-      "dir": -1
+      "vl": "24,987",
+      "ch": "+0.20%",
+      "dir": 1
     },
     {
       "nm": "Dow",
-      "vl": "50,456",
-      "ch": "-0.05%",
+      "vl": "50,418",
+      "ch": "-0.08%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "15.55",
-      "ch": "+0.78%",
+      "vl": "15.75",
+      "ch": "+1.29%",
       "dir": 1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.22%",
+      "vl": "4.21%",
       "ch": "",
       "dir": 0
     },
@@ -104,19 +104,19 @@
     },
     {
       "nm": "HY OAS",
-      "vl": "3.52%",
+      "vl": "3.51%",
       "ch": "",
       "dir": 0
     }
   ],
   "markets": {
-    "headline": "The S&P 500 edged lower 0.34%",
-    "standfirst": "At the last close: S&P 500 7,393.40 (-0.34%); Nasdaq 24,936 (-0.61%); Dow 50,456 (-0.05%). VIX 15.55 (+0.78%).",
+    "headline": "The S&P 500 was little changed",
+    "standfirst": "At the last close: S&P 500 7,397.73 (+0.06%); Nasdaq 24,987 (+0.20%); Dow 50,418 (-0.08%). VIX 15.75 (+1.29%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
-      "1 of 6 names on the watchlist closed higher.",
-      "SPG led at +0.46%; PLD lagged at -1.18%."
+      "0 of 6 names on the watchlist closed higher.",
+      "SPG led at -0.08%; KRE lagged at -0.83%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 29"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 30"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,393.40",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.34%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">7,406.85</span> · <span class=\"up mono\">+7.2%</span> YoY"
-    },
-    {
-      "lbl": "Nasdaq Composite",
-      "val": "24,936",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.61%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">25,057</span>"
-    },
-    {
-      "lbl": "Dow Jones",
-      "val": "50,456",
-      "tone": "neg",
-      "delta": {
-        "dir": -1,
-        "txt": "0.05%",
-        "note": "vs prior close"
-      },
-      "note": "Open <span class=\"mono\">50,456</span>"
-    },
-    {
-      "lbl": "VIX · Volatility",
-      "val": "15.55",
+      "val": "7,397.73",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "0.78%",
+        "txt": "0.06%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">15.55</span>"
+      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+7.3%</span> YoY"
+    },
+    {
+      "lbl": "Nasdaq Composite",
+      "val": "24,987",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "0.20%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">24,973</span>"
+    },
+    {
+      "lbl": "Dow Jones",
+      "val": "50,418",
+      "tone": "neg",
+      "delta": {
+        "dir": -1,
+        "txt": "0.08%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">50,449</span>"
+    },
+    {
+      "lbl": "VIX · Volatility",
+      "val": "15.75",
+      "tone": "pos",
+      "delta": {
+        "dir": 1,
+        "txt": "1.29%",
+        "note": "vs prior close"
+      },
+      "note": "Open <span class=\"mono\">15.78</span>"
     }
   ],
   "economy": {
@@ -285,8 +285,8 @@
     }
   ],
   "credit": {
-    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.52%",
-    "standfirst": "The high-yield premium over investment grade is 2.31 percentage points. The 2s10s Treasury spread is +22 bps.",
+    "headline": "Investment-grade OAS at 1.21%, high-yield at 3.51%",
+    "standfirst": "The high-yield premium over investment grade is 2.30 percentage points. The 2s10s Treasury spread is +22 bps.",
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
@@ -308,7 +308,7 @@
     },
     {
       "lbl": "High-Yield OAS",
-      "val": "3.52",
+      "val": "3.51",
       "unit": "%",
       "tone": "",
       "note": "Below-investment-grade spread — the risk-appetite gauge",
@@ -320,7 +320,7 @@
     },
     {
       "lbl": "HY − IG Premium",
-      "val": "2.31",
+      "val": "2.30",
       "unit": "pp",
       "tone": "",
       "note": "Extra spread demanded for junk over BBB credit"
@@ -328,7 +328,7 @@
   ],
   "credit_chart": {
     "ig": 1.21,
-    "hy": 3.52
+    "hy": 3.51
   },
   "news": {
     "headline": "Latest headlines",
@@ -385,7 +385,7 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.07%, overnight SOFR at 4.22%",
+    "headline": "The 10-year at 5.07%, overnight SOFR at 4.21%",
     "standfirst": "An illustrative agency coupon prices at 6.42–6.72%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Dec 29, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.22",
+      "val": "4.21",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,6 +433,24 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Inside WeWork’s Cautious Reemergence",
+      "when": "Dec 30",
+      "link": "https://commercialobserver.com/2026/12/wework-reemergence-peter-greenspan-luke-robinson/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "Seven DFW Suburbs Are Quietly Rewriting Texas’s New Apartment Law",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/newsletters/texas/issue/seven-dfw-suburbs-are-quietly-rewriting-texass-new-apartment-law/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "Office Led the Biggest Loan Comeback of 2026",
+      "when": "Dec 30",
+      "link": "https://www.credaily.com/newsletters/national/issue/office-led-the-biggest-loan-comeback-of-2026/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Bank OZK Provides $93M Loan for Boca Raton Rental",
       "when": "Dec 29",
       "link": "https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/"
@@ -448,24 +466,6 @@
       "title": "Mosaic Industrial Buys Orange County Business Park From Koll for $55M",
       "when": "Dec 29",
       "link": "https://commercialobserver.com/2026/12/mosaic-industrial-california-koll/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Adam Gallistel Out as CBRE Investment Management Co-CEO After 21 Months",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/adam-gallistel-cbre-investment-management-departure/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Creative Firm Rethink Takes 12K SF at GFP’s 80 Eighth Avenue",
-      "when": "Dec 29",
-      "link": "https://commercialobserver.com/2026/12/rethink-lease-gfp-80-eighth-avenue/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,44 +606,44 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "61.18",
-      "chg": "-0.49%",
+      "price": "60.67",
+      "chg": "-0.83%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "97.44",
-      "chg": "-0.65%",
+      "price": "97.17",
+      "chg": "-0.28%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "63.57",
-      "chg": "-1.10%",
+      "price": "63.23",
+      "chg": "-0.54%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "131.64",
-      "chg": "-1.18%",
+      "price": "131.49",
+      "chg": "-0.11%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "68.08",
-      "chg": "-0.57%",
+      "price": "67.79",
+      "chg": "-0.43%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "225.13",
-      "chg": "+0.46%",
-      "dir": 1
+      "price": "224.94",
+      "chg": "-0.08%",
+      "dir": -1
     }
   ],
   "watchlist_note": "Prices ~15-min delayed (Yahoo Finance) · change vs. prior close.",
