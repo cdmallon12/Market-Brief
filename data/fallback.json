@@ -1,33 +1,33 @@
 {
   "meta": {
-    "date_line": "Wednesday · Dec 30, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 30, 2026",
-    "compiled": "Compiled Dec 30, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-31T03:45:20Z"
+    "date_line": "Thursday · Dec 31, 2026",
+    "as_of": "Auto-compiled from public sources · Dec 31, 2026",
+    "compiled": "Compiled Dec 31, 2026 · The Standpoint Brief",
+    "generated_utc": "2026-12-31T14:50:27Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,331.44",
-      "ch": "-0.84%",
+      "vl": "7,288.17",
+      "ch": "-0.59%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,730",
-      "ch": "-0.83%",
+      "vl": "24,554",
+      "ch": "-0.71%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,963",
-      "ch": "-0.98%",
+      "vl": "49,652",
+      "ch": "-0.62%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "16.82",
-      "ch": "+8.17%",
+      "vl": "17.90",
+      "ch": "+6.42%",
       "dir": 1
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "nm": "SOFR",
-      "vl": "4.21%",
+      "vl": "4.20%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 0.84%",
-    "standfirst": "At the last close: S&P 500 7,331.44 (-0.84%); Nasdaq 24,730 (-0.83%); Dow 49,963 (-0.98%). VIX 16.82 (+8.17%).",
+    "headline": "The S&P 500 fell 0.59%",
+    "standfirst": "At the last close: S&P 500 7,288.17 (-0.59%); Nasdaq 24,554 (-0.71%); Dow 49,652 (-0.62%). VIX 17.90 (+6.42%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "VNQ led at -1.38%; KRE lagged at -1.77%."
+      "VMRK led at -0.46%; BXP lagged at -2.42%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,52 +147,52 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 30"
+    "quote_note": "Quotes ~15-min delayed · as of 9:50 AM ET, Dec 31"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,331.44",
+      "val": "7,288.17",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.84%",
+        "txt": "0.59%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,397.32</span> · <span class=\"up mono\">+7.1%</span> YoY"
+      "note": "Open <span class=\"mono\">7,314.37</span> · <span class=\"up mono\">+6.5%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,730",
+      "val": "24,554",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.83%",
+        "txt": "0.71%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,973</span>"
+      "note": "Open <span class=\"mono\">24,692</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,963",
+      "val": "49,652",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "0.98%",
+        "txt": "0.62%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">50,449</span>"
+      "note": "Open <span class=\"mono\">49,844</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "16.82",
+      "val": "17.90",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "8.17%",
+        "txt": "6.42%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">15.78</span>"
+      "note": "Open <span class=\"mono\">17.62</span>"
     }
   ],
   "economy": {
@@ -385,7 +385,7 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.06%, overnight SOFR at 4.21%",
+    "headline": "The 10-year at 5.06%, overnight SOFR at 4.20%",
     "standfirst": "An illustrative agency coupon prices at 6.41–6.71%. The Freddie Mac 30-year survey rate is 7.21%.",
     "curve_date": "Dec 30, 2026",
     "card_title": "Credit conditions",
@@ -412,7 +412,7 @@
     },
     {
       "lbl": "SOFR · Overnight",
-      "val": "4.21",
+      "val": "4.20",
       "unit": "%",
       "tone": "",
       "note": "The benchmark under most floating CRE debt"
@@ -433,39 +433,39 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
-      "title": "Cole Haan Returning to SoHo With 584 Broadway Lease",
-      "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/cole-haan-584-broadway-lease/"
+      "title": "Haven’t Made Resolutions for `27? Let Us Suggest a Few.",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/commercial-real-estate-resolutions-2027/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Commercial Real Estate in 2027: It’s Going to Be Busy",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/commercial-real-estate-2027-deals-distress-financing/"
     },
     {
       "source": "CRE Daily",
-      "title": "Realmo Launches Property Search Pages for All 50 States",
-      "when": "Dec 30",
-      "link": "https://www.credaily.com/briefs/realmo-launches-property-search-pages-for-all-50-states/"
+      "title": "Manhattan’s Three Biggest Office Leases of 2026 All Went to Unbuilt Towers",
+      "when": "Dec 31",
+      "link": "https://www.credaily.com/newsletters/new-york/issue/manhattans-three-biggest-office-leases-of-2026-all-went-to-unbuilt-towers/"
+    },
+    {
+      "source": "CRE Daily",
+      "title": "The Biggest CRE Stories of 2026",
+      "when": "Dec 31",
+      "link": "https://www.credaily.com/newsletters/national/issue/the-biggest-cre-stories-of-2026/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Real Capital Solutions Buys D.C. Office Tower for Nearly 70% Discount",
-      "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/dc-real-capital-office-american-realty-1130-connecticut/"
+      "title": "Lea Lasry of Glass Architecture: 5 Questions",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/lea-lasry-glass-architecture-5-questions/"
     },
     {
       "source": "Commercial Observer",
-      "title": "Terreno Realty Buys Bronx Recycling Facility for $35.9M",
-      "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/terreno-realty-acquires-bronx-900-east-138th-street/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Russell Galbut and Oak Row Propose 36-Story Tower in Miami Beach Via Live Local",
-      "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/russell-galbut-oak-row-equities-mondrian-south-beach-miami-gfo/"
-    },
-    {
-      "source": "Commercial Observer",
-      "title": "Integritas Capital Lends $30M on Chinatown Office-to-Resi Conversion",
-      "when": "Dec 30",
-      "link": "https://commercialobserver.com/2026/12/integritas-capital-office-to-resi-conversion-chinatown-manhattan/"
+      "title": "Meridian Retail Leasing’s Team Aziz Closes 216 Leases From Canal St. to Cypress Hills",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/meridian-retail-leasings-team-aziz-closes-216-leases-from-canal-st-to-cypress-hills/"
     }
   ],
   "cre_fund_tiles": [
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "60.10",
-      "chg": "-1.77%",
+      "price": "59.63",
+      "chg": "-0.77%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "96.10",
-      "chg": "-1.38%",
+      "price": "95.50",
+      "chg": "-0.62%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "62.58",
-      "chg": "-1.56%",
+      "price": "61.06",
+      "chg": "-2.42%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "129.58",
-      "chg": "-1.56%",
+      "price": "128.66",
+      "chg": "-0.71%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "67.02",
-      "chg": "-1.56%",
+      "price": "66.72",
+      "chg": "-0.46%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "221.99",
-      "chg": "-1.39%",
+      "price": "220.41",
+      "chg": "-0.71%",
       "dir": -1
     }
   ],
