@@ -3,7 +3,7 @@
     "date_line": "Wednesday · Dec 30, 2026",
     "as_of": "Auto-compiled from public sources · Dec 30, 2026",
     "compiled": "Compiled Dec 30, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-30T22:49:52Z"
+    "generated_utc": "2026-12-31T03:45:20Z"
   },
   "ticker": [
     {
@@ -337,6 +337,22 @@
   "headlines": [
     {
       "when": "Dec 30",
+      "title": "China's factory activity contracts for a third straight month",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "when": "Dec 30",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "blurb": "",
+      "kind": "",
+      "tag": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+    },
+    {
+      "when": "Dec 30",
       "title": "Prediction market traders are split on rate outlook for 2027",
       "blurb": "",
       "kind": "",
@@ -366,22 +382,6 @@
       "kind": "",
       "tag": "CNBC Finance",
       "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
-    },
-    {
-      "when": "Dec 28",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Finance",
-      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-    },
-    {
-      "when": "Dec 27",
-      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "blurb": "",
-      "kind": "",
-      "tag": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
     }
   ],
   "cre": {
