@@ -3,48 +3,48 @@
     "date_line": "Thursday · Dec 31, 2026",
     "as_of": "Auto-compiled from public sources · Dec 31, 2026",
     "compiled": "Compiled Dec 31, 2026 · The Standpoint Brief",
-    "generated_utc": "2026-12-31T16:33:56Z"
+    "generated_utc": "2026-12-31T20:42:02Z"
   },
   "ticker": [
     {
       "nm": "S&P 500",
-      "vl": "7,247.12",
-      "ch": "-1.15%",
+      "vl": "7,259.77",
+      "ch": "-0.98%",
       "dir": -1
     },
     {
       "nm": "Nasdaq",
-      "vl": "24,389",
-      "ch": "-1.38%",
+      "vl": "24,466",
+      "ch": "-1.07%",
       "dir": -1
     },
     {
       "nm": "Dow",
-      "vl": "49,431",
-      "ch": "-1.06%",
+      "vl": "49,491",
+      "ch": "-0.94%",
       "dir": -1
     },
     {
       "nm": "VIX",
-      "vl": "18.68",
-      "ch": "+11.06%",
+      "vl": "17.85",
+      "ch": "+6.12%",
       "dir": 1
     },
     {
       "nm": "10Y UST",
-      "vl": "5.06%",
+      "vl": "5.21%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "2Y UST",
-      "vl": "4.83%",
+      "vl": "4.98%",
       "ch": "",
       "dir": 0
     },
     {
       "nm": "30Y UST",
-      "vl": "5.47%",
+      "vl": "5.59%",
       "ch": "",
       "dir": 0
     },
@@ -110,13 +110,13 @@
     }
   ],
   "markets": {
-    "headline": "The S&P 500 fell 1.15%",
-    "standfirst": "At the last close: S&P 500 7,247.12 (-1.15%); Nasdaq 24,389 (-1.38%); Dow 49,431 (-1.06%). VIX 18.68 (+11.06%).",
+    "headline": "The S&P 500 fell 0.98%",
+    "standfirst": "At the last close: S&P 500 7,259.77 (-0.98%); Nasdaq 24,466 (-1.07%); Dow 49,491 (-0.94%). VIX 17.85 (+6.12%).",
     "card1_title": "Breadth across the watchlist",
     "card1_sub": "Real-estate proxies, latest close",
     "card1_body": [
       "0 of 6 names on the watchlist closed higher.",
-      "KRE led at -0.67%; BXP lagged at -2.17%."
+      "KRE led at -0.36%; BXP lagged at -2.84%."
     ],
     "card2_title": "Coming up",
     "card2_sub": "Next scheduled economic releases (ET)",
@@ -147,49 +147,49 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 11:33 AM ET, Dec 31"
+    "quote_note": "Quotes ~15-min delayed · as of 3:41 PM ET, Dec 31"
   },
   "markets_tiles": [
     {
       "lbl": "S&P 500",
-      "val": "7,247.12",
+      "val": "7,259.77",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.15%",
+        "txt": "0.98%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,314.37</span> · <span class=\"up mono\">+5.9%</span> YoY"
+      "note": "Open <span class=\"mono\">7,314.37</span> · <span class=\"up mono\">+6.1%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
-      "val": "24,389",
+      "val": "24,466",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.38%",
+        "txt": "1.07%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">24,692</span>"
     },
     {
       "lbl": "Dow Jones",
-      "val": "49,431",
+      "val": "49,491",
       "tone": "neg",
       "delta": {
         "dir": -1,
-        "txt": "1.06%",
+        "txt": "0.94%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">49,844</span>"
     },
     {
       "lbl": "VIX · Volatility",
-      "val": "18.68",
+      "val": "17.85",
       "tone": "pos",
       "delta": {
         "dir": 1,
-        "txt": "11.06%",
+        "txt": "6.12%",
         "note": "vs prior close"
       },
       "note": "Open <span class=\"mono\">17.62</span>"
@@ -290,7 +290,7 @@
     "card_title": "Curve spreads",
     "card_sub": "Current levels, basis points",
     "card_body": [
-      "Across the curve: 2s10s +23 bps; 3m10y +60 bps; 5s30s +60 bps; 10s30s +41 bps."
+      "Across the curve: 2s10s +23 bps; 3m10y +75 bps; 5s30s +55 bps; 10s30s +38 bps."
     ]
   },
   "credit_tiles": [
@@ -385,9 +385,9 @@
     }
   ],
   "cre": {
-    "headline": "The 10-year at 5.06%, overnight SOFR at 4.20%",
-    "standfirst": "An illustrative agency coupon prices at 6.41–6.71%. The Freddie Mac 30-year survey rate is 7.21%.",
-    "curve_date": "Dec 30, 2026",
+    "headline": "The 10-year at 5.21%, overnight SOFR at 4.20%",
+    "standfirst": "An illustrative agency coupon prices at 6.56–6.86%. The Freddie Mac 30-year survey rate is 7.25%.",
+    "curve_date": "Dec 31, 2026",
     "card_title": "Credit conditions",
     "card_sub": "Bank CRE lending, most recent survey",
     "card_body": [
@@ -398,14 +398,14 @@
   "cre_tiles": [
     {
       "lbl": "10-Yr Treasury",
-      "val": "5.06",
+      "val": "5.21",
       "unit": "%",
       "tone": "",
       "note": "2s10s curve spread: <span class=\"mono\">+23 bps</span>"
     },
     {
       "lbl": "2-Yr Treasury",
-      "val": "4.83",
+      "val": "4.98",
       "unit": "%",
       "tone": "",
       "note": "Policy-sensitive short-end benchmark"
@@ -432,6 +432,30 @@
   ],
   "cre_headlines": [
     {
+      "source": "Commercial Observer",
+      "title": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Gindi Capital Partnership Picks Up Knickerbocker Hotel Retail for $109M",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/gindi-capital-buys-1466-broadway-retail/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Institutional Office Investors Are Waiting for This Before They Return in Force",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/institutional-office-investors-2027/"
+    },
+    {
+      "source": "Commercial Observer",
+      "title": "Nomura Refis Ocean Drive Hotel in Miami Beach With $53M",
+      "when": "Dec 31",
+      "link": "https://commercialobserver.com/2026/12/nomura-ocean-drive-south-beach-balfour-hotel/"
+    },
+    {
       "source": "CRE Daily",
       "title": "CRE Recovery Faces a 2027 Test as Rates Climb Again",
       "when": "Dec 31",
@@ -442,30 +466,6 @@
       "title": "Luxury Housing Market Breaks Records as U.S. Sales Sink",
       "when": "Dec 31",
       "link": "https://www.credaily.com/briefs/luxury-housing-market-breaks-records-as-u-s-sales-sink/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Net Lease Retail Sets a Deal Record as Buyers Return",
-      "when": "Dec 31",
-      "link": "https://www.credaily.com/briefs/net-lease-retail-sets-a-deal-record-as-buyers-return/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "New Orleans Hotel Loans Are 44% Delinquent on One Big Loan",
-      "when": "Dec 31",
-      "link": "https://www.credaily.com/briefs/new-orleans-hotel-loans-are-44-delinquent-on-one-big-loan/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Texas Data Centers in the Pipeline Top 130 GW of Power",
-      "when": "Dec 31",
-      "link": "https://www.credaily.com/briefs/texas-data-centers-in-the-pipeline-top-130-gw-of-power/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "DFW Office Leases: Lockheed, Morgan Stanley Top 2026 List",
-      "when": "Dec 31",
-      "link": "https://www.credaily.com/briefs/dfw-office-leases-lockheed-morgan-stanley-top-2026-list/"
     }
   ],
   "cre_fund_tiles": [
@@ -499,29 +499,29 @@
   "cre_fin_tiles": [
     {
       "lbl": "30-Yr Mortgage · PMMS",
-      "val": "7.21",
+      "val": "7.25",
       "unit": "%",
       "tone": "",
       "note": "Freddie Mac Primary Mortgage Market Survey",
       "delta": {
         "dir": 0,
-        "txt": "+0.06pp",
+        "txt": "+0.04pp",
         "note": "wk/wk"
       }
     },
     {
       "lbl": "Illustrative Agency Coupon",
-      "val": "6.41–6.71",
+      "val": "6.56–6.86",
       "unit": "%",
       "tone": "",
-      "note": "10Y (5.06%) + 135–165 bp agency spread"
+      "note": "10Y (5.21%) + 135–165 bp agency spread"
     }
   ],
   "curve_spreads": {
     "2s10s": "+23",
-    "3m10y": "+60",
-    "5s30s": "+60",
-    "10s30s": "+41"
+    "3m10y": "+75",
+    "5s30s": "+55",
+    "10s30s": "+38"
   },
   "cre_market": {
     "as_of": "As of Aug 2026 · manually maintained from CBRE, CoStar & Trepp releases"
@@ -606,43 +606,43 @@
     {
       "code": "KRE",
       "desc": "Regional banks — hold most CRE debt",
-      "price": "59.70",
-      "chg": "-0.67%",
+      "price": "59.88",
+      "chg": "-0.36%",
       "dir": -1
     },
     {
       "code": "VNQ",
       "desc": "Broad U.S. REITs",
-      "price": "95.05",
-      "chg": "-1.09%",
+      "price": "94.82",
+      "chg": "-1.33%",
       "dir": -1
     },
     {
       "code": "BXP",
       "desc": "Office (Boston Properties)",
-      "price": "61.22",
-      "chg": "-2.17%",
+      "price": "60.80",
+      "chg": "-2.84%",
       "dir": -1
     },
     {
       "code": "PLD",
       "desc": "Industrial / logistics (Prologis)",
-      "price": "128.47",
-      "chg": "-0.85%",
+      "price": "127.83",
+      "chg": "-1.35%",
       "dir": -1
     },
     {
       "code": "VMRK",
       "desc": "Apartments (Vivmark Residential — ex-AvalonBay/EQR)",
-      "price": "66.39",
-      "chg": "-0.93%",
+      "price": "66.19",
+      "chg": "-1.25%",
       "dir": -1
     },
     {
       "code": "SPG",
       "desc": "Retail malls (Simon)",
-      "price": "219.29",
-      "chg": "-1.22%",
+      "price": "218.88",
+      "chg": "-1.40%",
       "dir": -1
     }
   ],
@@ -651,7 +651,7 @@
     {
       "t": "1M",
       "x": 0.083,
-      "y": 4.33,
+      "y": 4.37,
       "axis": true,
       "mark": true
     },
@@ -665,70 +665,70 @@
     {
       "t": "6M",
       "x": 0.5,
-      "y": 4.62,
+      "y": 4.66,
       "axis": false,
       "mark": false
     },
     {
       "t": "1Y",
       "x": 1,
-      "y": 4.74,
+      "y": 4.82,
       "axis": false,
       "mark": false
     },
     {
       "t": "2Y",
       "x": 2,
-      "y": 4.83,
+      "y": 4.98,
       "axis": true,
       "mark": true
     },
     {
       "t": "3Y",
       "x": 3,
-      "y": 4.84,
+      "y": 5.0,
       "axis": false,
       "mark": false
     },
     {
       "t": "5Y",
       "x": 5,
-      "y": 4.87,
+      "y": 5.04,
       "axis": true,
       "mark": false
     },
     {
       "t": "7Y",
       "x": 7,
-      "y": 4.95,
+      "y": 5.12,
       "axis": false,
       "mark": false
     },
     {
       "t": "10Y",
       "x": 10,
-      "y": 5.06,
+      "y": 5.21,
       "axis": true,
       "mark": true
     },
     {
       "t": "20Y",
       "x": 20,
-      "y": 5.5,
+      "y": 5.62,
       "axis": true,
       "mark": false
     },
     {
       "t": "30Y",
       "x": 30,
-      "y": 5.47,
+      "y": 5.59,
       "axis": true,
       "mark": true
     }
   ],
   "gap": {
     "expiring": 4.76,
-    "new": 6.56
+    "new": 6.71
   },
   "orig": {
     "y2025": 633.7,
