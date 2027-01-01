@@ -1,9 +1,9 @@
 {
   "meta": {
-    "date_line": "Thursday · Dec 31, 2026",
-    "as_of": "Auto-compiled from public sources · Dec 31, 2026",
-    "compiled": "Compiled Dec 31, 2026 · The Standpoint Brief",
-    "generated_utc": "2027-01-01T03:52:17Z"
+    "date_line": "Friday · Jan 01, 2027",
+    "as_of": "Auto-compiled from public sources · Jan 01, 2027",
+    "compiled": "Compiled Jan 01, 2027 · The Standpoint Brief",
+    "generated_utc": "2027-01-01T14:50:25Z"
   },
   "ticker": [
     {
@@ -147,7 +147,7 @@
         "body": "No Summary of Economic Projections at this meeting. Tentative Fed schedule."
       }
     ],
-    "quote_note": "Quotes ~15-min delayed · as of 5:15 PM ET, Dec 31"
+    "quote_note": "Markets closed — showing the prior session's close (last update 5:15 PM ET, Dec 31)"
   },
   "markets_tiles": [
     {
@@ -159,7 +159,7 @@
         "txt": "0.90%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">7,314.37</span> · <span class=\"up mono\">+5.9%</span> YoY"
+      "note": "Prior close <span class=\"mono\">7,331.44</span> · <span class=\"up mono\">+5.9%</span> YoY"
     },
     {
       "lbl": "Nasdaq Composite",
@@ -170,7 +170,7 @@
         "txt": "0.96%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">24,692</span>"
+      "note": "Prior close <span class=\"mono\">24,730</span>"
     },
     {
       "lbl": "Dow Jones",
@@ -181,7 +181,7 @@
         "txt": "0.88%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">49,844</span>"
+      "note": "Prior close <span class=\"mono\">49,963</span>"
     },
     {
       "lbl": "VIX · Volatility",
@@ -192,7 +192,7 @@
         "txt": "5.17%",
         "note": "vs prior close"
       },
-      "note": "Open <span class=\"mono\">17.62</span>"
+      "note": "Prior close <span class=\"mono\">16.82</span>"
     }
   ],
   "economy": {
@@ -433,6 +433,12 @@
   "cre_headlines": [
     {
       "source": "Commercial Observer",
+      "title": "Midtown Manhattan’s Office Availability Falls to Pre-Pandemic Levels",
+      "when": "Jan 01",
+      "link": "https://commercialobserver.com/2027/01/manhattan-q4-2026-office-market-report/"
+    },
+    {
+      "source": "Commercial Observer",
       "title": "Westfield Buys Remaining Stake in L.A.’s Westfield Topanga Mall for $392M",
       "when": "Dec 31",
       "link": "https://commercialobserver.com/2026/12/westfield-stake-in-la-westfield-topanga/"
@@ -460,12 +466,6 @@
       "title": "CRE Recovery Faces a 2027 Test as Rates Climb Again",
       "when": "Dec 31",
       "link": "https://www.credaily.com/briefs/cre-recovery-faces-a-2027-test-as-rates-climb-again/"
-    },
-    {
-      "source": "CRE Daily",
-      "title": "Luxury Housing Market Breaks Records as U.S. Sales Sink",
-      "when": "Dec 31",
-      "link": "https://www.credaily.com/briefs/luxury-housing-market-breaks-records-as-u-s-sales-sink/"
     }
   ],
   "cre_fund_tiles": [
